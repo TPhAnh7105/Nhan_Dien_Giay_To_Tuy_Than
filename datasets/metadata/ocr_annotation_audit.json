@@ -1,0 +1,61 @@
+{
+  "hc_recognition": {
+    "mrz_line_images": 80,
+    "reordered_mrz_pairs": 24,
+    "icao_td3_checksum_pass": 0,
+    "icao_td3_checksum_fail": 0,
+    "vietnamese_gt_entries": 1281,
+    "international_gt_entries": 1293,
+    "gt_all_entries": 2654,
+    "missing_images": 0
+  },
+  "cccd_recognition": {
+    "total_candidates": 2257,
+    "rejected_geom_prefilter": 738,
+    "quality_counts": {
+      "accepted": 1602,
+      "needs_review": 608,
+      "corrected": 47
+    },
+    "official_labeled_splits": {
+      "train": 936,
+      "val": 356,
+      "test": 356
+    },
+    "official_labeled_total": 1648,
+    "needs_review_total": 607
+  },
+  "gplx_recognition": {
+    "total_candidates": 2257,
+    "rejected_geom_prefilter": 2,
+    "quality_counts": {
+      "accepted": 1479,
+      "needs_review": 654,
+      "corrected": 120,
+      "rejected": 4
+    },
+    "official_labeled_splits": {
+      "train": 944,
+      "val": 320,
+      "test": 334
+    },
+    "official_labeled_total": 1598,
+    "needs_review_total": 654
+  },
+  "bhyt_recognition": {
+    "total_candidates": 2256,
+    "rejected_geom_prefilter": 0,
+    "quality_counts": {
+      "accepted": 1738,
+      "corrected": 153,
+      "needs_review": 365
+    },
+    "official_labeled_splits": {
+      "train": 1159,
+      "val": 366,
+      "test": 366
+    },
+    "official_labeled_total": 1891,
+    "needs_review_total": 365
+  }
+}

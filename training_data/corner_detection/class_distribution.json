@@ -1,0 +1,11 @@
+{
+  "splits": {
+    "train": 1028,
+    "val": 153,
+    "test": 99
+  },
+  "provenance": {
+    "real_perspective_gt": 1258,
+    "synthetic_dataset_ground_truth": 22
+  }
+}

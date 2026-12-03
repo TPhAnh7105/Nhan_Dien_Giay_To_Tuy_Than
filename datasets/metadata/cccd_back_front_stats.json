@@ -1,0 +1,25 @@
+{
+  "status": "OK",
+  "raw": 1518,
+  "sha_dups_removed": 0,
+  "near_dups_removed": 939,
+  "unique_clusters": 579,
+  "detection_splits": {
+    "train": 463,
+    "val": 58,
+    "test": 58
+  },
+  "detection_boxes": {
+    "cccd_back": 464,
+    "cccd_front": 121
+  },
+  "classification_images": {
+    "cccd_back": 460,
+    "cccd_front": 116
+  },
+  "segmentation_splits": {
+    "train": 83,
+    "val": 12,
+    "test": 13
+  }
+}

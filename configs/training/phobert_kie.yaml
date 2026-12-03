@@ -1,0 +1,22 @@
+# PhoBERT KIE / BIO NER Experimental Config (RTX 3050 Laptop 4GB VRAM)
+task_name: kie
+pretrained_model: vinai/phobert-base
+labels_path: training_data/kie/labels.json
+train_file: training_data/kie/train.jsonl
+val_file: training_data/kie/val.jsonl
+test_file: training_data/kie/test.jsonl
+real_only_train: training_data/kie/train_real_only.jsonl
+real_only_val: training_data/kie/val_real_only.jsonl
+real_only_test: training_data/kie/test_real_only.jsonl
+output_dir: runs/kie/phobert_baseline
+device: cuda:0
+fp16: true
+seed: 42
+max_length: 256
+batch_size: 8
+grad_accum_steps: 2
+num_workers: 0
+epochs: 10
+learning_rate: 3.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1

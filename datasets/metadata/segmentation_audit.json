@@ -1,0 +1,46 @@
+{
+  "foreign_id_seg_cleaned": {
+    "total_polys": 108,
+    "dup_pts_files_before": 108,
+    "invalid_before": 0,
+    "invalid_after": 0,
+    "cleaned_files": 108
+  },
+  "hc_segmentation_audited": {
+    "total_polys": 22,
+    "dup_pts_files_before": 0,
+    "invalid_before": 0,
+    "invalid_after": 0,
+    "cleaned_files": 0
+  },
+  "midv500_segmentation_audited": {
+    "total_polys": 297,
+    "dup_pts_files_before": 0,
+    "invalid_before": 0,
+    "invalid_after": 0,
+    "cleaned_files": 0
+  },
+  "synthetic_mockups_seg_audited": {
+    "total_polys": 240,
+    "dup_pts_files_before": 0,
+    "invalid_before": 0,
+    "invalid_after": 0,
+    "cleaned_files": 0
+  },
+  "bhyt_segmentation": {
+    "splits": {
+      "train": 436,
+      "val": 55,
+      "test": 55
+    },
+    "total": 546
+  },
+  "gplx_segmentation": {
+    "splits": {
+      "train": 268,
+      "val": 34,
+      "test": 34
+    },
+    "total": 336
+  }
+}

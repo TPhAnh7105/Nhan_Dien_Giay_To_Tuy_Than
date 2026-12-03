@@ -1,0 +1,1568 @@
+{
+  "datasets": {
+    "cccd_detection": {
+      "name": "cccd_detection",
+      "path": "datasets/cccd/detection",
+      "size_mb": 26.29,
+      "total_images": 471,
+      "num_classes": 2,
+      "classes": [
+        "cccd_front",
+        "cccd_back"
+      ],
+      "splits": {
+        "train": {
+          "images": 380,
+          "labels": 380,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 46,
+          "labels": 46,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 45,
+          "labels": 45,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "cccd_back": 413,
+        "cccd_front": 64
+      }
+    },
+    "cccd_classification": {
+      "name": "cccd_classification",
+      "path": "datasets/cccd/classification",
+      "size_mb": 153.2,
+      "total_images": 1700,
+      "classes": [
+        "cccd_back",
+        "cccd_front"
+      ],
+      "splits": {
+        "train": 1480,
+        "val": 112,
+        "test": 108
+      },
+      "class_distribution": {
+        "cccd_back": 712,
+        "cccd_front": 988
+      },
+      "bad_images": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0
+    },
+    "cccd_field_detection": {
+      "name": "cccd_field_detection",
+      "path": "datasets/cccd/field_detection",
+      "size_mb": 151.42,
+      "total_images": 1677,
+      "num_classes": 15,
+      "classes": [
+        "current_place1",
+        "current_place2",
+        "dob",
+        "expire_date",
+        "gender",
+        "id",
+        "id_",
+        "issue_date",
+        "name",
+        "nationality",
+        "origin_place1",
+        "origin_place2",
+        "personal_identifi",
+        "cccd_title",
+        "mrz"
+      ],
+      "splits": {
+        "train": {
+          "images": 1548,
+          "labels": 1548,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 66,
+          "labels": 66,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 63,
+          "labels": 63,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "cccd_title": 1374,
+        "current_place1": 1320,
+        "current_place2": 1374,
+        "dob": 1376,
+        "expire_date": 1368,
+        "gender": 1374,
+        "id": 1374,
+        "id_": 206,
+        "issue_date": 206,
+        "mrz": 97,
+        "name": 1374,
+        "nationality": 1374,
+        "origin_place1": 25,
+        "origin_place2": 1367,
+        "personal_identifi": 206
+      }
+    },
+    "cccd_recognition": {
+      "name": "cccd_recognition",
+      "path": "datasets/cccd/recognition",
+      "size_mb": 10.04,
+      "total_images": 1648,
+      "gt_entries": 1648,
+      "splits": {
+        "train": {
+          "images": 936,
+          "gt_entries": 936,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 356,
+          "gt_entries": 356,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 356,
+          "gt_entries": 356,
+          "missing_files": 0,
+          "bad_annotations": 0
+        }
+      },
+      "needs_review_quarantined": 607,
+      "bad_images": 0,
+      "missing_files": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "status": "AVAILABLE"
+    },
+    "cccd_kie": {
+      "name": "cccd_kie",
+      "path": "datasets/cccd/kie",
+      "size_mb": 2.95,
+      "total_samples": 2000,
+      "extra_jsonl_samples": {},
+      "total_with_extra": 2000,
+      "num_labels": 13,
+      "labels": [
+        "O",
+        "B-date_of_birth",
+        "B-date_of_expiry",
+        "B-full_name",
+        "B-gender",
+        "B-id_number",
+        "B-nationality",
+        "B-place_of_origin",
+        "B-place_of_residence",
+        "I-full_name",
+        "I-nationality",
+        "I-place_of_origin",
+        "I-place_of_residence"
+      ],
+      "splits": {
+        "train": {
+          "samples": 1800,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "test": {
+          "samples": 200,
+          "mismatch": 0,
+          "invalid_tags": 0
+        }
+      },
+      "bad_annotations": 0,
+      "tag_distribution": {
+        "B-date_of_birth": 2000,
+        "B-date_of_expiry": 1591,
+        "B-full_name": 2000,
+        "B-gender": 1998,
+        "B-id_number": 2000,
+        "B-nationality": 2000,
+        "B-place_of_origin": 1591,
+        "B-place_of_residence": 1591,
+        "I-full_name": 4000,
+        "I-nationality": 1999,
+        "I-place_of_origin": 1575,
+        "I-place_of_residence": 14645,
+        "O": 134843
+      }
+    },
+    "gplx_detection": {
+      "name": "gplx_detection",
+      "path": "datasets/gplx/detection",
+      "size_mb": 17.31,
+      "total_images": 336,
+      "num_classes": 1,
+      "classes": [
+        "gplx"
+      ],
+      "splits": {
+        "train": {
+          "images": 268,
+          "labels": 268,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 34,
+          "labels": 34,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 34,
+          "labels": 34,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "gplx": 336
+      }
+    },
+    "gplx_field_detection": {
+      "name": "gplx_field_detection",
+      "path": "datasets/gplx/field_detection",
+      "size_mb": 19.72,
+      "total_images": 379,
+      "num_classes": 15,
+      "classes": [
+        "dob",
+        "expire_date",
+        "id",
+        "iday",
+        "imonth",
+        "iplace",
+        "iyear",
+        "level",
+        "name",
+        "nationality",
+        "origin_place1",
+        "origin_place2",
+        "address",
+        "issue_date",
+        "gplx_title"
+      ],
+      "splits": {
+        "train": {
+          "images": 302,
+          "labels": 302,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 38,
+          "labels": 38,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 39,
+          "labels": 39,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "address": 64,
+        "dob": 377,
+        "expire_date": 377,
+        "gplx_title": 336,
+        "id": 378,
+        "iday": 336,
+        "imonth": 336,
+        "iplace": 379,
+        "issue_date": 43,
+        "iyear": 336,
+        "level": 381,
+        "name": 376,
+        "nationality": 378,
+        "origin_place1": 256,
+        "origin_place2": 322
+      }
+    },
+    "gplx_segmentation": {
+      "name": "gplx_segmentation",
+      "path": "datasets/gplx/segmentation",
+      "size_mb": 17.32,
+      "total_images": 336,
+      "num_classes": 1,
+      "classes": [
+        "gplx_card"
+      ],
+      "splits": {
+        "train": {
+          "images": 268,
+          "labels": 268,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 34,
+          "labels": 34,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 34,
+          "labels": 34,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "gplx_corner_detection": {
+      "name": "gplx_corner_detection",
+      "path": "datasets/gplx/corner_detection",
+      "size_mb": 17.34,
+      "total_images": 336,
+      "num_classes": 1,
+      "classes": [
+        "gplx_card"
+      ],
+      "splits": {
+        "train": {
+          "images": 268,
+          "labels": 268,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 34,
+          "labels": 34,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 34,
+          "labels": 34,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "gplx_recognition": {
+      "name": "gplx_recognition",
+      "path": "datasets/gplx/recognition",
+      "size_mb": 6.72,
+      "total_images": 1598,
+      "gt_entries": 1598,
+      "splits": {
+        "train": {
+          "images": 944,
+          "gt_entries": 944,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 320,
+          "gt_entries": 320,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 334,
+          "gt_entries": 334,
+          "missing_files": 0,
+          "bad_annotations": 0
+        }
+      },
+      "needs_review_quarantined": 654,
+      "bad_images": 0,
+      "missing_files": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "status": "AVAILABLE"
+    },
+    "gplx_kie": {
+      "name": "gplx_kie",
+      "path": "datasets/gplx/kie",
+      "size_mb": 2.64,
+      "total_samples": 2000,
+      "extra_jsonl_samples": {},
+      "total_with_extra": 2000,
+      "num_labels": 12,
+      "labels": [
+        "O",
+        "B-address",
+        "B-class",
+        "B-date_of_birth",
+        "B-expiry_date",
+        "B-full_name",
+        "B-id_number",
+        "B-issue_date",
+        "B-nationality",
+        "I-address",
+        "I-full_name",
+        "I-nationality"
+      ],
+      "splits": {
+        "train": {
+          "samples": 1800,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "test": {
+          "samples": 200,
+          "mismatch": 0,
+          "invalid_tags": 0
+        }
+      },
+      "bad_annotations": 0,
+      "tag_distribution": {
+        "B-address": 1578,
+        "B-class": 1999,
+        "B-date_of_birth": 2000,
+        "B-expiry_date": 2000,
+        "B-full_name": 2000,
+        "B-id_number": 2000,
+        "B-issue_date": 1999,
+        "B-nationality": 2422,
+        "I-address": 14493,
+        "I-full_name": 4000,
+        "I-nationality": 2422,
+        "O": 116996
+      }
+    },
+    "bhyt_detection": {
+      "name": "bhyt_detection",
+      "path": "datasets/bhyt/detection",
+      "size_mb": 31.64,
+      "total_images": 546,
+      "num_classes": 1,
+      "classes": [
+        "bhyt"
+      ],
+      "splits": {
+        "train": {
+          "images": 436,
+          "labels": 436,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 55,
+          "labels": 55,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 55,
+          "labels": 55,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "bhyt": 546
+      }
+    },
+    "bhyt_field_detection": {
+      "name": "bhyt_field_detection",
+      "path": "datasets/bhyt/field_detection",
+      "size_mb": 31.8,
+      "total_images": 546,
+      "num_classes": 9,
+      "classes": [
+        "dob",
+        "expire_date",
+        "gender",
+        "id",
+        "ihos",
+        "iplace",
+        "issue_date",
+        "name",
+        "bhyt_title"
+      ],
+      "splits": {
+        "train": {
+          "images": 436,
+          "labels": 436,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 55,
+          "labels": 55,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 55,
+          "labels": 55,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "bhyt_title": 546,
+        "dob": 546,
+        "expire_date": 546,
+        "gender": 546,
+        "id": 546,
+        "ihos": 546,
+        "iplace": 546,
+        "issue_date": 546,
+        "name": 546
+      }
+    },
+    "bhyt_segmentation": {
+      "name": "bhyt_segmentation",
+      "path": "datasets/bhyt/segmentation",
+      "size_mb": 31.65,
+      "total_images": 546,
+      "num_classes": 1,
+      "classes": [
+        "bhyt_card"
+      ],
+      "splits": {
+        "train": {
+          "images": 436,
+          "labels": 436,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 55,
+          "labels": 55,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 55,
+          "labels": 55,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "bhyt_corner_detection": {
+      "name": "bhyt_corner_detection",
+      "path": "datasets/bhyt/corner_detection",
+      "size_mb": 31.68,
+      "total_images": 546,
+      "num_classes": 1,
+      "classes": [
+        "bhyt_card"
+      ],
+      "splits": {
+        "train": {
+          "images": 436,
+          "labels": 436,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 55,
+          "labels": 55,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 55,
+          "labels": 55,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "bhyt_recognition": {
+      "name": "bhyt_recognition",
+      "path": "datasets/bhyt/recognition",
+      "size_mb": 8.51,
+      "total_images": 1891,
+      "gt_entries": 1891,
+      "splits": {
+        "train": {
+          "images": 1159,
+          "gt_entries": 1159,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 366,
+          "gt_entries": 366,
+          "missing_files": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 366,
+          "gt_entries": 366,
+          "missing_files": 0,
+          "bad_annotations": 0
+        }
+      },
+      "needs_review_quarantined": 365,
+      "bad_images": 0,
+      "missing_files": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 1,
+      "status": "AVAILABLE"
+    },
+    "bhyt_kie": {
+      "name": "bhyt_kie",
+      "path": "datasets/bhyt/kie",
+      "size_mb": 2.81,
+      "total_samples": 2000,
+      "extra_jsonl_samples": {},
+      "total_with_extra": 2000,
+      "num_labels": 16,
+      "labels": [
+        "O",
+        "B-id_number",
+        "I-id_number",
+        "B-full_name",
+        "I-full_name",
+        "B-date_of_birth",
+        "B-gender",
+        "B-address",
+        "I-address",
+        "B-initial_hospital",
+        "I-initial_hospital",
+        "B-valid_from",
+        "B-five_years_date",
+        "B-issue_date",
+        "B-issue_place",
+        "I-issue_place"
+      ],
+      "splits": {
+        "train": {
+          "samples": 1600,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "val": {
+          "samples": 200,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "test": {
+          "samples": 200,
+          "mismatch": 0,
+          "invalid_tags": 0
+        }
+      },
+      "bad_annotations": 0,
+      "tag_distribution": {
+        "B-address": 1684,
+        "B-date_of_birth": 2000,
+        "B-five_years_date": 2000,
+        "B-full_name": 2000,
+        "B-gender": 2000,
+        "B-id_number": 2000,
+        "B-initial_hospital": 2000,
+        "B-issue_date": 1413,
+        "B-issue_place": 1413,
+        "B-valid_from": 2000,
+        "I-address": 17477,
+        "I-full_name": 4000,
+        "I-initial_hospital": 18969,
+        "I-issue_place": 5477,
+        "O": 76388
+      }
+    },
+    "hc_detection": {
+      "name": "hc_detection",
+      "path": "datasets/hc/detection",
+      "size_mb": 19.52,
+      "total_images": 157,
+      "num_classes": 1,
+      "classes": [
+        "passport_info_page"
+      ],
+      "splits": {
+        "train": {
+          "images": 128,
+          "labels": 128,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 13,
+          "labels": 13,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 16,
+          "labels": 16,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "passport_info_page": 158
+      }
+    },
+    "hc_classification": {
+      "name": "hc_classification",
+      "path": "datasets/hc/classification",
+      "size_mb": 204.41,
+      "total_images": 481,
+      "classes": [
+        "intl_passport",
+        "vn_passport"
+      ],
+      "splits": {
+        "train": 389,
+        "val": 45,
+        "test": 47
+      },
+      "class_distribution": {
+        "intl_passport": 317,
+        "vn_passport": 164
+      },
+      "bad_images": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0
+    },
+    "hc_field_detection": {
+      "name": "hc_field_detection",
+      "path": "datasets/hc/field_detection",
+      "size_mb": 83.66,
+      "total_images": 276,
+      "num_classes": 10,
+      "classes": [
+        "fullname",
+        "nationality",
+        "pob",
+        "dob",
+        "sex",
+        "cmnd",
+        "passportid",
+        "nameid",
+        "passportid2",
+        "mrz"
+      ],
+      "splits": {
+        "train": {
+          "images": 220,
+          "labels": 220,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 26,
+          "labels": 26,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 30,
+          "labels": 30,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 5,
+      "perceptual_cross_split_leakage_groups": 5,
+      "class_distribution": {
+        "cmnd": 144,
+        "dob": 143,
+        "fullname": 144,
+        "mrz": 133,
+        "nameid": 144,
+        "nationality": 139,
+        "passportid": 142,
+        "passportid2": 137,
+        "pob": 144,
+        "sex": 144
+      }
+    },
+    "hc_segmentation": {
+      "name": "hc_segmentation",
+      "path": "datasets/hc/segmentation",
+      "size_mb": 15.5,
+      "total_images": 22,
+      "num_classes": 1,
+      "classes": [
+        "passport_info_page"
+      ],
+      "splits": {
+        "train": {
+          "images": 18,
+          "labels": 18,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 2,
+          "labels": 2,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 2,
+          "labels": 2,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "hc_corner_detection": {
+      "name": "hc_corner_detection",
+      "path": "datasets/hc/corner_detection",
+      "size_mb": 15.5,
+      "total_images": 22,
+      "num_classes": 1,
+      "classes": [
+        "passport_info_page"
+      ],
+      "splits": {
+        "train": {
+          "images": 18,
+          "labels": 18,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 2,
+          "labels": 2,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 2,
+          "labels": 2,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "hc_recognition": {
+      "name": "hc_recognition",
+      "path": "datasets/hc/recognition",
+      "size_mb": 11.69,
+      "total_images": 2654,
+      "mrz_crop_images": 40,
+      "mrz_line_crop_images": 80,
+      "mrz_gt_entries": 80,
+      "vietnamese_field_crops": 1281,
+      "vietnamese_gt_entries": 1281,
+      "international_word_crops": 1293,
+      "international_gt_entries": 1293,
+      "gt_all_entries": 2654,
+      "missing_gt_files": 0,
+      "bad_images": 0,
+      "bad_annotations": 0
+    },
+    "hc_kie": {
+      "name": "hc_kie",
+      "path": "datasets/hc/kie",
+      "size_mb": 0.57,
+      "total_samples": 300,
+      "extra_jsonl_samples": {
+        "international/sizhkhy_train.jsonl": 100,
+        "international/sizhkhy_val.jsonl": 9,
+        "international/us_synthetic.jsonl": 160,
+        "vn_passport_fields_extra.jsonl": 144
+      },
+      "total_with_extra": 713,
+      "num_labels": 16,
+      "labels": [
+        "O",
+        "B-id_number",
+        "I-id_number",
+        "B-full_name",
+        "I-full_name",
+        "B-date_of_birth",
+        "B-gender",
+        "B-nationality",
+        "I-nationality",
+        "B-place_of_origin",
+        "I-place_of_origin",
+        "B-place_of_residence",
+        "I-place_of_residence",
+        "B-issue_date",
+        "B-expiry_date",
+        "B-mrz"
+      ],
+      "splits": {
+        "train": {
+          "samples": 240,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "val": {
+          "samples": 30,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "test": {
+          "samples": 30,
+          "mismatch": 0,
+          "invalid_tags": 0
+        }
+      },
+      "bad_annotations": 0,
+      "tag_distribution": {
+        "B-date_of_birth": 300,
+        "B-expiry_date": 300,
+        "B-full_name": 300,
+        "B-id_number": 300,
+        "B-mrz": 600,
+        "B-nationality": 300,
+        "B-place_of_origin": 300,
+        "I-full_name": 600,
+        "I-nationality": 300,
+        "I-place_of_origin": 390,
+        "O": 4800
+      }
+    },
+    "vintext": {
+      "name": "vintext",
+      "path": "datasets/shared/vintext",
+      "size_mb": 1164.69,
+      "total_images": 2000,
+      "total_text_instances": 56084,
+      "masked_unreadable_instances": 12984,
+      "detection_splits": {
+        "train": {
+          "images": 1200,
+          "missing_files": 0,
+          "bad_images": 0,
+          "text_instances": 35094
+        },
+        "val": {
+          "images": 300,
+          "missing_files": 0,
+          "bad_images": 0,
+          "text_instances": 8737
+        },
+        "test": {
+          "images": 500,
+          "missing_files": 0,
+          "bad_images": 0,
+          "text_instances": 12253
+        }
+      },
+      "recognition_total_crops": 42868,
+      "recognition_splits": {
+        "train": {
+          "gt_entries": 25662,
+          "image_files": 25662
+        },
+        "val": {
+          "gt_entries": 7170,
+          "image_files": 7170
+        },
+        "test": {
+          "gt_entries": 10036,
+          "image_files": 10036
+        }
+      },
+      "recognition_mismatch": 0,
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "midv500_segmentation": {
+      "name": "midv500_segmentation",
+      "path": "datasets/shared/midv500/segmentation",
+      "size_mb": 121.29,
+      "total_images": 297,
+      "num_classes": 1,
+      "classes": [
+        "idcard"
+      ],
+      "splits": {
+        "train": {
+          "images": 237,
+          "labels": 237,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 60,
+          "labels": 60,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "midv500_corner_detection": {
+      "name": "midv500_corner_detection",
+      "path": "datasets/shared/midv500/corner_detection",
+      "size_mb": 115.19,
+      "total_images": 282,
+      "num_classes": 1,
+      "classes": [
+        "idcard"
+      ],
+      "splits": {
+        "train": {
+          "images": 228,
+          "labels": 228,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 54,
+          "labels": 54,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "shared_foreign_id_seg": {
+      "name": "shared_foreign_id_seg",
+      "path": "datasets/shared/foreign_id_seg",
+      "size_mb": 5.9,
+      "total_images": 108,
+      "num_classes": 2,
+      "classes": [
+        "taiwan_id_front",
+        "taiwan_id_back"
+      ],
+      "splits": {
+        "train": {
+          "images": 83,
+          "labels": 83,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 12,
+          "labels": 12,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 13,
+          "labels": 13,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "shared_corner_detection": {
+      "name": "shared_corner_detection",
+      "path": "datasets/shared/corner_detection",
+      "size_mb": 267.5,
+      "total_images": 976,
+      "num_classes": 1,
+      "classes": [
+        "document_or_card"
+      ],
+      "splits": {
+        "train": {
+          "images": 782,
+          "labels": 782,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 97,
+          "labels": 97,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 97,
+          "labels": 97,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "shared_orientation": {
+      "name": "shared_orientation",
+      "path": "datasets/shared/orientation",
+      "size_mb": 230.04,
+      "total_images": 3512,
+      "classes": [
+        "0",
+        "180",
+        "270",
+        "90"
+      ],
+      "splits": {
+        "train": 2504,
+        "val": 520,
+        "test": 488
+      },
+      "class_distribution": {
+        "0": 878,
+        "180": 878,
+        "270": 878,
+        "90": 878
+      },
+      "bad_images": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0
+    },
+    "synthetic_mockups_detection": {
+      "name": "synthetic_mockups_detection",
+      "path": "datasets/shared/synthetic_mockups/detection",
+      "size_mb": 55.69,
+      "total_images": 240,
+      "num_classes": 9,
+      "classes": [
+        "cccd_front",
+        "cccd_back",
+        "cancuoc_front",
+        "cancuoc_back",
+        "cmnd_front",
+        "cmnd_back",
+        "gplx_front",
+        "gplx_back",
+        "passport_info_page"
+      ],
+      "splits": {
+        "train": {
+          "images": 144,
+          "labels": 144,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 48,
+          "labels": 48,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 48,
+          "labels": 48,
+          "missing_labels": 0,
+          "extra_labels": 0,
+          "bad_images": 0,
+          "empty_labels": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "empty_labels": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0,
+      "sha256_cross_split_leakage_groups": 0,
+      "perceptual_near_dup_groups": 0,
+      "perceptual_cross_split_leakage_groups": 0,
+      "class_distribution": {
+        "cancuoc_back": 30,
+        "cancuoc_front": 30,
+        "cccd_back": 30,
+        "cmnd_back": 30,
+        "cmnd_front": 30,
+        "gplx_back": 30,
+        "gplx_front": 30,
+        "passport_info_page": 30
+      }
+    },
+    "synthetic_mockups_segmentation": {
+      "name": "synthetic_mockups_segmentation",
+      "path": "datasets/shared/synthetic_mockups/segmentation",
+      "size_mb": 55.7,
+      "total_images": 240,
+      "num_classes": 1,
+      "classes": [
+        "id_document"
+      ],
+      "splits": {
+        "train": {
+          "images": 144,
+          "labels": 144,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 48,
+          "labels": 48,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 48,
+          "labels": 48,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "synthetic_mockups_corner_detection": {
+      "name": "synthetic_mockups_corner_detection",
+      "path": "datasets/shared/synthetic_mockups/corner_detection",
+      "size_mb": 55.71,
+      "total_images": 240,
+      "num_classes": 1,
+      "classes": [
+        "id_document"
+      ],
+      "splits": {
+        "train": {
+          "images": 144,
+          "labels": 144,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "val": {
+          "images": 48,
+          "labels": 48,
+          "bad_images": 0,
+          "bad_annotations": 0
+        },
+        "test": {
+          "images": 48,
+          "labels": 48,
+          "bad_images": 0,
+          "bad_annotations": 0
+        }
+      },
+      "bad_images": 0,
+      "bad_annotations": 0,
+      "sha256_duplicate_groups": 0
+    },
+    "synthetic_mockups_kie": {
+      "name": "synthetic_mockups_kie",
+      "path": "datasets/shared/synthetic_mockups/kie",
+      "size_mb": 0.41,
+      "total_samples": 600,
+      "extra_jsonl_samples": {},
+      "total_with_extra": 600,
+      "num_labels": 16,
+      "labels": [
+        "O",
+        "B-id_number",
+        "I-id_number",
+        "B-full_name",
+        "I-full_name",
+        "B-date_of_birth",
+        "B-gender",
+        "B-nationality",
+        "I-nationality",
+        "B-place_of_origin",
+        "I-place_of_origin",
+        "B-place_of_residence",
+        "I-place_of_residence",
+        "B-issue_date",
+        "B-expiry_date",
+        "B-mrz"
+      ],
+      "splits": {
+        "train": {
+          "samples": 480,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "val": {
+          "samples": 60,
+          "mismatch": 0,
+          "invalid_tags": 0
+        },
+        "test": {
+          "samples": 60,
+          "mismatch": 0,
+          "invalid_tags": 0
+        }
+      },
+      "bad_annotations": 0,
+      "tag_distribution": {
+        "B-date_of_birth": 600,
+        "B-full_name": 600,
+        "B-gender": 300,
+        "B-id_number": 600,
+        "B-issue_date": 600,
+        "B-nationality": 300,
+        "B-place_of_origin": 300,
+        "B-place_of_residence": 600,
+        "I-full_name": 1200,
+        "I-nationality": 300,
+        "I-place_of_origin": 382,
+        "I-place_of_residence": 3014,
+        "O": 10500
+      }
+    },
+    "end_to_end": {
+      "name": "end_to_end_evaluation",
+      "path": "datasets/evaluation/end_to_end",
+      "size_mb": 27.76,
+      "total_samples": 120,
+      "bad_images": 0,
+      "doc_group_distribution": {
+        "bhyt": 30,
+        "cccd": 30,
+        "gplx": 30,
+        "hc": 30
+      },
+      "class_distribution": {
+        "bhyt_card": 30,
+        "cancuoc_back": 5,
+        "cancuoc_front": 5,
+        "cccd_back": 5,
+        "cccd_front": 5,
+        "cmnd_back": 5,
+        "cmnd_front": 5,
+        "gplx_back": 15,
+        "gplx_front": 15,
+        "passport_info_page": 30
+      }
+    }
+  },
+  "cccd_dedup_stats": {
+    "status": "OK",
+    "source_images_combined": 2647,
+    "corrupt_removed": 0,
+    "empty_removed": 1,
+    "sha256_duplicates_removed": 771,
+    "sha256_diff_annotation_groups": 103,
+    "near_dup_and_aug_pruned": 295,
+    "clusters_total": 543,
+    "front_clusters": 457,
+    "back_clusters": 86,
+    "detection_splits": {
+      "train": 1282,
+      "val": 46,
+      "test": 46
+    },
+    "field_detection_splits": {
+      "train": 1470,
+      "val": 55,
+      "test": 55
+    }
+  },
+  "cccd_back_front_stats": {
+    "status": "OK",
+    "raw": 1518,
+    "sha_dups_removed": 0,
+    "near_dups_removed": 939,
+    "unique_clusters": 579,
+    "detection_splits": {
+      "train": 463,
+      "val": 58,
+      "test": 58
+    },
+    "detection_boxes": {
+      "cccd_back": 464,
+      "cccd_front": 121
+    },
+    "classification_images": {
+      "cccd_back": 460,
+      "cccd_front": 116
+    },
+    "segmentation_splits": {
+      "train": 83,
+      "val": 12,
+      "test": 13
+    }
+  },
+  "gplx_dedup_stats": {
+    "status": "OK",
+    "source_images": 442,
+    "sha256_duplicates_removed": 0,
+    "near_dup_removed": 106,
+    "clusters_total": 336,
+    "detection_splits": {
+      "train": 268,
+      "val": 34,
+      "test": 34
+    },
+    "field_detection_splits": {
+      "train": 268,
+      "val": 34,
+      "test": 34
+    },
+    "note": "Class 'gplx' annotates the GPLX header/title anchor ('GIAY PHEP LAI XE')."
+  },
+  "bhyt_dedup_stats": {
+    "status": "OK",
+    "source_images_combined": 1068,
+    "sha256_duplicates_removed": 0,
+    "cross_dataset_and_near_dup_removed": 522,
+    "unique_cards_total": 546,
+    "source_breakdown": {
+      "bhyt_v1": 546
+    },
+    "detection_splits": {
+      "test": 55,
+      "val": 55,
+      "train": 436
+    },
+    "field_detection_splits": {
+      "test": 55,
+      "val": 55,
+      "train": 436
+    },
+    "note": "Class 'bhyt' annotates the BHYT header/title anchor ('BAO HIEM Y TE'). Shared card stems between bhyt_dataset_v1 and vietnamese_card were deduplicated keeping the higher-quality un-stretched crop."
+  }
+}

@@ -1,0 +1,58 @@
+# Secrets & system
+.env
+*.key
+kaggle.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.cache
+*.docx
+
+# Large datasets, labels, transcriptions & binary media (PII & size protection)
+datasets/cccd/
+datasets/gplx/
+datasets/bhyt/
+datasets/hc/
+datasets/shared/
+datasets/raw/
+datasets/processed/
+datasets/evaluation/
+training_data/*/images/
+training_data/*/labels/
+training_data/document_classification/
+training_data/orientation/
+training_data/text_recognition/*.txt
+training_data/metadata/audit_previews/
+*.jsonl
+New folder/
+*.zip
+*.tar
+*.tar.gz
+*.parquet
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.webp
+*.pth
+*.pt
+*.onnx
+*.bin
+*.safetensors
+
+# Training runs, weights & logs (keep lightweight summary/registry JSONs if added)
+runs/
+models/
+!models/model_registry.json
+checkpoints/
+logs/
+
+# Keep metadata, scripts, configs, and master README
+!README.md
+!configs/
+!datasets/metadata/
+!reports/
+!scripts/

@@ -1,0 +1,32 @@
+# YOLOv8n Document Detection Config (RTX 3050 Laptop 4GB VRAM)
+task_name: document_detection
+model: yolov8n.pt
+data: training_data/document_detection/data.yaml
+project: runs/document_detection
+name: yolov8n_baseline
+epochs: 80
+patience: 20
+imgsz: 640
+batch: 8
+nbs: 32
+amp: true
+device: 0
+workers: 2
+seed: 42
+optimizer: AdamW
+lr0: 0.002
+lrf: 0.01
+weight_decay: 0.0005
+# Task-safe augmentation (train only; fliplr=0 preserves document layout chirality)
+fliplr: 0.0
+flipud: 0.0
+degrees: 15.0
+translate: 0.10
+scale: 0.30
+shear: 3.0
+perspective: 0.0005
+mosaic: 0.50
+mixup: 0.0
+hsv_h: 0.015
+hsv_s: 0.40
+hsv_v: 0.35

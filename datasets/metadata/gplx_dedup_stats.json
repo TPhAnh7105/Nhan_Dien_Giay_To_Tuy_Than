@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "source_images": 442,
+  "sha256_duplicates_removed": 0,
+  "near_dup_removed": 106,
+  "clusters_total": 336,
+  "detection_splits": {
+    "train": 268,
+    "val": 34,
+    "test": 34
+  },
+  "field_detection_splits": {
+    "train": 268,
+    "val": 34,
+    "test": 34
+  },
+  "note": "Class 'gplx' annotates the GPLX header/title anchor ('GIAY PHEP LAI XE')."
+}

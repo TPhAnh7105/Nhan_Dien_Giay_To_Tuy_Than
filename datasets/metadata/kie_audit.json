@@ -1,0 +1,42 @@
+{
+  "cccd_kie": {
+    "total_samples": 2000,
+    "total_entities": 14771,
+    "mismatch": 0,
+    "bad_bio": 0,
+    "empty_toks": 0,
+    "unique_tags": 13
+  },
+  "gplx_kie": {
+    "total_samples": 2000,
+    "total_entities": 15998,
+    "mismatch": 0,
+    "bad_bio": 0,
+    "empty_toks": 0,
+    "unique_tags": 12
+  },
+  "bhyt_kie": {
+    "total_samples": 2000,
+    "total_entities": 18510,
+    "mismatch": 0,
+    "bad_bio": 0,
+    "empty_toks": 0,
+    "unique_tags": 15
+  },
+  "hc_kie": {
+    "total_samples": 713,
+    "total_entities": 5710,
+    "mismatch": 0,
+    "bad_bio": 0,
+    "empty_toks": 0,
+    "unique_tags": 28
+  },
+  "synthetic_mockups_kie": {
+    "total_samples": 600,
+    "total_entities": 3900,
+    "mismatch": 0,
+    "bad_bio": 0,
+    "empty_toks": 0,
+    "unique_tags": 13
+  }
+}

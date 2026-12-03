@@ -1,0 +1,14 @@
+{
+  "splits": {
+    "train": 1212,
+    "val": 148,
+    "test": 150
+  },
+  "classes": {
+    "cccd_back": 413,
+    "cccd_front": 64,
+    "gplx": 336,
+    "bhyt": 546,
+    "passport_info_page": 158
+  }
+}

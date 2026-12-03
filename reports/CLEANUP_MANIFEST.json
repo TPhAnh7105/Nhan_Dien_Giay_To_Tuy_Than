@@ -1,0 +1,8 @@
+{
+  "d2_vintext_zip_check": {
+    "eligible": false,
+    "reason": "ZIP file not present"
+  },
+  "delete_candidates": [],
+  "review_required": []
+}

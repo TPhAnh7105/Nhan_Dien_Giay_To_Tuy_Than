@@ -1,0 +1,8 @@
+{
+  "total_images_hashed": 10292,
+  "within_task_sha_duplicates": {},
+  "cross_task_cross_split_sha_leaks": 0,
+  "cross_task_leak_samples": [],
+  "e2e_vs_train_sha_leaks": 0,
+  "e2e_vs_train_min_dhash256_dist": 16
+}

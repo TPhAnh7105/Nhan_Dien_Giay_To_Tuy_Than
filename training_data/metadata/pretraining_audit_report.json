@@ -1,0 +1,504 @@
+{
+  "bbox_audit": {
+    "gplx_detection": {
+      "images": 336,
+      "boxes": 336,
+      "area_min": 0.9727,
+      "area_median": 0.992,
+      "area_max": 0.996,
+      "area_gt_0_90_count": 336,
+      "area_gt_0_90_ratio": 1.0
+    },
+    "bhyt_detection": {
+      "images": 546,
+      "boxes": 546,
+      "area_min": 0.9219,
+      "area_median": 0.9722,
+      "area_max": 0.9976,
+      "area_gt_0_90_count": 546,
+      "area_gt_0_90_ratio": 1.0
+    },
+    "cccd_detection": {
+      "images": 471,
+      "boxes": 477,
+      "area_min": 0.0775,
+      "area_median": 0.5881,
+      "area_max": 0.6798,
+      "area_gt_0_90_count": 0,
+      "area_gt_0_90_ratio": 0.0
+    },
+    "hc_detection": {
+      "images": 157,
+      "boxes": 158,
+      "area_min": 0.0207,
+      "area_median": 0.2602,
+      "area_max": 1.0,
+      "area_gt_0_90_count": 30,
+      "area_gt_0_90_ratio": 0.1899
+    },
+    "gplx_field_detection": {
+      "images": 379,
+      "boxes": 4675,
+      "area_min": 0.0013,
+      "area_median": 0.011,
+      "area_max": 0.076,
+      "area_gt_0_90_count": 0,
+      "area_gt_0_90_ratio": 0.0
+    },
+    "bhyt_field_detection": {
+      "images": 546,
+      "boxes": 4914,
+      "area_min": 0.0017,
+      "area_median": 0.0127,
+      "area_max": 0.0342,
+      "area_gt_0_90_count": 0,
+      "area_gt_0_90_ratio": 0.0
+    }
+  },
+  "corner_provenance_audit": {
+    "shared_corner_detection": {
+      "provenance": "real_perspective_gt",
+      "total": 976,
+      "axis_aligned_rect_count": 7,
+      "non_rect_perspective_count": 969,
+      "mean_quad_area": 0.3537,
+      "suitable_for_natural_perspective_eval": true
+    },
+    "midv500_corner_detection": {
+      "provenance": "real_perspective_gt",
+      "total": 282,
+      "axis_aligned_rect_count": 0,
+      "non_rect_perspective_count": 282,
+      "mean_quad_area": 0.2279,
+      "suitable_for_natural_perspective_eval": true
+    },
+    "hc_corner_detection": {
+      "provenance": "real_perspective_gt",
+      "total": 22,
+      "axis_aligned_rect_count": 22,
+      "non_rect_perspective_count": 0,
+      "mean_quad_area": 1.0,
+      "suitable_for_natural_perspective_eval": true
+    },
+    "synthetic_mockups_corner_detection": {
+      "provenance": "synthetic_perspective_gt",
+      "total": 240,
+      "axis_aligned_rect_count": 0,
+      "non_rect_perspective_count": 240,
+      "mean_quad_area": 0.2345,
+      "suitable_for_natural_perspective_eval": true
+    },
+    "gplx_corner_detection": {
+      "provenance": "derived_from_axis_aligned_bbox",
+      "total": 336,
+      "axis_aligned_rect_count": 336,
+      "non_rect_perspective_count": 0,
+      "mean_quad_area": 0.9921,
+      "suitable_for_natural_perspective_eval": false
+    },
+    "bhyt_corner_detection": {
+      "provenance": "derived_from_axis_aligned_bbox",
+      "total": 546,
+      "axis_aligned_rect_count": 546,
+      "non_rect_perspective_count": 0,
+      "mean_quad_area": 0.9719,
+      "suitable_for_natural_perspective_eval": false
+    }
+  },
+  "cccd_mirrored_audit": {
+    "total_cccd_field_images": 1677,
+    "orientation_counts": {
+      "back_upright_0": 75,
+      "back_rot_90_270": 22,
+      "upright_0": 655,
+      "back_side": 206,
+      "mirrored_270": 167,
+      "rot_90_cw": 144,
+      "rot_270_cw": 130,
+      "mirrored_90": 132,
+      "mirrored_180": 146
+    },
+    "mirrored_total": 445,
+    "mirrored_by_orientation": {
+      "mirrored_270": 167,
+      "mirrored_90": 132,
+      "mirrored_180": 146
+    },
+    "mirrored_by_split": {
+      "train": 445
+    },
+    "mirrored_leaked_into_cccd_detection": 0,
+    "mirrored_leaked_into_cccd_classification": 0,
+    "mitigation_for_training_data": "Un-mirror horizontally + invert x coordinates (1.0 - xc) or exclude mirrored images from OCR/cls; in field_detection keep un-mirrored / corrected chirality flag so detector learns valid left-to-right Vietnamese text geometry."
+  },
+  "mrz_and_ocr_audit": {
+    "mrz": {
+      "hc_mrz_line_count": 80,
+      "line_length_distribution": {
+        "43": 80
+      },
+      "non_icao_charset_lines": 0,
+      "note": "UniqueData generated TD3 MRZ lines have length 43 instead of standard ICAO 9303 44 characters (synthetic generator artifact; check digits cannot match strict TD3 44-char offsets)."
+    },
+    "khoaliamle_vn_passport_gibberish": {
+      "total_vn_field_crops": 1281,
+      "non_lexical_random_diacritic_strings": 571,
+      "sample_paths": [
+        "vietnamese_fields/train/vpassport_1513_nameid_01.jpg",
+        "vietnamese_fields/train/vpassport_1513_pob_05.jpg",
+        "vietnamese_fields/train/vpassport_1513_nationality_06.jpg",
+        "vietnamese_fields/train/vpassport_1513_fullname_07.jpg",
+        "vietnamese_fields/train/vpassport_887_nameid_01.jpg"
+      ],
+      "training_recommendation": "Do NOT use khoaliamle synthetic gibberish text fields for Vietnamese lexicon OCR or PhoBERT KIE; exclude from VietOCR/PhoBERT Vietnamese training or quarantine into synthetic_non_lexical."
+    },
+    "ocr_provenance": {
+      "cccd_recognition": {
+        "provenance": "pseudo_label_multi_engine_ocr (VietOCR+EasyOCR)",
+        "total_entries": 1648,
+        "needs_review_quarantined_files": 4,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": false
+      },
+      "gplx_recognition": {
+        "provenance": "pseudo_label_multi_engine_ocr (VietOCR+EasyOCR)",
+        "total_entries": 1598,
+        "needs_review_quarantined_files": 4,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": false
+      },
+      "bhyt_recognition": {
+        "provenance": "pseudo_label_multi_engine_ocr (VietOCR+EasyOCR)",
+        "total_entries": 1891,
+        "needs_review_quarantined_files": 4,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": false
+      },
+      "vintext_recognition": {
+        "provenance": "human_annotated_icdar (VinAI VinText)",
+        "total_entries": 42868,
+        "human_verified_on_id_cards": true
+      },
+      "hc_recognition_mrz": {
+        "provenance": "synthetic_dataset_ground_truth (UniqueData)",
+        "total_entries": 80,
+        "needs_review_quarantined_files": 0,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": false
+      },
+      "hc_recognition_intl": {
+        "provenance": "dataset_ground_truth (sizhkhy/passports)",
+        "total_entries": 1293,
+        "needs_review_quarantined_files": 0,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": true
+      },
+      "hc_recognition_vn_fields": {
+        "provenance": "synthetic_dataset_ground_truth (khoaliamle)",
+        "total_entries": 1281,
+        "needs_review_quarantined_files": 0,
+        "needs_review_in_gt_overlap": 0,
+        "human_verified": false
+      }
+    }
+  },
+  "license_and_permissions_audit": [
+    {
+      "id": "cccd_detection",
+      "doc_type": "cccd",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "https://universe.roboflow.com/phongtq/cccd-detection/dataset/21"
+    },
+    {
+      "id": "cccd_classification",
+      "doc_type": "cccd",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "phongtq/cccd-detection + identitycard/vietnamese-card-0vvug + IDVNM MRZ backs"
+    },
+    {
+      "id": "cccd_field_detection",
+      "doc_type": "cccd",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "identitycard/vietnamese-card-0vvug + cccd-w1yci/vietnamese-card + passport-exn5h TD1 IDVNM"
+    },
+    {
+      "id": "cccd_recognition",
+      "doc_type": "cccd",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Verified upright non-mirrored crops from datasets/cccd/field_detection (VietOCR+EasyOCR QA)"
+    },
+    {
+      "id": "cccd_kie",
+      "doc_type": "cccd",
+      "status": "AVAILABLE",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "https://huggingface.co/datasets/ngocthanhdoan/vietnerm-cccd-dataset"
+    },
+    {
+      "id": "gplx_detection",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "https://universe.roboflow.com/cccd-w1yci/vietnamese-card (upgraded to outer card bounds)"
+    },
+    {
+      "id": "gplx_field_detection",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "cccd-w1yci/vietnamese-card v2 + gplx-0rjag/gplx-detection-2jvk6 v5 (class swaps fixed)"
+    },
+    {
+      "id": "gplx_segmentation",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Derived from verified outer card boundaries in datasets/gplx/detection"
+    },
+    {
+      "id": "gplx_corner_detection",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Derived from verified outer card boundaries in datasets/gplx/detection"
+    },
+    {
+      "id": "gplx_recognition",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Verified upright crops from datasets/gplx/field_detection (VietOCR+EasyOCR QA)"
+    },
+    {
+      "id": "gplx_kie",
+      "doc_type": "gplx",
+      "status": "AVAILABLE",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "https://huggingface.co/datasets/ngocthanhdoan/vietnerm-gplx-dataset"
+    },
+    {
+      "id": "bhyt_detection",
+      "doc_type": "bhyt",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "cccd-w1yci/bhyt_dataset v1 + vietnamese-card v2 (upgraded to outer card frame)"
+    },
+    {
+      "id": "bhyt_field_detection",
+      "doc_type": "bhyt",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "cccd-w1yci/bhyt_dataset v1 + vietnamese-card v2 (0/90/180/270 boxes aligned)"
+    },
+    {
+      "id": "bhyt_segmentation",
+      "doc_type": "bhyt",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Derived from verified outer card boundaries in datasets/bhyt/detection"
+    },
+    {
+      "id": "bhyt_corner_detection",
+      "doc_type": "bhyt",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Derived from verified outer card boundaries in datasets/bhyt/detection"
+    },
+    {
+      "id": "bhyt_recognition",
+      "doc_type": "bhyt",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Verified deskewed crops from datasets/bhyt/field_detection (VietOCR+EasyOCR QA)"
+    },
+    {
+      "id": "bhyt_kie",
+      "doc_type": "bhyt",
+      "status": "SYNTHETIC",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Project-generated fictional synthetic BHYT text (scripts/data/integrate_p0_p2.py)"
+    },
+    {
+      "id": "hc_detection",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0 / CC BY-NC-ND 4.0",
+      "commercial_unrestricted": false,
+      "note": "Non-Commercial / No-Derivatives restriction (CC BY-NC-ND 4.0)",
+      "source": "UniqueData/generated-passports-segmentation + trainid/passport-detection-vvcwn + phiphi-20ww6/passport-page-mrz-detection"
+    },
+    {
+      "id": "hc_classification",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "MIT / CC BY 4.0 / Apache-2.0 / CC BY-NC-ND 4.0",
+      "commercial_unrestricted": false,
+      "note": "Non-Commercial / No-Derivatives restriction (CC BY-NC-ND 4.0)",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + UniqueData VN + trainid + phiphi + sizhkhy + arnaudstiegler US test shard"
+    },
+    {
+      "id": "hc_field_detection",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "MIT / CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + phiphi-20ww6/passport-page-mrz-detection + passport-exn5h/mrz-detection-29c4e-d5trv"
+    },
+    {
+      "id": "hc_segmentation",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "CC BY-NC-ND 4.0",
+      "commercial_unrestricted": false,
+      "note": "Non-Commercial / No-Derivatives restriction (CC BY-NC-ND 4.0)",
+      "source": "https://huggingface.co/datasets/UniqueData/generated-passports-segmentation"
+    },
+    {
+      "id": "hc_corner_detection",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "CC BY-NC-ND 4.0",
+      "commercial_unrestricted": false,
+      "note": "Non-Commercial / No-Derivatives restriction (CC BY-NC-ND 4.0)",
+      "source": "https://huggingface.co/datasets/UniqueData/generated-passports-segmentation"
+    },
+    {
+      "id": "hc_recognition",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "MIT / CC BY-NC-ND 4.0",
+      "commercial_unrestricted": false,
+      "note": "Non-Commercial / No-Derivatives restriction (CC BY-NC-ND 4.0)",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + UniqueData MRZ + sizhkhy/passports"
+    },
+    {
+      "id": "hc_kie",
+      "doc_type": "hc",
+      "status": "AVAILABLE",
+      "license": "MIT / Apache-2.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Synthetic VN NER + khoaliamle + sizhkhy/passports + arnaudstiegler/synthetic_us_passports_easy (test shard)"
+    },
+    {
+      "id": "vintext",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "AGPL-3.0",
+      "commercial_unrestricted": false,
+      "note": "Copyleft AGPL-3.0: network/SaaS redistribution requires source disclosure",
+      "source": "https://github.com/VinAIResearch/dict-guided (SEACrowd/vintext)"
+    },
+    {
+      "id": "midv500_segmentation",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Hugging Face Parquet (MIDV-500 subset)"
+    },
+    {
+      "id": "midv500_corner_detection",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Hugging Face Parquet (MIDV-500 subset)"
+    },
+    {
+      "id": "shared_foreign_id_seg",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "https://universe.roboflow.com/idcard-vuoth/id_card_segment/dataset/2"
+    },
+    {
+      "id": "shared_corner_detection",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0 / Research use only",
+      "commercial_unrestricted": false,
+      "note": "Contains DocCornerDataset marked Research use only",
+      "source": "colins-workspace/card-corner-keypoint + mapo80/DocCornerDataset (test shard 0)"
+    },
+    {
+      "id": "shared_orientation",
+      "doc_type": "shared",
+      "status": "AVAILABLE",
+      "license": "CC BY 4.0 / MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Group-split rotations of verified upright BHYT, HC, and Synthetic Mockups"
+    },
+    {
+      "id": "synthetic_mockups_detection",
+      "doc_type": "shared",
+      "status": "SYNTHETIC",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Project-generated (scripts/data/generate_synthetic_docs.py)"
+    },
+    {
+      "id": "synthetic_mockups_kie",
+      "doc_type": "shared",
+      "status": "SYNTHETIC",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Project-generated (scripts/data/generate_synthetic_docs.py)"
+    },
+    {
+      "id": "end_to_end",
+      "doc_type": "evaluation",
+      "status": "SYNTHETIC",
+      "license": "MIT",
+      "commercial_unrestricted": true,
+      "note": "Permissive / Attribution required",
+      "source": "Project-generated independent stress-test samples (blur/tilt/low-light/glare/textured_bg)"
+    }
+  ]
+}

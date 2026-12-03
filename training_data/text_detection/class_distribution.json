@@ -1,0 +1,12 @@
+{
+  "splits": {
+    "train": 1200,
+    "val": 300,
+    "test": 500
+  },
+  "polygons": {
+    "ignored": 12984,
+    "readable": 43100
+  },
+  "license": "AGPL-3.0"
+}

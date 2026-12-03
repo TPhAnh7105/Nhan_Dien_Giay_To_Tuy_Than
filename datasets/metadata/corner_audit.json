@@ -1,0 +1,49 @@
+{
+  "midv500_fix": {
+    "fixed_midv500_files": [
+      "train/midv500_train_0189.txt",
+      "train/midv500_train_0190.txt",
+      "train/midv500_train_0191.txt",
+      "train/midv500_train_0192.txt"
+    ],
+    "count": 4
+  },
+  "bhyt_corner_detection": {
+    "splits": {
+      "train": 436,
+      "val": 55,
+      "test": 55
+    },
+    "total": 546
+  },
+  "gplx_corner_detection": {
+    "splits": {
+      "train": 268,
+      "val": 34,
+      "test": 34
+    },
+    "total": 336
+  },
+  "warp_audit": {
+    "shared_corner_detection": {
+      "total": 976,
+      "warp_valid": 976,
+      "warp_invalid": 0
+    },
+    "midv500_corner_detection": {
+      "total": 282,
+      "warp_valid": 282,
+      "warp_invalid": 0
+    },
+    "hc_corner_detection": {
+      "total": 22,
+      "warp_valid": 22,
+      "warp_invalid": 0
+    },
+    "synthetic_mockups_corner_detection": {
+      "total": 240,
+      "warp_valid": 240,
+      "warp_invalid": 0
+    }
+  }
+}

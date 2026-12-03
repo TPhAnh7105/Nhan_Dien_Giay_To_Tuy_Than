@@ -1,0 +1,104 @@
+{
+  "total_records": 75206,
+  "total_connected_groups": 14864,
+  "cross_task_split_conflicts_resolved": 1,
+  "cross_split_group_leaks_after_resolution": 0,
+  "evaluation_end_to_end_images": 120,
+  "evaluation_end_to_end_sha256_overlap": 0,
+  "active_counts_by_task_and_split": {
+    "corner_detection": {
+      "train": 1028,
+      "val": 153,
+      "test": 99
+    },
+    "document_classification": {
+      "train": 2602,
+      "val": 232,
+      "test": 229
+    },
+    "document_detection": {
+      "train": 1212,
+      "val": 148,
+      "test": 150
+    },
+    "field_detection": {
+      "train": 2090,
+      "val": 171,
+      "test": 172
+    },
+    "kie": {
+      "train": 5054,
+      "val": 616,
+      "test": 630
+    },
+    "orientation": {
+      "train": 2620,
+      "val": 464,
+      "test": 428
+    },
+    "text_detection": {
+      "train": 1200,
+      "val": 300,
+      "test": 500
+    },
+    "text_recognition": {
+      "train": 29947,
+      "val": 8331,
+      "test": 11100
+    }
+  },
+  "real_vs_synthetic_active_counts": {
+    "corner_detection": {
+      "real": 1258,
+      "synthetic": 22
+    },
+    "document_classification": {
+      "real": 2899,
+      "synthetic": 164
+    },
+    "document_detection": {
+      "real": 1497,
+      "synthetic": 13
+    },
+    "field_detection": {
+      "real": 2289,
+      "synthetic": 144
+    },
+    "kie": {
+      "real": 4000,
+      "synthetic": 2300
+    },
+    "orientation": {
+      "real": 1976,
+      "synthetic": 1536
+    },
+    "text_detection": {
+      "real": 2000
+    },
+    "text_recognition": {
+      "real": 49298,
+      "synthetic": 80
+    }
+  },
+  "excluded_counts_by_task": {
+    "corner_detection": {
+      "derived_from_axis_aligned_bbox": 882,
+      "auxiliary_watermarked_synthetic": 240
+    },
+    "document_detection": {
+      "auxiliary_watermarked_synthetic": 240
+    },
+    "field_detection": {
+      "mirrored_cccd_chirality": 445
+    },
+    "kie": {
+      "khoaliamle_synthetic_gibberish": 144,
+      "international_english_passport_domain": 269,
+      "auxiliary_watermarked_synthetic": 600
+    },
+    "text_recognition": {
+      "khoaliamle_synthetic_gibberish_and_box_shift": 1281,
+      "needs_review_not_ground_truth": 1629
+    }
+  }
+}

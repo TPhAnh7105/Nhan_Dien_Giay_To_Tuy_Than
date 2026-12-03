@@ -1,0 +1,21 @@
+{
+  "status": "OK",
+  "source_images_combined": 1068,
+  "sha256_duplicates_removed": 0,
+  "cross_dataset_and_near_dup_removed": 522,
+  "unique_cards_total": 546,
+  "source_breakdown": {
+    "bhyt_v1": 546
+  },
+  "detection_splits": {
+    "test": 55,
+    "val": 55,
+    "train": 436
+  },
+  "field_detection_splits": {
+    "test": 55,
+    "val": 55,
+    "train": 436
+  },
+  "note": "Class 'bhyt' annotates the BHYT header/title anchor ('BAO HIEM Y TE'). Shared card stems between bhyt_dataset_v1 and vietnamese_card were deduplicated keeping the higher-quality un-stretched crop."
+}

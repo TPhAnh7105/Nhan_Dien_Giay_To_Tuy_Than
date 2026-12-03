@@ -1,0 +1,32 @@
+{
+  "splits_all": {
+    "train": 29947,
+    "val": 8331,
+    "test": 11100
+  },
+  "by_source": {
+    "cccd_rec": 1648,
+    "gplx_rec": 1598,
+    "bhyt_rec": 1891,
+    "hc_rec_mrz": 80,
+    "hc_rec_intl": 1293,
+    "vintext_rec": 42868
+  },
+  "subsets": {
+    "vn_id_real": {
+      "train": 3039,
+      "val": 1042,
+      "test": 1056
+    },
+    "id_card": {
+      "train": 4285,
+      "val": 1161,
+      "test": 1064
+    },
+    "all_with_vintext": {
+      "train": 29947,
+      "val": 8331,
+      "test": 11100
+    }
+  }
+}

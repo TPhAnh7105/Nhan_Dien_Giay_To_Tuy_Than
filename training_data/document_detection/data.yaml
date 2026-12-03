@@ -1,0 +1,11 @@
+path: training_data/document_detection
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+- cccd_front
+- cccd_back
+- gplx
+- bhyt
+- passport_info_page

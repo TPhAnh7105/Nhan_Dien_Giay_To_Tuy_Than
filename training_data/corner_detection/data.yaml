@@ -1,0 +1,15 @@
+path: training_data/corner_detection
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+- document_or_card
+kpt_shape:
+- 4
+- 3
+flip_idx:
+- 1
+- 0
+- 3
+- 2

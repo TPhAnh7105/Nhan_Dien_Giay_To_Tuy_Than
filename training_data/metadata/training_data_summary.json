@@ -1,0 +1,160 @@
+{
+  "tasks": {
+    "document_detection": {
+      "splits": {
+        "train": 1212,
+        "val": 148,
+        "test": 150
+      },
+      "classes": {
+        "cccd_back": 413,
+        "cccd_front": 64,
+        "gplx": 336,
+        "bhyt": 546,
+        "passport_info_page": 158
+      },
+      "excluded": 240
+    },
+    "document_classification": {
+      "splits": {
+        "train": 2602,
+        "val": 232,
+        "test": 229
+      },
+      "classes": {
+        "cccd_back": 712,
+        "cccd_front": 988,
+        "intl_passport": 317,
+        "vn_passport": 164,
+        "gplx": 336,
+        "bhyt": 546
+      },
+      "excluded": 0
+    },
+    "corner_detection": {
+      "splits": {
+        "train": 1028,
+        "val": 153,
+        "test": 99
+      },
+      "provenance": {
+        "real_perspective_gt": 1258,
+        "synthetic_dataset_ground_truth": 22
+      },
+      "excluded": 1122
+    },
+    "orientation": {
+      "splits": {
+        "train": 2620,
+        "val": 464,
+        "test": 428
+      },
+      "classes": {
+        "0": 878,
+        "180": 878,
+        "270": 878,
+        "90": 878
+      },
+      "excluded": 0
+    },
+    "field_detection": {
+      "splits": {
+        "train": 2090,
+        "val": 171,
+        "test": 172
+      },
+      "classes": {
+        "mrz": 230,
+        "id": 2132,
+        "name": 1995,
+        "dob": 1995,
+        "gender": 1619,
+        "nationality": 1446,
+        "origin_place2": 1245,
+        "current_place1": 892,
+        "current_place2": 929,
+        "expire_date": 1851,
+        "cccd_title": 929,
+        "issue_date": 795,
+        "personal_identifi": 206,
+        "id_back": 206,
+        "origin_place1": 273,
+        "address": 64,
+        "issue_place": 925,
+        "license_level": 381,
+        "issue_year": 336,
+        "issue_month": 336,
+        "issue_day": 336,
+        "gplx_title": 336,
+        "initial_hospital": 546,
+        "bhyt_title": 546,
+        "nameid": 144,
+        "pob": 144,
+        "cmnd": 144
+      },
+      "excluded": 445
+    },
+    "text_detection": {
+      "splits": {
+        "train": 1200,
+        "val": 300,
+        "test": 500
+      },
+      "polygons": {
+        "ignored": 12984,
+        "readable": 43100
+      },
+      "excluded": 0
+    },
+    "text_recognition": {
+      "splits_all": {
+        "train": 29947,
+        "val": 8331,
+        "test": 11100
+      },
+      "by_source": {
+        "cccd_rec": 1648,
+        "gplx_rec": 1598,
+        "bhyt_rec": 1891,
+        "hc_rec_mrz": 80,
+        "hc_rec_intl": 1293,
+        "vintext_rec": 42868
+      },
+      "excluded": 2910
+    },
+    "kie": {
+      "splits_all": {
+        "train": 5054,
+        "val": 616,
+        "test": 630
+      },
+      "splits_real_only": {
+        "train": 3214,
+        "val": 386,
+        "test": 400
+      },
+      "entity_counts": {
+        "id_number": 6300,
+        "full_name": 6300,
+        "date_of_birth": 6300,
+        "gender": 3998,
+        "nationality": 4722,
+        "place_of_origin": 1891,
+        "place_of_residence": 4853,
+        "expiry_date": 3891,
+        "issue_date": 3412,
+        "license_class": 1999,
+        "initial_hospital": 2000,
+        "valid_from": 2000,
+        "five_years_date": 2000,
+        "issue_place": 1413,
+        "mrz": 600
+      },
+      "excluded": 1013
+    }
+  },
+  "hardlink_stats": {
+    "linked": 63176,
+    "copied": 0
+  }
+}

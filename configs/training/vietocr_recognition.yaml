@@ -1,0 +1,21 @@
+# VietOCR Text Recognition Config (RTX 3050 Laptop 4GB VRAM)
+task_name: text_recognition
+base_config: vgg_transformer
+subset: vn_id_real # options: vn_id_real | id_card | all
+train_gt: training_data/text_recognition/vn_id_real_train_gt.txt
+val_gt: training_data/text_recognition/vn_id_real_val_gt.txt
+test_gt: training_data/text_recognition/vn_id_real_test_gt.txt
+output_dir: runs/text_recognition/vietocr_baseline
+device: cuda:0
+amp: true
+seed: 42
+image_height: 32
+image_min_width: 32
+image_max_width: 512
+batch_size: 16
+num_workers: 2
+epochs: 30
+lr: 0.0003
+weight_decay: 0.01
+max_decode_len: 128
+augment_train: true

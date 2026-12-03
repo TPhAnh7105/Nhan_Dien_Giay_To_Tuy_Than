@@ -1,0 +1,30 @@
+{
+  "splits_all": {
+    "train": 5054,
+    "val": 616,
+    "test": 630
+  },
+  "splits_real_only": {
+    "train": 3214,
+    "val": 386,
+    "test": 400
+  },
+  "entity_counts": {
+    "id_number": 6300,
+    "full_name": 6300,
+    "date_of_birth": 6300,
+    "gender": 3998,
+    "nationality": 4722,
+    "place_of_origin": 1891,
+    "place_of_residence": 4853,
+    "expiry_date": 3891,
+    "issue_date": 3412,
+    "license_class": 1999,
+    "initial_hospital": 2000,
+    "valid_from": 2000,
+    "five_years_date": 2000,
+    "issue_place": 1413,
+    "mrz": 600
+  },
+  "num_labels": 31
+}

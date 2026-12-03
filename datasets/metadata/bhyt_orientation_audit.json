@@ -1,0 +1,3286 @@
+{
+  "rotations": {
+    "0": 163,
+    "90": 129,
+    "180": 150,
+    "270": 104
+  },
+  "samples": [
+    {
+      "split": "train",
+      "image": "bhyt_train_0000.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0001.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0002.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0003.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0004.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0005.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0006.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0007.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0008.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0009.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0010.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0011.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0012.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0013.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0014.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0015.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0016.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0017.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0018.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0019.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0020.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0021.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0022.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0023.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0024.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0025.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0026.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0027.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0028.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0029.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0030.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0031.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0032.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0033.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0034.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0035.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0036.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0037.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0038.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0039.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0040.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0041.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0042.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0043.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0044.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0045.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0046.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0047.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0048.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0049.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0050.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0051.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0052.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0053.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0054.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0055.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0056.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0057.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0058.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0059.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0060.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0061.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0062.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0063.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0064.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0065.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0066.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0067.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0068.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0069.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0070.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0071.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0072.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0073.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0074.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0075.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0076.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0077.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0078.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0079.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0080.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0081.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0082.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0083.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0084.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0085.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0086.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0087.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0088.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0089.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0090.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0091.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0092.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0093.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0094.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0095.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0096.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0097.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0098.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0099.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0100.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0101.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0102.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0103.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0104.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0105.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0106.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0107.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0108.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0109.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0110.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0111.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0112.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0113.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0114.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0115.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0116.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0117.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0118.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0119.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0120.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0121.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0122.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0123.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0124.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0125.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0126.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0127.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0128.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0129.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0130.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0131.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0132.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0133.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0134.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0135.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0136.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0137.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0138.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0139.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0140.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0141.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0142.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0143.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0144.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0145.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0146.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0147.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0148.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0149.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0150.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0151.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0152.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0153.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0154.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0155.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0156.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0157.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0158.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0159.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0160.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0161.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0162.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0163.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0164.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0165.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0166.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0167.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0168.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0169.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0170.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0171.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0172.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0173.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0174.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0175.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0176.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0177.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0178.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0179.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0180.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0181.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0182.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0183.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0184.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0185.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0186.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0187.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0188.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0189.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0190.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0191.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0192.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0193.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0194.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0195.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0196.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0197.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0198.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0199.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0200.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0201.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0202.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0203.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0204.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0205.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0206.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0207.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0208.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0209.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0210.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0211.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0212.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0213.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0214.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0215.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0216.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0217.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0218.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0219.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0220.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0221.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0222.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0223.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0224.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0225.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0226.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0227.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0228.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0229.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0230.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0231.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0232.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0233.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0234.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0235.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0236.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0237.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0238.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0239.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0240.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0241.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0242.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0243.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0244.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0245.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0246.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0247.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0248.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0249.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0250.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0251.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0252.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0253.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0254.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0255.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0256.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0257.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0258.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0259.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0260.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0261.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0262.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0263.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0264.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0265.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0266.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0267.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0268.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0269.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0270.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0271.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0272.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0273.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0274.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0275.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0276.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0277.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0278.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0279.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0280.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0281.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0282.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0283.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0284.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0285.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0286.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0287.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0288.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0289.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0290.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0291.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0292.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0293.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0294.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0295.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0296.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0297.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0298.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0299.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0300.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0301.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0302.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0303.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0304.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0305.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0306.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0307.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0308.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0309.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0310.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0311.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0312.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0313.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0314.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0315.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0316.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0317.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0318.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0319.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0320.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0321.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0322.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0323.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0324.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0325.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0326.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0327.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0328.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0329.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0330.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0331.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0332.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0333.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0334.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0335.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0336.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0337.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0338.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0339.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0340.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0341.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0342.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0343.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0344.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0345.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0346.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0347.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0348.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0349.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0350.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0351.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0352.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0353.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0354.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0355.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0356.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0357.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0358.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0359.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0360.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0361.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0362.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0363.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0364.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0365.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0366.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0367.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0368.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0369.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0370.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0371.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0372.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0373.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0374.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0375.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0376.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0377.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0378.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0379.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0380.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0381.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0382.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0383.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0384.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0385.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0386.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0387.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0388.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0389.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0390.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0391.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0392.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0393.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0394.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0395.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0396.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0397.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0398.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0399.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0400.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0401.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0402.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0403.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0404.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0405.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0406.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0407.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0408.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0409.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0410.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0411.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0412.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0413.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0414.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0415.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0416.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0417.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0418.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0419.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0420.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0421.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0422.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0423.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0424.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0425.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0426.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0427.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0428.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0429.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0430.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0431.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0432.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0433.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0434.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "train",
+      "image": "bhyt_train_0435.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0000.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0001.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0002.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0003.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0004.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0005.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0006.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0007.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0008.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0009.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0010.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0011.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0012.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0013.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0014.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0015.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0016.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0017.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0018.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0019.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0020.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0021.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0022.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0023.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0024.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0025.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0026.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0027.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0028.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0029.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0030.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0031.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0032.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0033.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0034.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0035.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0036.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0037.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0038.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0039.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0040.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0041.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0042.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0043.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0044.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0045.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0046.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0047.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0048.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0049.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0050.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0051.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0052.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0053.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "val",
+      "image": "bhyt_val_0054.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0000.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0001.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0002.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0003.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0004.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0005.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0006.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0007.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0008.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0009.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0010.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0011.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0012.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0013.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0014.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0015.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0016.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0017.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0018.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0019.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0020.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0021.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0022.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0023.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0024.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0025.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0026.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0027.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0028.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0029.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0030.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0031.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0032.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0033.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0034.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0035.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0036.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0037.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0038.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0039.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0040.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0041.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0042.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0043.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0044.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0045.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0046.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0047.jpg",
+      "cw_rotation_deg": 90,
+      "geom_deg": 90
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0048.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0049.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0050.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0051.jpg",
+      "cw_rotation_deg": 0,
+      "geom_deg": 0
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0052.jpg",
+      "cw_rotation_deg": 270,
+      "geom_deg": 270
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0053.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    },
+    {
+      "split": "test",
+      "image": "bhyt_test_0054.jpg",
+      "cw_rotation_deg": 180,
+      "geom_deg": 180
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "document_types": {
+    "cccd": "Can cuoc cong dan / The can cuoc / Chung minh nhan dan (100% Real VN)",
+    "gplx": "Giay phep lai xe",
+    "bhyt": "The bao hiem y te",
+    "hc": "Ho chieu (Passport)",
+    "shared": "Dung chung (VinText OCR, MIDV-500 geometry, Foreign ID ref, Corner detection, Orientation, Watermarked research mockups)"
+  },
+  "detection_schemas": {
+    "cccd_detection": {
+      "path": "datasets/cccd/detection",
+      "nc": 2,
+      "names": ["cccd_front", "cccd_back"],
+      "note": "Full outer-card bounding boxes for real Vietnamese CCCDs (471 images from phongtq/cccd-detection v21)."
+    },
+    "cccd_field_detection": {
+      "path": "datasets/cccd/field_detection",
+      "nc": 15,
+      "names": [
+        "current_place1",
+        "current_place2",
+        "dob",
+        "expire_date",
+        "gender",
+        "id",
+        "id_",
+        "issue_date",
+        "name",
+        "nationality",
+        "origin_place1",
+        "origin_place2",
+        "personal_identifi",
+        "cccd_title",
+        "mrz"
+      ],
+      "note": "Field-level bounding boxes covering front/back CCCD fields, title anchor (13: cccd_title), and TD1 MRZ (14: mrz)."
+    },
+    "gplx_detection": {
+      "path": "datasets/gplx/detection",
+      "nc": 1,
+      "names": ["gplx"],
+      "note": "Full outer-card bounding boxes upgraded from verified physical card boundaries (336 images)."
+    },
+    "gplx_field_detection": {
+      "path": "datasets/gplx/field_detection",
+      "nc": 15,
+      "names": [
+        "dob",
+        "expire_date",
+        "id",
+        "iday",
+        "imonth",
+        "iplace",
+        "iyear",
+        "level",
+        "name",
+        "nationality",
+        "origin_place1",
+        "origin_place2",
+        "address",
+        "issue_date",
+        "gplx_title"
+      ],
+      "note": "15 GPLX field classes including address, issue_date, and preserved gplx_title anchor."
+    },
+    "gplx_segmentation": {
+      "path": "datasets/gplx/segmentation",
+      "nc": 1,
+      "names": ["gplx_card"],
+      "note": "Outer-card quadrilateral polygons derived from verified outer bounds."
+    },
+    "gplx_corner_detection": {
+      "path": "datasets/gplx/corner_detection",
+      "nc": 1,
+      "names": ["gplx_card"],
+      "kpt_shape": [4, 3],
+      "note": "4-corner keypoints (TL, TR, BR, BL) derived from verified outer card boundaries."
+    },
+    "bhyt_detection": {
+      "path": "datasets/bhyt/detection",
+      "nc": 1,
+      "names": ["bhyt"],
+      "note": "Full outer-card bounding boxes detected from physical BHYT teal frame (546 images)."
+    },
+    "bhyt_field_detection": {
+      "path": "datasets/bhyt/field_detection",
+      "nc": 9,
+      "names": [
+        "dob",
+        "expire_date",
+        "gender",
+        "id",
+        "ihos",
+        "iplace",
+        "issue_date",
+        "name",
+        "bhyt_title"
+      ],
+      "note": "9 BHYT field classes rotation-aligned (0/90/180/270) plus preserved bhyt_title anchor."
+    },
+    "bhyt_segmentation": {
+      "path": "datasets/bhyt/segmentation",
+      "nc": 1,
+      "names": ["bhyt_card"],
+      "note": "Outer-card quadrilateral polygons from physical BHYT frame."
+    },
+    "bhyt_corner_detection": {
+      "path": "datasets/bhyt/corner_detection",
+      "nc": 1,
+      "names": ["bhyt_card"],
+      "kpt_shape": [4, 3],
+      "note": "4-corner keypoints (TL, TR, BR, BL) from physical BHYT frame."
+    },
+    "hc_detection": {
+      "path": "datasets/hc/detection",
+      "nc": 1,
+      "names": ["passport_info_page"],
+      "note": "Outer passport page bounding boxes (TD1 CCCD backs excluded, splits unified)."
+    },
+    "hc_segmentation": {
+      "path": "datasets/hc/segmentation",
+      "nc": 1,
+      "names": ["passport_info_page"],
+      "note": "Outer passport page polygon segmentation."
+    },
+    "hc_corner_detection": {
+      "path": "datasets/hc/corner_detection",
+      "nc": 1,
+      "names": ["passport_info_page"],
+      "kpt_shape": [4, 3],
+      "note": "4-corner keypoints (TL, TR, BR, BL)."
+    },
+    "hc_field_detection": {
+      "path": "datasets/hc/field_detection",
+      "nc": 10,
+      "names": [
+        "fullname",
+        "nationality",
+        "pob",
+        "dob",
+        "sex",
+        "cmnd",
+        "passportid",
+        "nameid",
+        "passportid2",
+        "mrz"
+      ],
+      "note": "10 passport field classes (TD1 CCCD backs separated to cccd/field_detection)."
+    },
+    "shared_foreign_id_seg": {
+      "path": "datasets/shared/foreign_id_seg",
+      "nc": 2,
+      "names": ["taiwan_id_front", "taiwan_id_back"],
+      "note": "Taiwan ROC ID cards separated out of Vietnamese cccd/ into shared foreign reference."
+    },
+    "shared_corner_detection": {
+      "path": "datasets/shared/corner_detection",
+      "nc": 1,
+      "names": ["document_or_card"],
+      "kpt_shape": [4, 3],
+      "note": "4-corner keypoints (TL, TR, BR, BL) from card-corner-keypoint + DocCornerDataset test0."
+    },
+    "midv500_corner_detection": {
+      "path": "datasets/shared/midv500/corner_detection",
+      "nc": 1,
+      "names": ["idcard"],
+      "kpt_shape": [4, 3],
+      "note": "MIDV-500 4-corner pose (4 colliding quads fixed from segmentation polygons)."
+    },
+    "midv500_segmentation": {
+      "path": "datasets/shared/midv500/segmentation",
+      "nc": 1,
+      "names": ["idcard"],
+      "note": "MIDV-500 document quadrilateral segmentation."
+    },
+    "synthetic_mockups_detection": {
+      "path": "datasets/shared/synthetic_mockups/detection",
+      "nc": 9,
+      "names": [
+        "cccd_front",
+        "cccd_back",
+        "cancuoc_front",
+        "cancuoc_back",
+        "cmnd_front",
+        "cmnd_back",
+        "gplx_front",
+        "gplx_back",
+        "passport_info_page"
+      ],
+      "note": "Watermarked synthetic research mockups kept separate from real photos."
+    }
+  },
+  "classification_schemas": {
+    "cccd_classification": {
+      "path": "datasets/cccd/classification",
+      "classes": ["cccd_front", "cccd_back"]
+    },
+    "hc_classification": {
+      "path": "datasets/hc/classification",
+      "classes": ["vn_passport", "intl_passport"]
+    },
+    "shared_orientation": {
+      "path": "datasets/shared/orientation",
+      "classes": ["0", "90", "180", "270"],
+      "convention": "clockwise_rotation_applied_to_upright"
+    }
+  },
+  "kie_schemas": {
+    "gplx_kie": {
+      "path": "datasets/gplx/kie",
+      "num_labels": 12,
+      "note": "Case-standardized BIO labels (B/I-nationality unified)."
+    },
+    "bhyt_kie_synthetic": {
+      "path": "datasets/bhyt/kie",
+      "is_synthetic": true,
+      "labels": [
+        "O",
+        "B-id_number", "I-id_number",
+        "B-full_name", "I-full_name",
+        "B-date_of_birth",
+        "B-gender",
+        "B-address", "I-address",
+        "B-initial_hospital", "I-initial_hospital",
+        "B-valid_from",
+        "B-five_years_date",
+        "B-issue_date",
+        "B-issue_place", "I-issue_place"
+      ]
+    }
+  }
+}

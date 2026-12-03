@@ -1,0 +1,22 @@
+{
+  "status": "OK",
+  "source_images_combined": 2647,
+  "corrupt_removed": 0,
+  "empty_removed": 1,
+  "sha256_duplicates_removed": 771,
+  "sha256_diff_annotation_groups": 103,
+  "near_dup_and_aug_pruned": 295,
+  "clusters_total": 543,
+  "front_clusters": 457,
+  "back_clusters": 86,
+  "detection_splits": {
+    "train": 1282,
+    "val": 46,
+    "test": 46
+  },
+  "field_detection_splits": {
+    "train": 1470,
+    "val": 55,
+    "test": 55
+  }
+}

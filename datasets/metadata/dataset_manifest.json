@@ -1,0 +1,1845 @@
+{
+  "datasets": [
+    {
+      "id": "cccd_detection",
+      "name": "CCCD Outer Card Detection (Front & Back, Real VN Only)",
+      "doc_type": "cccd",
+      "tasks": "Document Detection, Document Classification",
+      "source": "https://universe.roboflow.com/phongtq/cccd-detection/dataset/21",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/cccd/detection",
+      "status": "AVAILABLE",
+      "samples": 471,
+      "size_mb": 26.29,
+      "audit": {
+        "name": "cccd_detection",
+        "path": "datasets/cccd/detection",
+        "size_mb": 26.29,
+        "total_images": 471,
+        "num_classes": 2,
+        "classes": [
+          "cccd_front",
+          "cccd_back"
+        ],
+        "splits": {
+          "train": {
+            "images": 380,
+            "labels": 380,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 46,
+            "labels": 46,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 45,
+            "labels": 45,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "cccd_back": 413,
+          "cccd_front": 64
+        }
+      }
+    },
+    {
+      "id": "cccd_classification",
+      "name": "CCCD Front/Back Image Classification (Unified & Chirality-Clean)",
+      "doc_type": "cccd",
+      "tasks": "Document Classification",
+      "source": "phongtq/cccd-detection + identitycard/vietnamese-card-0vvug + IDVNM MRZ backs",
+      "format": "ImageFolder (train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/cccd/classification",
+      "status": "AVAILABLE",
+      "samples": 1700,
+      "size_mb": 153.2,
+      "audit": {
+        "name": "cccd_classification",
+        "path": "datasets/cccd/classification",
+        "size_mb": 153.2,
+        "total_images": 1700,
+        "classes": [
+          "cccd_back",
+          "cccd_front"
+        ],
+        "splits": {
+          "train": 1480,
+          "val": 112,
+          "test": 108
+        },
+        "class_distribution": {
+          "cccd_back": 712,
+          "cccd_front": 988
+        },
+        "bad_images": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0
+      }
+    },
+    {
+      "id": "cccd_field_detection",
+      "name": "CCCD Field & MRZ Detection (13 Fields + cccd_title + mrz)",
+      "doc_type": "cccd",
+      "tasks": "Field Detection, MRZ Detection",
+      "source": "identitycard/vietnamese-card-0vvug + cccd-w1yci/vietnamese-card + passport-exn5h TD1 IDVNM",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/cccd/field_detection",
+      "status": "AVAILABLE",
+      "samples": 1677,
+      "size_mb": 151.42,
+      "audit": {
+        "name": "cccd_field_detection",
+        "path": "datasets/cccd/field_detection",
+        "size_mb": 151.42,
+        "total_images": 1677,
+        "num_classes": 15,
+        "classes": [
+          "current_place1",
+          "current_place2",
+          "dob",
+          "expire_date",
+          "gender",
+          "id",
+          "id_",
+          "issue_date",
+          "name",
+          "nationality",
+          "origin_place1",
+          "origin_place2",
+          "personal_identifi",
+          "cccd_title",
+          "mrz"
+        ],
+        "splits": {
+          "train": {
+            "images": 1548,
+            "labels": 1548,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 66,
+            "labels": 66,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 63,
+            "labels": 63,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "cccd_title": 1374,
+          "current_place1": 1320,
+          "current_place2": 1374,
+          "dob": 1376,
+          "expire_date": 1368,
+          "gender": 1374,
+          "id": 1374,
+          "id_": 206,
+          "issue_date": 206,
+          "mrz": 97,
+          "name": 1374,
+          "nationality": 1374,
+          "origin_place1": 25,
+          "origin_place2": 1367,
+          "personal_identifi": 206
+        }
+      }
+    },
+    {
+      "id": "cccd_recognition",
+      "name": "CCCD Cropped Field OCR Recognition (Multi-Engine Verified)",
+      "doc_type": "cccd",
+      "tasks": "Text Recognition",
+      "source": "Verified upright non-mirrored crops from datasets/cccd/field_detection (VietOCR+EasyOCR QA)",
+      "format": "images/{train,val,test} + labels/{train,val,test}.txt + gt.txt",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/cccd/recognition",
+      "status": "AVAILABLE",
+      "samples": 1648,
+      "size_mb": 10.04,
+      "audit": {
+        "name": "cccd_recognition",
+        "path": "datasets/cccd/recognition",
+        "size_mb": 10.04,
+        "total_images": 1648,
+        "gt_entries": 1648,
+        "splits": {
+          "train": {
+            "images": 936,
+            "gt_entries": 936,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 356,
+            "gt_entries": 356,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 356,
+            "gt_entries": 356,
+            "missing_files": 0,
+            "bad_annotations": 0
+          }
+        },
+        "needs_review_quarantined": 607,
+        "bad_images": 0,
+        "missing_files": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "status": "AVAILABLE"
+      }
+    },
+    {
+      "id": "cccd_kie",
+      "name": "VietNerm CCCD (BIO NER)",
+      "doc_type": "cccd",
+      "tasks": "Key Information Extraction",
+      "source": "https://huggingface.co/datasets/ngocthanhdoan/vietnerm-cccd-dataset",
+      "format": "JSONL (BIO NER)",
+      "license": "MIT",
+      "local_path": "datasets/cccd/kie",
+      "status": "AVAILABLE",
+      "samples": 2000,
+      "size_mb": 2.95,
+      "audit": {
+        "name": "cccd_kie",
+        "path": "datasets/cccd/kie",
+        "size_mb": 2.95,
+        "total_samples": 2000,
+        "extra_jsonl_samples": {},
+        "total_with_extra": 2000,
+        "num_labels": 13,
+        "labels": [
+          "O",
+          "B-date_of_birth",
+          "B-date_of_expiry",
+          "B-full_name",
+          "B-gender",
+          "B-id_number",
+          "B-nationality",
+          "B-place_of_origin",
+          "B-place_of_residence",
+          "I-full_name",
+          "I-nationality",
+          "I-place_of_origin",
+          "I-place_of_residence"
+        ],
+        "splits": {
+          "train": {
+            "samples": 1800,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "test": {
+            "samples": 200,
+            "mismatch": 0,
+            "invalid_tags": 0
+          }
+        },
+        "bad_annotations": 0,
+        "tag_distribution": {
+          "B-date_of_birth": 2000,
+          "B-date_of_expiry": 1591,
+          "B-full_name": 2000,
+          "B-gender": 1998,
+          "B-id_number": 2000,
+          "B-nationality": 2000,
+          "B-place_of_origin": 1591,
+          "B-place_of_residence": 1591,
+          "I-full_name": 4000,
+          "I-nationality": 1999,
+          "I-place_of_origin": 1575,
+          "I-place_of_residence": 14645,
+          "O": 134843
+        }
+      }
+    },
+    {
+      "id": "gplx_detection",
+      "name": "GPLX Outer Card Document Detection",
+      "doc_type": "gplx",
+      "tasks": "Document Detection",
+      "source": "https://universe.roboflow.com/cccd-w1yci/vietnamese-card (upgraded to outer card bounds)",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/gplx/detection",
+      "status": "AVAILABLE",
+      "samples": 336,
+      "size_mb": 17.31,
+      "audit": {
+        "name": "gplx_detection",
+        "path": "datasets/gplx/detection",
+        "size_mb": 17.31,
+        "total_images": 336,
+        "num_classes": 1,
+        "classes": [
+          "gplx"
+        ],
+        "splits": {
+          "train": {
+            "images": 268,
+            "labels": 268,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 34,
+            "labels": 34,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 34,
+            "labels": 34,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "gplx": 336
+        }
+      }
+    },
+    {
+      "id": "gplx_field_detection",
+      "name": "GPLX Field Detection (14 Fields + gplx_title)",
+      "doc_type": "gplx",
+      "tasks": "Field Detection",
+      "source": "cccd-w1yci/vietnamese-card v2 + gplx-0rjag/gplx-detection-2jvk6 v5 (class swaps fixed)",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/gplx/field_detection",
+      "status": "AVAILABLE",
+      "samples": 379,
+      "size_mb": 19.72,
+      "audit": {
+        "name": "gplx_field_detection",
+        "path": "datasets/gplx/field_detection",
+        "size_mb": 19.72,
+        "total_images": 379,
+        "num_classes": 15,
+        "classes": [
+          "dob",
+          "expire_date",
+          "id",
+          "iday",
+          "imonth",
+          "iplace",
+          "iyear",
+          "level",
+          "name",
+          "nationality",
+          "origin_place1",
+          "origin_place2",
+          "address",
+          "issue_date",
+          "gplx_title"
+        ],
+        "splits": {
+          "train": {
+            "images": 302,
+            "labels": 302,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 38,
+            "labels": 38,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 39,
+            "labels": 39,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "address": 64,
+          "dob": 377,
+          "expire_date": 377,
+          "gplx_title": 336,
+          "id": 378,
+          "iday": 336,
+          "imonth": 336,
+          "iplace": 379,
+          "issue_date": 43,
+          "iyear": 336,
+          "level": 381,
+          "name": 376,
+          "nationality": 378,
+          "origin_place1": 256,
+          "origin_place2": 322
+        }
+      }
+    },
+    {
+      "id": "gplx_segmentation",
+      "name": "GPLX Outer Card Polygon Segmentation",
+      "doc_type": "gplx",
+      "tasks": "Document Segmentation",
+      "source": "Derived from verified outer card boundaries in datasets/gplx/detection",
+      "format": "YOLO Segmentation",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/gplx/segmentation",
+      "status": "AVAILABLE",
+      "samples": 336,
+      "size_mb": 17.32,
+      "audit": {
+        "name": "gplx_segmentation",
+        "path": "datasets/gplx/segmentation",
+        "size_mb": 17.32,
+        "total_images": 336,
+        "num_classes": 1,
+        "classes": [
+          "gplx_card"
+        ],
+        "splits": {
+          "train": {
+            "images": 268,
+            "labels": 268,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 34,
+            "labels": 34,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 34,
+            "labels": 34,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "gplx_corner_detection",
+      "name": "GPLX Outer Card 4-Corner Keypoints",
+      "doc_type": "gplx",
+      "tasks": "Corner Detection",
+      "source": "Derived from verified outer card boundaries in datasets/gplx/detection",
+      "format": "YOLO Pose (4 keypoints TL,TR,BR,BL)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/gplx/corner_detection",
+      "status": "AVAILABLE",
+      "samples": 336,
+      "size_mb": 17.34,
+      "audit": {
+        "name": "gplx_corner_detection",
+        "path": "datasets/gplx/corner_detection",
+        "size_mb": 17.34,
+        "total_images": 336,
+        "num_classes": 1,
+        "classes": [
+          "gplx_card"
+        ],
+        "splits": {
+          "train": {
+            "images": 268,
+            "labels": 268,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 34,
+            "labels": 34,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 34,
+            "labels": 34,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "gplx_recognition",
+      "name": "GPLX Cropped Field OCR Recognition (Multi-Engine Verified)",
+      "doc_type": "gplx",
+      "tasks": "Text Recognition",
+      "source": "Verified upright crops from datasets/gplx/field_detection (VietOCR+EasyOCR QA)",
+      "format": "images/{train,val,test} + labels/{train,val,test}.txt + gt.txt",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/gplx/recognition",
+      "status": "AVAILABLE",
+      "samples": 1598,
+      "size_mb": 6.72,
+      "audit": {
+        "name": "gplx_recognition",
+        "path": "datasets/gplx/recognition",
+        "size_mb": 6.72,
+        "total_images": 1598,
+        "gt_entries": 1598,
+        "splits": {
+          "train": {
+            "images": 944,
+            "gt_entries": 944,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 320,
+            "gt_entries": 320,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 334,
+            "gt_entries": 334,
+            "missing_files": 0,
+            "bad_annotations": 0
+          }
+        },
+        "needs_review_quarantined": 654,
+        "bad_images": 0,
+        "missing_files": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "status": "AVAILABLE"
+      }
+    },
+    {
+      "id": "gplx_kie",
+      "name": "VietNerm GPLX (BIO NER, Casing Standardized)",
+      "doc_type": "gplx",
+      "tasks": "Key Information Extraction",
+      "source": "https://huggingface.co/datasets/ngocthanhdoan/vietnerm-gplx-dataset",
+      "format": "JSONL (BIO NER)",
+      "license": "MIT",
+      "local_path": "datasets/gplx/kie",
+      "status": "AVAILABLE",
+      "samples": 2000,
+      "size_mb": 2.64,
+      "audit": {
+        "name": "gplx_kie",
+        "path": "datasets/gplx/kie",
+        "size_mb": 2.64,
+        "total_samples": 2000,
+        "extra_jsonl_samples": {},
+        "total_with_extra": 2000,
+        "num_labels": 12,
+        "labels": [
+          "O",
+          "B-address",
+          "B-class",
+          "B-date_of_birth",
+          "B-expiry_date",
+          "B-full_name",
+          "B-id_number",
+          "B-issue_date",
+          "B-nationality",
+          "I-address",
+          "I-full_name",
+          "I-nationality"
+        ],
+        "splits": {
+          "train": {
+            "samples": 1800,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "test": {
+            "samples": 200,
+            "mismatch": 0,
+            "invalid_tags": 0
+          }
+        },
+        "bad_annotations": 0,
+        "tag_distribution": {
+          "B-address": 1578,
+          "B-class": 1999,
+          "B-date_of_birth": 2000,
+          "B-expiry_date": 2000,
+          "B-full_name": 2000,
+          "B-id_number": 2000,
+          "B-issue_date": 1999,
+          "B-nationality": 2422,
+          "I-address": 14493,
+          "I-full_name": 4000,
+          "I-nationality": 2422,
+          "O": 116996
+        }
+      }
+    },
+    {
+      "id": "bhyt_detection",
+      "name": "BHYT Outer Card Document Detection",
+      "doc_type": "bhyt",
+      "tasks": "Document Detection",
+      "source": "cccd-w1yci/bhyt_dataset v1 + vietnamese-card v2 (upgraded to outer card frame)",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/bhyt/detection",
+      "status": "AVAILABLE",
+      "samples": 546,
+      "size_mb": 31.64,
+      "audit": {
+        "name": "bhyt_detection",
+        "path": "datasets/bhyt/detection",
+        "size_mb": 31.64,
+        "total_images": 546,
+        "num_classes": 1,
+        "classes": [
+          "bhyt"
+        ],
+        "splits": {
+          "train": {
+            "images": 436,
+            "labels": 436,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 55,
+            "labels": 55,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 55,
+            "labels": 55,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "bhyt": 546
+        }
+      }
+    },
+    {
+      "id": "bhyt_field_detection",
+      "name": "BHYT Field Detection (8 Fields + bhyt_title, Rotation-Aligned)",
+      "doc_type": "bhyt",
+      "tasks": "Field Detection",
+      "source": "cccd-w1yci/bhyt_dataset v1 + vietnamese-card v2 (0/90/180/270 boxes aligned)",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/bhyt/field_detection",
+      "status": "AVAILABLE",
+      "samples": 546,
+      "size_mb": 31.8,
+      "audit": {
+        "name": "bhyt_field_detection",
+        "path": "datasets/bhyt/field_detection",
+        "size_mb": 31.8,
+        "total_images": 546,
+        "num_classes": 9,
+        "classes": [
+          "dob",
+          "expire_date",
+          "gender",
+          "id",
+          "ihos",
+          "iplace",
+          "issue_date",
+          "name",
+          "bhyt_title"
+        ],
+        "splits": {
+          "train": {
+            "images": 436,
+            "labels": 436,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 55,
+            "labels": 55,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 55,
+            "labels": 55,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "bhyt_title": 546,
+          "dob": 546,
+          "expire_date": 546,
+          "gender": 546,
+          "id": 546,
+          "ihos": 546,
+          "iplace": 546,
+          "issue_date": 546,
+          "name": 546
+        }
+      }
+    },
+    {
+      "id": "bhyt_segmentation",
+      "name": "BHYT Outer Card Polygon Segmentation",
+      "doc_type": "bhyt",
+      "tasks": "Document Segmentation",
+      "source": "Derived from verified outer card boundaries in datasets/bhyt/detection",
+      "format": "YOLO Segmentation",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/bhyt/segmentation",
+      "status": "AVAILABLE",
+      "samples": 546,
+      "size_mb": 31.65,
+      "audit": {
+        "name": "bhyt_segmentation",
+        "path": "datasets/bhyt/segmentation",
+        "size_mb": 31.65,
+        "total_images": 546,
+        "num_classes": 1,
+        "classes": [
+          "bhyt_card"
+        ],
+        "splits": {
+          "train": {
+            "images": 436,
+            "labels": 436,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 55,
+            "labels": 55,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 55,
+            "labels": 55,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "bhyt_corner_detection",
+      "name": "BHYT Outer Card 4-Corner Keypoints",
+      "doc_type": "bhyt",
+      "tasks": "Corner Detection",
+      "source": "Derived from verified outer card boundaries in datasets/bhyt/detection",
+      "format": "YOLO Pose (4 keypoints TL,TR,BR,BL)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/bhyt/corner_detection",
+      "status": "AVAILABLE",
+      "samples": 546,
+      "size_mb": 31.68,
+      "audit": {
+        "name": "bhyt_corner_detection",
+        "path": "datasets/bhyt/corner_detection",
+        "size_mb": 31.68,
+        "total_images": 546,
+        "num_classes": 1,
+        "classes": [
+          "bhyt_card"
+        ],
+        "splits": {
+          "train": {
+            "images": 436,
+            "labels": 436,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 55,
+            "labels": 55,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 55,
+            "labels": 55,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "bhyt_recognition",
+      "name": "BHYT Cropped Field OCR Recognition (Multi-Engine Verified)",
+      "doc_type": "bhyt",
+      "tasks": "Text Recognition",
+      "source": "Verified deskewed crops from datasets/bhyt/field_detection (VietOCR+EasyOCR QA)",
+      "format": "images/{train,val,test} + labels/{train,val,test}.txt + gt.txt",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/bhyt/recognition",
+      "status": "AVAILABLE",
+      "samples": 1891,
+      "size_mb": 8.51,
+      "audit": {
+        "name": "bhyt_recognition",
+        "path": "datasets/bhyt/recognition",
+        "size_mb": 8.51,
+        "total_images": 1891,
+        "gt_entries": 1891,
+        "splits": {
+          "train": {
+            "images": 1159,
+            "gt_entries": 1159,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 366,
+            "gt_entries": 366,
+            "missing_files": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 366,
+            "gt_entries": 366,
+            "missing_files": 0,
+            "bad_annotations": 0
+          }
+        },
+        "needs_review_quarantined": 365,
+        "bad_images": 0,
+        "missing_files": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 1,
+        "status": "AVAILABLE"
+      }
+    },
+    {
+      "id": "bhyt_kie",
+      "name": "Synthetic Vietnamese BHYT BIO NER",
+      "doc_type": "bhyt",
+      "tasks": "Key Information Extraction (Synthetic)",
+      "source": "Project-generated fictional synthetic BHYT text (scripts/data/integrate_p0_p2.py)",
+      "format": "JSONL (BIO NER, synthetic)",
+      "license": "MIT",
+      "local_path": "datasets/bhyt/kie",
+      "status": "SYNTHETIC",
+      "samples": 2000,
+      "size_mb": 2.81,
+      "audit": {
+        "name": "bhyt_kie",
+        "path": "datasets/bhyt/kie",
+        "size_mb": 2.81,
+        "total_samples": 2000,
+        "extra_jsonl_samples": {},
+        "total_with_extra": 2000,
+        "num_labels": 16,
+        "labels": [
+          "O",
+          "B-id_number",
+          "I-id_number",
+          "B-full_name",
+          "I-full_name",
+          "B-date_of_birth",
+          "B-gender",
+          "B-address",
+          "I-address",
+          "B-initial_hospital",
+          "I-initial_hospital",
+          "B-valid_from",
+          "B-five_years_date",
+          "B-issue_date",
+          "B-issue_place",
+          "I-issue_place"
+        ],
+        "splits": {
+          "train": {
+            "samples": 1600,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "val": {
+            "samples": 200,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "test": {
+            "samples": 200,
+            "mismatch": 0,
+            "invalid_tags": 0
+          }
+        },
+        "bad_annotations": 0,
+        "tag_distribution": {
+          "B-address": 1684,
+          "B-date_of_birth": 2000,
+          "B-five_years_date": 2000,
+          "B-full_name": 2000,
+          "B-gender": 2000,
+          "B-id_number": 2000,
+          "B-initial_hospital": 2000,
+          "B-issue_date": 1413,
+          "B-issue_place": 1413,
+          "B-valid_from": 2000,
+          "I-address": 17477,
+          "I-full_name": 4000,
+          "I-initial_hospital": 18969,
+          "I-issue_place": 5477,
+          "O": 76388
+        }
+      }
+    },
+    {
+      "id": "hc_detection",
+      "name": "Passport Page Detection (International + Synthetic Seg)",
+      "doc_type": "hc",
+      "tasks": "Document Detection",
+      "source": "UniqueData/generated-passports-segmentation + trainid/passport-detection-vvcwn + phiphi-20ww6/passport-page-mrz-detection",
+      "format": "YOLOv8 Detection (images/labels train/val/test)",
+      "license": "CC BY 4.0 / CC BY-NC-ND 4.0",
+      "local_path": "datasets/hc/detection",
+      "status": "AVAILABLE",
+      "samples": 157,
+      "size_mb": 19.52,
+      "audit": {
+        "name": "hc_detection",
+        "path": "datasets/hc/detection",
+        "size_mb": 19.52,
+        "total_images": 157,
+        "num_classes": 1,
+        "classes": [
+          "passport_info_page"
+        ],
+        "splits": {
+          "train": {
+            "images": 128,
+            "labels": 128,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 13,
+            "labels": 13,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 16,
+            "labels": 16,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "passport_info_page": 158
+        }
+      }
+    },
+    {
+      "id": "hc_classification",
+      "name": "Passport Origin Classification (VN vs International)",
+      "doc_type": "hc",
+      "tasks": "Document Classification",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + UniqueData VN + trainid + phiphi + sizhkhy + arnaudstiegler US test shard",
+      "format": "ImageFolder (train/val/test)",
+      "license": "MIT / CC BY 4.0 / Apache-2.0 / CC BY-NC-ND 4.0",
+      "local_path": "datasets/hc/classification",
+      "status": "AVAILABLE",
+      "samples": 481,
+      "size_mb": 204.41,
+      "audit": {
+        "name": "hc_classification",
+        "path": "datasets/hc/classification",
+        "size_mb": 204.41,
+        "total_images": 481,
+        "classes": [
+          "intl_passport",
+          "vn_passport"
+        ],
+        "splits": {
+          "train": 389,
+          "val": 45,
+          "test": 47
+        },
+        "class_distribution": {
+          "intl_passport": 317,
+          "vn_passport": 164
+        },
+        "bad_images": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0
+      }
+    },
+    {
+      "id": "hc_field_detection",
+      "name": "Passport Field & MRZ Detection (VN Synthetic + Intl MRZ)",
+      "doc_type": "hc",
+      "tasks": "Field Detection, MRZ Detection",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + phiphi-20ww6/passport-page-mrz-detection + passport-exn5h/mrz-detection-29c4e-d5trv",
+      "format": "YOLOv8 Detection + JSONL transcriptions",
+      "license": "MIT / CC BY 4.0",
+      "local_path": "datasets/hc/field_detection",
+      "status": "AVAILABLE",
+      "samples": 276,
+      "size_mb": 83.66,
+      "audit": {
+        "name": "hc_field_detection",
+        "path": "datasets/hc/field_detection",
+        "size_mb": 83.66,
+        "total_images": 276,
+        "num_classes": 10,
+        "classes": [
+          "fullname",
+          "nationality",
+          "pob",
+          "dob",
+          "sex",
+          "cmnd",
+          "passportid",
+          "nameid",
+          "passportid2",
+          "mrz"
+        ],
+        "splits": {
+          "train": {
+            "images": 220,
+            "labels": 220,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 26,
+            "labels": 26,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 30,
+            "labels": 30,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 5,
+        "perceptual_cross_split_leakage_groups": 5,
+        "class_distribution": {
+          "cmnd": 144,
+          "dob": 143,
+          "fullname": 144,
+          "mrz": 133,
+          "nameid": 144,
+          "nationality": 139,
+          "passportid": 142,
+          "passportid2": 137,
+          "pob": 144,
+          "sex": 144
+        }
+      }
+    },
+    {
+      "id": "hc_segmentation",
+      "name": "Passport Segmentation",
+      "doc_type": "hc",
+      "tasks": "Document Segmentation / Perspective Correction",
+      "source": "https://huggingface.co/datasets/UniqueData/generated-passports-segmentation",
+      "format": "YOLO Segmentation",
+      "license": "CC BY-NC-ND 4.0",
+      "local_path": "datasets/hc/segmentation",
+      "status": "AVAILABLE",
+      "samples": 22,
+      "size_mb": 15.5,
+      "audit": {
+        "name": "hc_segmentation",
+        "path": "datasets/hc/segmentation",
+        "size_mb": 15.5,
+        "total_images": 22,
+        "num_classes": 1,
+        "classes": [
+          "passport_info_page"
+        ],
+        "splits": {
+          "train": {
+            "images": 18,
+            "labels": 18,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 2,
+            "labels": 2,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 2,
+            "labels": 2,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "hc_corner_detection",
+      "name": "Passport 4-Corner Pose",
+      "doc_type": "hc",
+      "tasks": "Corner Detection, Perspective Correction",
+      "source": "https://huggingface.co/datasets/UniqueData/generated-passports-segmentation",
+      "format": "YOLO Pose (4 keypoints)",
+      "license": "CC BY-NC-ND 4.0",
+      "local_path": "datasets/hc/corner_detection",
+      "status": "AVAILABLE",
+      "samples": 22,
+      "size_mb": 15.5,
+      "audit": {
+        "name": "hc_corner_detection",
+        "path": "datasets/hc/corner_detection",
+        "size_mb": 15.5,
+        "total_images": 22,
+        "num_classes": 1,
+        "classes": [
+          "passport_info_page"
+        ],
+        "splits": {
+          "train": {
+            "images": 18,
+            "labels": 18,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 2,
+            "labels": 2,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 2,
+            "labels": 2,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "hc_recognition",
+      "name": "Passport OCR Recognition (VN Fields + MRZ + Intl Entity Words)",
+      "doc_type": "hc",
+      "tasks": "Text Recognition (Passport + MRZ)",
+      "source": "khoaliamle/Synthetic-Passport-Dataset + UniqueData MRZ + sizhkhy/passports",
+      "format": "Image crops + gt_all.txt / vietnamese_gt.txt / international_gt.txt / gt.txt",
+      "license": "MIT / CC BY-NC-ND 4.0",
+      "local_path": "datasets/hc/recognition",
+      "status": "AVAILABLE",
+      "samples": 2654,
+      "size_mb": 11.69,
+      "audit": {
+        "name": "hc_recognition",
+        "path": "datasets/hc/recognition",
+        "size_mb": 11.69,
+        "total_images": 2654,
+        "mrz_crop_images": 40,
+        "mrz_line_crop_images": 80,
+        "mrz_gt_entries": 80,
+        "vietnamese_field_crops": 1281,
+        "vietnamese_gt_entries": 1281,
+        "international_word_crops": 1293,
+        "international_gt_entries": 1293,
+        "gt_all_entries": 2654,
+        "missing_gt_files": 0,
+        "bad_images": 0,
+        "bad_annotations": 0
+      }
+    },
+    {
+      "id": "hc_kie",
+      "name": "Passport BIO NER (VN Synthetic + Intl sizhkhy + Intl US Synthetic)",
+      "doc_type": "hc",
+      "tasks": "Key Information Extraction",
+      "source": "Synthetic VN NER + khoaliamle + sizhkhy/passports + arnaudstiegler/synthetic_us_passports_easy (test shard)",
+      "format": "JSONL (BIO NER)",
+      "license": "MIT / Apache-2.0",
+      "local_path": "datasets/hc/kie",
+      "status": "AVAILABLE",
+      "samples": 713,
+      "size_mb": 0.57,
+      "audit": {
+        "name": "hc_kie",
+        "path": "datasets/hc/kie",
+        "size_mb": 0.57,
+        "total_samples": 300,
+        "extra_jsonl_samples": {
+          "international/sizhkhy_train.jsonl": 100,
+          "international/sizhkhy_val.jsonl": 9,
+          "international/us_synthetic.jsonl": 160,
+          "vn_passport_fields_extra.jsonl": 144
+        },
+        "total_with_extra": 713,
+        "num_labels": 16,
+        "labels": [
+          "O",
+          "B-id_number",
+          "I-id_number",
+          "B-full_name",
+          "I-full_name",
+          "B-date_of_birth",
+          "B-gender",
+          "B-nationality",
+          "I-nationality",
+          "B-place_of_origin",
+          "I-place_of_origin",
+          "B-place_of_residence",
+          "I-place_of_residence",
+          "B-issue_date",
+          "B-expiry_date",
+          "B-mrz"
+        ],
+        "splits": {
+          "train": {
+            "samples": 240,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "val": {
+            "samples": 30,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "test": {
+            "samples": 30,
+            "mismatch": 0,
+            "invalid_tags": 0
+          }
+        },
+        "bad_annotations": 0,
+        "tag_distribution": {
+          "B-date_of_birth": 300,
+          "B-expiry_date": 300,
+          "B-full_name": 300,
+          "B-id_number": 300,
+          "B-mrz": 600,
+          "B-nationality": 300,
+          "B-place_of_origin": 300,
+          "I-full_name": 600,
+          "I-nationality": 300,
+          "I-place_of_origin": 390,
+          "O": 4800
+        }
+      }
+    },
+    {
+      "id": "vintext",
+      "name": "VinText (Shared Vietnamese OCR)",
+      "doc_type": "shared",
+      "tasks": "Text Detection, Text Recognition",
+      "source": "https://github.com/VinAIResearch/dict-guided (SEACrowd/vintext)",
+      "format": "ICDAR/PaddleOCR det + 42,868 word crops & gt.txt",
+      "license": "AGPL-3.0",
+      "local_path": "datasets/shared/vintext",
+      "status": "AVAILABLE",
+      "samples": 2000,
+      "size_mb": 1164.69,
+      "audit": {
+        "name": "vintext",
+        "path": "datasets/shared/vintext",
+        "size_mb": 1164.69,
+        "total_images": 2000,
+        "total_text_instances": 56084,
+        "masked_unreadable_instances": 12984,
+        "detection_splits": {
+          "train": {
+            "images": 1200,
+            "missing_files": 0,
+            "bad_images": 0,
+            "text_instances": 35094
+          },
+          "val": {
+            "images": 300,
+            "missing_files": 0,
+            "bad_images": 0,
+            "text_instances": 8737
+          },
+          "test": {
+            "images": 500,
+            "missing_files": 0,
+            "bad_images": 0,
+            "text_instances": 12253
+          }
+        },
+        "recognition_total_crops": 42868,
+        "recognition_splits": {
+          "train": {
+            "gt_entries": 25662,
+            "image_files": 25662
+          },
+          "val": {
+            "gt_entries": 7170,
+            "image_files": 7170
+          },
+          "test": {
+            "gt_entries": 10036,
+            "image_files": 10036
+          }
+        },
+        "recognition_mismatch": 0,
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "midv500_segmentation",
+      "name": "MIDV-500 HF Segmentation Subset",
+      "doc_type": "shared",
+      "tasks": "Document Segmentation (foreign IDs)",
+      "source": "Hugging Face Parquet (MIDV-500 subset)",
+      "format": "YOLO Segmentation",
+      "license": "MIT",
+      "local_path": "datasets/shared/midv500/segmentation",
+      "status": "AVAILABLE",
+      "samples": 297,
+      "size_mb": 121.29,
+      "audit": {
+        "name": "midv500_segmentation",
+        "path": "datasets/shared/midv500/segmentation",
+        "size_mb": 121.29,
+        "total_images": 297,
+        "num_classes": 1,
+        "classes": [
+          "idcard"
+        ],
+        "splits": {
+          "train": {
+            "images": 237,
+            "labels": 237,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 60,
+            "labels": 60,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "midv500_corner_detection",
+      "name": "MIDV-500 HF Exact 4-Corner Pose",
+      "doc_type": "shared",
+      "tasks": "Corner Detection, Perspective Correction",
+      "source": "Hugging Face Parquet (MIDV-500 subset)",
+      "format": "YOLO Pose (4 keypoints)",
+      "license": "MIT",
+      "local_path": "datasets/shared/midv500/corner_detection",
+      "status": "AVAILABLE",
+      "samples": 282,
+      "size_mb": 115.19,
+      "audit": {
+        "name": "midv500_corner_detection",
+        "path": "datasets/shared/midv500/corner_detection",
+        "size_mb": 115.19,
+        "total_images": 282,
+        "num_classes": 1,
+        "classes": [
+          "idcard"
+        ],
+        "splits": {
+          "train": {
+            "images": 228,
+            "labels": 228,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 54,
+            "labels": 54,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "shared_foreign_id_seg",
+      "name": "Foreign ID Card Segmentation Reference (Taiwan ROC ID)",
+      "doc_type": "shared",
+      "tasks": "Document Segmentation (foreign IDs)",
+      "source": "https://universe.roboflow.com/idcard-vuoth/id_card_segment/dataset/2",
+      "format": "YOLO Segmentation (taiwan_id_front, taiwan_id_back)",
+      "license": "CC BY 4.0",
+      "local_path": "datasets/shared/foreign_id_seg",
+      "status": "AVAILABLE",
+      "samples": 108,
+      "size_mb": 5.9,
+      "audit": {
+        "name": "shared_foreign_id_seg",
+        "path": "datasets/shared/foreign_id_seg",
+        "size_mb": 5.9,
+        "total_images": 108,
+        "num_classes": 2,
+        "classes": [
+          "taiwan_id_front",
+          "taiwan_id_back"
+        ],
+        "splits": {
+          "train": {
+            "images": 83,
+            "labels": 83,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 12,
+            "labels": 12,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 13,
+            "labels": 13,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "shared_corner_detection",
+      "name": "Card & Document 4-Corner Keypoint Benchmark",
+      "doc_type": "shared",
+      "tasks": "Corner Detection, Perspective Correction",
+      "source": "colins-workspace/card-corner-keypoint + mapo80/DocCornerDataset (test shard 0)",
+      "format": "YOLO Pose (4 keypoints TL,TR,BR,BL)",
+      "license": "CC BY 4.0 / Research use only",
+      "local_path": "datasets/shared/corner_detection",
+      "status": "AVAILABLE",
+      "samples": 976,
+      "size_mb": 267.5,
+      "audit": {
+        "name": "shared_corner_detection",
+        "path": "datasets/shared/corner_detection",
+        "size_mb": 267.5,
+        "total_images": 976,
+        "num_classes": 1,
+        "classes": [
+          "document_or_card"
+        ],
+        "splits": {
+          "train": {
+            "images": 782,
+            "labels": 782,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 97,
+            "labels": 97,
+            "bad_images": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 97,
+            "labels": 97,
+            "bad_images": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0
+      }
+    },
+    {
+      "id": "shared_orientation",
+      "name": "Document Orientation Classification (0/90/180/270)",
+      "doc_type": "shared",
+      "tasks": "Orientation Classification",
+      "source": "Group-split rotations of verified upright BHYT, HC, and Synthetic Mockups",
+      "format": "ImageFolder (train/val/test)",
+      "license": "CC BY 4.0 / MIT",
+      "local_path": "datasets/shared/orientation",
+      "status": "AVAILABLE",
+      "samples": 3512,
+      "size_mb": 230.04,
+      "audit": {
+        "name": "shared_orientation",
+        "path": "datasets/shared/orientation",
+        "size_mb": 230.04,
+        "total_images": 3512,
+        "classes": [
+          "0",
+          "180",
+          "270",
+          "90"
+        ],
+        "splits": {
+          "train": 2504,
+          "val": 520,
+          "test": 488
+        },
+        "class_distribution": {
+          "0": 878,
+          "180": 878,
+          "270": 878,
+          "90": 878
+        },
+        "bad_images": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0
+      }
+    },
+    {
+      "id": "synthetic_mockups_detection",
+      "name": "Watermarked Vietnamese ID Mockups (Detection/Seg/Pose/Cls)",
+      "doc_type": "shared",
+      "tasks": "Prototype Detection, Classification, Segmentation, Corner Detection",
+      "source": "Project-generated (scripts/data/generate_synthetic_docs.py)",
+      "format": "YOLOv8 Det / Seg / Pose / ImageFolder",
+      "license": "MIT",
+      "local_path": "datasets/shared/synthetic_mockups",
+      "status": "SYNTHETIC",
+      "samples": 240,
+      "size_mb": 55.69,
+      "audit": {
+        "name": "synthetic_mockups_detection",
+        "path": "datasets/shared/synthetic_mockups/detection",
+        "size_mb": 55.69,
+        "total_images": 240,
+        "num_classes": 9,
+        "classes": [
+          "cccd_front",
+          "cccd_back",
+          "cancuoc_front",
+          "cancuoc_back",
+          "cmnd_front",
+          "cmnd_back",
+          "gplx_front",
+          "gplx_back",
+          "passport_info_page"
+        ],
+        "splits": {
+          "train": {
+            "images": 144,
+            "labels": 144,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "val": {
+            "images": 48,
+            "labels": 48,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          },
+          "test": {
+            "images": 48,
+            "labels": 48,
+            "missing_labels": 0,
+            "extra_labels": 0,
+            "bad_images": 0,
+            "empty_labels": 0,
+            "bad_annotations": 0
+          }
+        },
+        "bad_images": 0,
+        "empty_labels": 0,
+        "bad_annotations": 0,
+        "sha256_duplicate_groups": 0,
+        "sha256_cross_split_leakage_groups": 0,
+        "perceptual_near_dup_groups": 0,
+        "perceptual_cross_split_leakage_groups": 0,
+        "class_distribution": {
+          "cancuoc_back": 30,
+          "cancuoc_front": 30,
+          "cccd_back": 30,
+          "cmnd_back": 30,
+          "cmnd_front": 30,
+          "gplx_back": 30,
+          "gplx_front": 30,
+          "passport_info_page": 30
+        }
+      }
+    },
+    {
+      "id": "synthetic_mockups_kie",
+      "name": "Synthetic CanCuoc & CMND BIO NER",
+      "doc_type": "shared",
+      "tasks": "Key Information Extraction",
+      "source": "Project-generated (scripts/data/generate_synthetic_docs.py)",
+      "format": "JSONL (BIO NER)",
+      "license": "MIT",
+      "local_path": "datasets/shared/synthetic_mockups/kie",
+      "status": "SYNTHETIC",
+      "samples": 600,
+      "size_mb": 0.41,
+      "audit": {
+        "name": "synthetic_mockups_kie",
+        "path": "datasets/shared/synthetic_mockups/kie",
+        "size_mb": 0.41,
+        "total_samples": 600,
+        "extra_jsonl_samples": {},
+        "total_with_extra": 600,
+        "num_labels": 16,
+        "labels": [
+          "O",
+          "B-id_number",
+          "I-id_number",
+          "B-full_name",
+          "I-full_name",
+          "B-date_of_birth",
+          "B-gender",
+          "B-nationality",
+          "I-nationality",
+          "B-place_of_origin",
+          "I-place_of_origin",
+          "B-place_of_residence",
+          "I-place_of_residence",
+          "B-issue_date",
+          "B-expiry_date",
+          "B-mrz"
+        ],
+        "splits": {
+          "train": {
+            "samples": 480,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "val": {
+            "samples": 60,
+            "mismatch": 0,
+            "invalid_tags": 0
+          },
+          "test": {
+            "samples": 60,
+            "mismatch": 0,
+            "invalid_tags": 0
+          }
+        },
+        "bad_annotations": 0,
+        "tag_distribution": {
+          "B-date_of_birth": 600,
+          "B-full_name": 600,
+          "B-gender": 300,
+          "B-id_number": 600,
+          "B-issue_date": 600,
+          "B-nationality": 300,
+          "B-place_of_origin": 300,
+          "B-place_of_residence": 600,
+          "I-full_name": 1200,
+          "I-nationality": 300,
+          "I-place_of_origin": 382,
+          "I-place_of_residence": 3014,
+          "O": 10500
+        }
+      }
+    },
+    {
+      "id": "end_to_end",
+      "name": "End-to-End Evaluation Stress-Test Set (30 x 4 Doc Types)",
+      "doc_type": "evaluation",
+      "tasks": "End-to-End Evaluation",
+      "source": "Project-generated independent stress-test samples (blur/tilt/low-light/glare/textured_bg)",
+      "format": "JPG + JSONL (120 samples)",
+      "license": "MIT",
+      "local_path": "datasets/evaluation/end_to_end",
+      "status": "SYNTHETIC",
+      "samples": 120,
+      "size_mb": 27.76,
+      "audit": {
+        "name": "end_to_end_evaluation",
+        "path": "datasets/evaluation/end_to_end",
+        "size_mb": 27.76,
+        "total_samples": 120,
+        "bad_images": 0,
+        "doc_group_distribution": {
+          "bhyt": 30,
+          "cccd": 30,
+          "gplx": 30,
+          "hc": 30
+        },
+        "class_distribution": {
+          "bhyt_card": 30,
+          "cancuoc_back": 5,
+          "cancuoc_front": 5,
+          "cccd_back": 5,
+          "cccd_front": 5,
+          "cmnd_back": 5,
+          "cmnd_front": 5,
+          "gplx_back": 15,
+          "gplx_front": 15,
+          "passport_info_page": 30
+        }
+      }
+    }
+  ]
+}
