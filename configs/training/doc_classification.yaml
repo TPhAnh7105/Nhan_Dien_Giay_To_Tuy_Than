@@ -1,0 +1,30 @@
+# YOLOv8n-cls Document Classification Config (RTX 3050 Laptop 4GB VRAM)
+task_name: document_classification
+model: yolov8n-cls.pt
+data: training_data/document_classification
+project: runs/document_classification
+name: yolov8n_cls_baseline
+epochs: 50
+patience: 15
+imgsz: 320
+batch: 16
+amp: true
+device: 0
+workers: 2
+seed: 42
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+# Preserve document text orientation & chirality (no horizontal/vertical flip)
+fliplr: 0.0
+flipud: 0.0
+degrees: 12.0
+translate: 0.08
+scale: 0.15
+shear: 2.0
+perspective: 0.0
+mosaic: 0.0
+mixup: 0.0
+hsv_h: 0.015
+hsv_s: 0.35
+hsv_v: 0.35

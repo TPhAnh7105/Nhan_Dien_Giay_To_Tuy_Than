@@ -1,0 +1,234 @@
+{
+  "task": "document_classification",
+  "selected_experiment": "document_classification",
+  "model_architecture": "yolov8n-cls.pt",
+  "best_checkpoint_ref": "runs/document_classification/yolov8n_cls_baseline/weights/best.pt",
+  "last_checkpoint_ref": "runs/document_classification/yolov8n_cls_baseline/weights/last.pt",
+  "checkpoint_sha256": "61e3b680a468587f98eb1f69fe46963c3ba2bb289fa43b580db5e73f9db72a6e",
+  "config_path": "configs/training/doc_classification.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "training_data/document_classification/class_distribution.json",
+  "input_preprocessing": {
+    "resize": "320x320 RGB center/crop /255"
+  },
+  "output_schema": "6 classes probs [cccd_front, cccd_back, gplx, bhyt, vn_passport, intl_passport]",
+  "training_seed": 42,
+  "best_epoch": 17,
+  "model_size_mb": 2.84,
+  "peak_vram_mb": 377.13,
+  "train_seconds": 665.77,
+  "val_metrics_summary": {
+    "samples": 232,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "per_class": {
+      "bhyt": {
+        "support": 55,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cccd_back": {
+        "support": 58,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cccd_front": {
+        "support": 54,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "gplx": {
+        "support": 34,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "intl_passport": {
+        "support": 27,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "vn_passport": {
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        55,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        58,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        54,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        34,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "exact_match": 1.0,
+    "latency_ms_per_img": 16.346,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "test_metrics_summary": {
+    "samples": 229,
+    "accuracy": 0.9956,
+    "precision_macro": 0.9946,
+    "recall_macro": 0.9972,
+    "f1_macro": 0.9959,
+    "per_class": {
+      "bhyt": {
+        "support": 55,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "cccd_back": {
+        "support": 60,
+        "precision": 1.0,
+        "recall": 0.9833,
+        "f1": 0.9916
+      },
+      "cccd_front": {
+        "support": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "gplx": {
+        "support": 34,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "intl_passport": {
+        "support": 30,
+        "precision": 0.9677,
+        "recall": 1.0,
+        "f1": 0.9836
+      },
+      "vn_passport": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        55,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        59,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        48,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        34,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "exact_match": 0.9956,
+    "latency_ms_per_img": 19.369,
+    "failed_count": 1,
+    "failed_samples": [
+      {
+        "sample": "cccd_back/cccd_cls_test_fld_cccd_mrz_test_0000.jpg",
+        "true": "cccd_back",
+        "pred": "intl_passport",
+        "conf": 1.0
+      }
+    ]
+  },
+  "val_stress_metrics": {},
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

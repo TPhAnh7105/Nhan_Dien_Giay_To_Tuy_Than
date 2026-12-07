@@ -43,10 +43,17 @@ New folder/
 *.bin
 *.safetensors
 
-# Training runs, weights & logs (keep lightweight summary/registry JSONs if added)
-runs/
-models/
+# Training runs, weights & logs (keep lightweight summary/registry JSONs & CSVs)
+runs/*
+!runs/model_comparison.csv
+!runs/error_analysis.json
+!runs/full_training_summary.json
+!runs/baseline_evaluation_smoke.json
+models/*
+!models/*/
+!models/*/*.json
 !models/model_registry.json
+models/pretrained/
 checkpoints/
 logs/
 

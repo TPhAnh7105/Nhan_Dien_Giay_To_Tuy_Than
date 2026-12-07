@@ -1,0 +1,404 @@
+{
+  "task": "kie",
+  "selected_experiment": "kie_real_plus_synthetic",
+  "model_architecture": "PhoBERT (vinai/phobert-base)",
+  "best_checkpoint_ref": "runs/kie/real_plus_synthetic/best_checkpoint",
+  "last_checkpoint_ref": "",
+  "checkpoint_sha256": "5439dad60ce459f108325923420414a6e7f7cecf0960d3735ab8dee590b480cc",
+  "config_path": "configs/training/phobert_kie.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "training_data/kie/labels.json",
+  "input_preprocessing": {
+    "tokenizer": "vinai/phobert-base",
+    "max_length": 256
+  },
+  "output_schema": "31 BIO NER tags over 15 canonical entity types",
+  "training_seed": 42,
+  "best_epoch": 1,
+  "model_size_mb": 514.78,
+  "peak_vram_mb": 2963.06,
+  "train_seconds": 462.96,
+  "val_metrics_summary": {
+    "samples": 616,
+    "true_entities": 5032,
+    "pred_entities": 5032,
+    "precision": 0.9996,
+    "recall": 0.9996,
+    "f1": 0.9996,
+    "exact_match": 0.9935,
+    "val_loss": 0.0037,
+    "latency_ms_per_sample": 18.42,
+    "per_entity": {
+      "date_of_birth": {
+        "support": 616,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "expiry_date": {
+        "support": 367,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "five_years_date": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "full_name": {
+        "support": 616,
+        "precision": 0.9984,
+        "recall": 1.0,
+        "f1": 0.9992
+      },
+      "gender": {
+        "support": 387,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "id_number": {
+        "support": 616,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "initial_hospital": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "issue_date": {
+        "support": 340,
+        "precision": 1.0,
+        "recall": 0.9971,
+        "f1": 0.9985
+      },
+      "issue_place": {
+        "support": 141,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "license_class": {
+        "support": 199,
+        "precision": 0.995,
+        "recall": 0.995,
+        "f1": 0.995
+      },
+      "mrz": {
+        "support": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nationality": {
+        "support": 454,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "place_of_origin": {
+        "support": 168,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "place_of_residence": {
+        "support": 468,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "valid_from": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "per_doc_type": {
+      "bhyt": {
+        "samples": 200,
+        "true_entities": 1851,
+        "pred_entities": 1851,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      },
+      "cccd": {
+        "samples": 187,
+        "true_entities": 1349,
+        "pred_entities": 1350,
+        "precision": 0.9993,
+        "recall": 1.0,
+        "f1": 0.9996,
+        "exact_match": 0.9947
+      },
+      "gplx": {
+        "samples": 199,
+        "true_entities": 1592,
+        "pred_entities": 1591,
+        "precision": 0.9994,
+        "recall": 0.9987,
+        "f1": 0.9991,
+        "exact_match": 0.9849
+      },
+      "hc": {
+        "samples": 30,
+        "true_entities": 240,
+        "pred_entities": 240,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      }
+    },
+    "real_slice": {
+      "samples": 386,
+      "true_entities": 2941,
+      "pred_entities": 2941,
+      "precision": 0.9993,
+      "recall": 0.9993,
+      "f1": 0.9993,
+      "exact_match": 0.9896
+    },
+    "synthetic_slice": {
+      "samples": 230,
+      "true_entities": 2091,
+      "pred_entities": 2091,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    "failed_count": 4,
+    "failed_samples_no_pii": [
+      {
+        "sample_id": "cccd_kie:train:392",
+        "doc_type": "cccd",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:train:848",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:train:1280",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:train:1410",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      }
+    ]
+  },
+  "test_metrics_summary": {
+    "samples": 630,
+    "true_entities": 5182,
+    "pred_entities": 5186,
+    "precision": 0.9988,
+    "recall": 0.9996,
+    "f1": 0.9992,
+    "exact_match": 0.9905,
+    "val_loss": 0.0038,
+    "latency_ms_per_sample": 18.989,
+    "per_entity": {
+      "date_of_birth": {
+        "support": 630,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "expiry_date": {
+        "support": 387,
+        "precision": 0.9974,
+        "recall": 1.0,
+        "f1": 0.9987
+      },
+      "five_years_date": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "full_name": {
+        "support": 630,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "gender": {
+        "support": 400,
+        "precision": 0.9975,
+        "recall": 1.0,
+        "f1": 0.9988
+      },
+      "id_number": {
+        "support": 630,
+        "precision": 0.9953,
+        "recall": 1.0,
+        "f1": 0.9976
+      },
+      "initial_hospital": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "issue_date": {
+        "support": 343,
+        "precision": 1.0,
+        "recall": 0.9971,
+        "f1": 0.9985
+      },
+      "issue_place": {
+        "support": 143,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "license_class": {
+        "support": 200,
+        "precision": 0.995,
+        "recall": 0.995,
+        "f1": 0.995
+      },
+      "mrz": {
+        "support": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nationality": {
+        "support": 471,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "place_of_origin": {
+        "support": 187,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "place_of_residence": {
+        "support": 501,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "valid_from": {
+        "support": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "per_doc_type": {
+      "bhyt": {
+        "samples": 200,
+        "true_entities": 1871,
+        "pred_entities": 1871,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      },
+      "cccd": {
+        "samples": 200,
+        "true_entities": 1471,
+        "pred_entities": 1472,
+        "precision": 0.9993,
+        "recall": 1.0,
+        "f1": 0.9997,
+        "exact_match": 0.995
+      },
+      "gplx": {
+        "samples": 200,
+        "true_entities": 1600,
+        "pred_entities": 1603,
+        "precision": 0.9969,
+        "recall": 0.9988,
+        "f1": 0.9978,
+        "exact_match": 0.975
+      },
+      "hc": {
+        "samples": 30,
+        "true_entities": 240,
+        "pred_entities": 240,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match": 1.0
+      }
+    },
+    "real_slice": {
+      "samples": 400,
+      "true_entities": 3071,
+      "pred_entities": 3075,
+      "precision": 0.998,
+      "recall": 0.9993,
+      "f1": 0.9987,
+      "exact_match": 0.985
+    },
+    "synthetic_slice": {
+      "samples": 230,
+      "true_entities": 2111,
+      "pred_entities": 2111,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    "failed_count": 6,
+    "failed_samples_no_pii": [
+      {
+        "sample_id": "cccd_kie:test:118",
+        "doc_type": "cccd",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:test:4",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:test:11",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:test:79",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:test:85",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      },
+      {
+        "sample_id": "gplx_kie:test:129",
+        "doc_type": "gplx",
+        "is_synthetic": false
+      }
+    ]
+  },
+  "val_stress_metrics": {},
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

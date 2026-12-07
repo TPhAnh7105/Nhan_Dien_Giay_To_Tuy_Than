@@ -3,6 +3,16 @@
     "eligible": false,
     "reason": "ZIP file not present"
   },
-  "delete_candidates": [],
+  "delete_candidates": [
+    {
+      "path": "scripts/training/__pycache__",
+      "type": "dir",
+      "size_bytes": 19226,
+      "sha256": "directory_tree",
+      "reason": "Regenerable Python cache (__pycache__)",
+      "canonical_kept": "Source .py files in scripts/",
+      "safety": "SAFE_DELETE"
+    }
+  ],
   "review_required": []
 }

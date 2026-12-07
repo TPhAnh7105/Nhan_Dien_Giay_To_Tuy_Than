@@ -1,0 +1,18 @@
+task,stage,model,primary_metric,val_score,test_score,latency_ms,peak_vram_mb,model_size_mb,train_seconds
+document_detection,smoke_2ep,yolov8n.pt,mAP@50,0.0717,-,13.465,-,-,49.84
+corner_detection,smoke_2ep,yolov8n-pose.pt,Pose mAP@50,0.3539,-,26.816,-,-,52.65
+orientation,smoke_2ep,yolov8n-cls.pt,Top1 Acc,1.0,-,8.404,-,-,165.8
+field_detection,smoke_2ep,yolov8s.pt,mAP@50,0.2603,-,59.738,-,-,92.2
+text_recognition,smoke_2ep,VietOCR (vgg_transformer),CER,0.0379,-,50.321,-,-,35.39
+kie,smoke_2ep,PhoBERT (vinai/phobert-base),Entity F1,0.0,-,14.819,-,-,17.06
+document_detection,full_train,yolov8n.pt,mAP@50,0.995,0.9713,16.706,989.08,6.2,459.66
+document_classification,full_train,yolov8n-cls.pt,Accuracy,1.0,0.9956,19.369,377.13,2.84,665.77
+corner_detection,full_train,yolov8n-pose.pt,Pose mAP@50,0.9937,0.9939,143.714,987.82,6.1,4758.56
+orientation,full_train,yolov8n-cls.pt,Accuracy,1.0,1.0,12.224,414.58,2.83,486.46
+field_detection,full_train,yolov8s.pt,mAP@50,0.9877,0.9843,150.078,1824.19,21.48,2207.57
+text_recognition,pretrained,VietOCR (vgg_transformer),CER,0.0493,0.0034,25.2,0,-,0
+text_recognition,full_mixed_non_pseudo,VietOCR (vgg_transformer),CER,0.0395,0.0194,53.478,1015.15,144.76,782.41
+text_recognition,full_domain_vn_id,VietOCR (vgg_transformer),CER,0.0285,0.0052,37.149,1194.69,144.76,3395.53
+kie,rule_regex_baseline,Rule+Regex,Entity F1,0.4587,0.4564,0.467,0,0,0
+kie,full_real_only,PhoBERT (vinai/phobert-base),Entity F1,0.9986,0.9989,22.819,2956.88,514.78,1256.98
+kie,full_real_plus_syn,PhoBERT (vinai/phobert-base),Entity F1,0.9996,0.9992,18.989,2963.06,514.78,462.96

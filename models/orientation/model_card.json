@@ -1,0 +1,344 @@
+{
+  "task": "orientation",
+  "selected_experiment": "orientation",
+  "model_architecture": "yolov8n-cls.pt",
+  "best_checkpoint_ref": "runs/orientation/yolov8n_cls_baseline/weights/best.pt",
+  "last_checkpoint_ref": "runs/orientation/yolov8n_cls_baseline/weights/last.pt",
+  "checkpoint_sha256": "293d0e0b401cdf70c9c06db8fc3168d7a4d0e82cd86571e94795305153985294",
+  "config_path": "configs/training/orientation_cls.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "training_data/orientation/metadata.json",
+  "input_preprocessing": {
+    "resize": "320x320 RGB /255"
+  },
+  "output_schema": "CW rotation label {0, 90, 180, 270}",
+  "training_seed": 42,
+  "best_epoch": 12,
+  "model_size_mb": 2.83,
+  "peak_vram_mb": 414.58,
+  "train_seconds": 486.46,
+  "val_metrics_summary": {
+    "samples": 464,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "per_class": {
+      "0": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "180": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "270": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "90": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        116,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        116,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        116,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        116
+      ]
+    ],
+    "exact_match": 1.0,
+    "latency_ms_per_img": 10.976,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "test_metrics_summary": {
+    "samples": 428,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "per_class": {
+      "0": {
+        "support": 107,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "180": {
+        "support": 107,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "270": {
+        "support": 107,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "90": {
+        "support": 107,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        107,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        107,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        107,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        107
+      ]
+    ],
+    "exact_match": 1.0,
+    "latency_ms_per_img": 12.224,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "val_stress_metrics": {
+    "samples": 464,
+    "accuracy": 0.9547,
+    "precision_macro": 0.9617,
+    "recall_macro": 0.9547,
+    "f1_macro": 0.9551,
+    "per_class": {
+      "0": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 0.8534,
+        "f1": 0.9209
+      },
+      "180": {
+        "support": 116,
+        "precision": 0.8467,
+        "recall": 1.0,
+        "f1": 0.917
+      },
+      "270": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 0.9655,
+        "f1": 0.9825
+      },
+      "90": {
+        "support": 116,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        99,
+        17,
+        0,
+        0
+      ],
+      [
+        0,
+        116,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        112,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        116
+      ]
+    ],
+    "exact_match": 0.9547,
+    "latency_ms_per_img": 19.114,
+    "failed_count": 21,
+    "failed_samples": [
+      {
+        "sample": "0/bhyt_0128_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.826
+      },
+      {
+        "sample": "0/bhyt_0129_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.9854
+      },
+      {
+        "sample": "0/bhyt_0131_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.5976
+      },
+      {
+        "sample": "0/bhyt_0133_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.9277
+      },
+      {
+        "sample": "0/bhyt_0139_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.9546
+      },
+      {
+        "sample": "0/bhyt_0144_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.9606
+      },
+      {
+        "sample": "0/bhyt_0145_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.8181
+      },
+      {
+        "sample": "0/bhyt_0149_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.8305
+      },
+      {
+        "sample": "0/syn_0476_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.698
+      },
+      {
+        "sample": "0/syn_0477_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.5577
+      },
+      {
+        "sample": "0/syn_0479_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.7515
+      },
+      {
+        "sample": "0/syn_0484_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.6784
+      },
+      {
+        "sample": "0/syn_0489_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.6247
+      },
+      {
+        "sample": "0/syn_0491_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.5367
+      },
+      {
+        "sample": "0/syn_0494_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.4212
+      },
+      {
+        "sample": "0/syn_0495_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.5311
+      },
+      {
+        "sample": "0/syn_0498_0.jpg",
+        "true": "0",
+        "pred": "180",
+        "conf": 0.8048
+      },
+      {
+        "sample": "270/syn_0451_270.jpg",
+        "true": "270",
+        "pred": "180",
+        "conf": 0.5279
+      },
+      {
+        "sample": "270/syn_0464_270.jpg",
+        "true": "270",
+        "pred": "180",
+        "conf": 0.3701
+      },
+      {
+        "sample": "270/syn_0489_270.jpg",
+        "true": "270",
+        "pred": "180",
+        "conf": 0.5516
+      },
+      {
+        "sample": "270/syn_0498_270.jpg",
+        "true": "270",
+        "pred": "180",
+        "conf": 0.9333
+      }
+    ]
+  },
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

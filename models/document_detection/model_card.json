@@ -1,0 +1,131 @@
+{
+  "task": "document_detection",
+  "selected_experiment": "document_detection",
+  "model_architecture": "yolov8n.pt",
+  "best_checkpoint_ref": "runs/document_detection/yolov8n_baseline/weights/best.pt",
+  "last_checkpoint_ref": "runs/document_detection/yolov8n_baseline/weights/last.pt",
+  "checkpoint_sha256": "0a5b37a402a8648ac4c1545340bf75fe5b20aa339096817d1fc18dc7d648a757",
+  "config_path": "configs/training/doc_detection.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "training_data/document_detection/data.yaml",
+  "input_preprocessing": {
+    "resize": "640x640 RGB letterbox /255"
+  },
+  "output_schema": "YOLOv8 Boxes [cccd_front, cccd_back, gplx, bhyt, passport_info_page]",
+  "training_seed": 42,
+  "best_epoch": 71,
+  "model_size_mb": 6.2,
+  "peak_vram_mb": 989.08,
+  "train_seconds": 459.66,
+  "val_metrics_summary": {
+    "results_dict": {
+      "metrics/precision(B)": 0.996,
+      "metrics/recall(B)": 1.0,
+      "metrics/mAP50(B)": 0.995,
+      "metrics/mAP50-95(B)": 0.9754,
+      "fitness": 0.9754,
+      "derived_f1(B)": 0.998
+    },
+    "per_class": {
+      "cccd_front": {
+        "precision": 0.9925,
+        "recall": 1.0,
+        "f1": 0.9962,
+        "ap50": 0.995,
+        "ap50_95": 0.9721
+      },
+      "cccd_back": {
+        "precision": 0.9988,
+        "recall": 1.0,
+        "f1": 0.9994,
+        "ap50": 0.995,
+        "ap50_95": 0.984
+      },
+      "gplx": {
+        "precision": 0.9955,
+        "recall": 1.0,
+        "f1": 0.9977,
+        "ap50": 0.995,
+        "ap50_95": 0.995
+      },
+      "bhyt": {
+        "precision": 0.9975,
+        "recall": 1.0,
+        "f1": 0.9987,
+        "ap50": 0.995,
+        "ap50_95": 0.995
+      },
+      "passport_info_page": {
+        "precision": 0.9957,
+        "recall": 1.0,
+        "f1": 0.9978,
+        "ap50": 0.995,
+        "ap50_95": 0.9309
+      }
+    },
+    "latency_ms_per_img": 13.236,
+    "eval_imgs_checked": 120,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "test_metrics_summary": {
+    "results_dict": {
+      "metrics/precision(B)": 0.9759,
+      "metrics/recall(B)": 0.9844,
+      "metrics/mAP50(B)": 0.9713,
+      "metrics/mAP50-95(B)": 0.9511,
+      "fitness": 0.9511,
+      "derived_f1(B)": 0.9801
+    },
+    "per_class": {
+      "cccd_front": {
+        "precision": 0.9465,
+        "recall": 1.0,
+        "f1": 0.9725,
+        "ap50": 0.995,
+        "ap50_95": 0.995
+      },
+      "cccd_back": {
+        "precision": 1.0,
+        "recall": 0.9846,
+        "f1": 0.9923,
+        "ap50": 0.995,
+        "ap50_95": 0.9744
+      },
+      "gplx": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap50": 0.995,
+        "ap50_95": 0.995
+      },
+      "bhyt": {
+        "precision": 0.9974,
+        "recall": 1.0,
+        "f1": 0.9987,
+        "ap50": 0.995,
+        "ap50_95": 0.995
+      },
+      "passport_info_page": {
+        "precision": 0.9355,
+        "recall": 0.9375,
+        "f1": 0.9365,
+        "ap50": 0.8766,
+        "ap50_95": 0.7963
+      }
+    },
+    "latency_ms_per_img": 16.706,
+    "eval_imgs_checked": 120,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "val_stress_metrics": {},
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

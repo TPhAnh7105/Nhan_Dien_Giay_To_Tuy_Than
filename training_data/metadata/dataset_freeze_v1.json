@@ -1,0 +1,16 @@
+{
+  "version": "phase5_freeze_v1",
+  "artifacts_sha256": {
+    "global_split_manifest": "32524a476cc2481473b2248ef92ea0f4547fed52e1ffd7a469ce71950c06d620",
+    "class_mapping": "15ec66a7600225afdc7ddfe5fb1e44e7c8cab883e250c97cfad1ef8638ec8482",
+    "e2e_ground_truth": "a6b8adb3980bd4a101dc872fdff2dbdfc60e34fbadd5f0d9774de455cbd49020",
+    "doc_det_yaml": "2399f4dd9825e3752e1271dd4978594a7e19cf07444800fd304ae1277f9082c0",
+    "corner_det_yaml": "ffdfc4aab54a604be1b4bf7b5315c93cd42cea6101cd0e64da7d36c19ae70df3",
+    "field_det_yaml": "54f338a3cb3e39bf23cc8848b5a7c5829ffbacd2d8e30a8f395a76670800fe9c",
+    "kie_labels": "4d1e0f1312b627d8f296fefa66c10c275717412691497dc706963fa55ebe470f"
+  },
+  "evaluation_end_to_end_locked": true,
+  "hardlink_integrity_note": "Source files in datasets/ remain unmodified; all training_data/ image files use read-only OS hardlinks or train-only derived files.",
+  "field_detection_vpassport_removed": 144,
+  "field_detection_nc": 24
+}

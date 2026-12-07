@@ -1,14 +1,35 @@
 {
   "splits": {
-    "train": 1212,
+    "train": 1572,
     "val": 148,
     "test": 150
   },
-  "classes": {
-    "cccd_back": 413,
-    "cccd_front": 64,
-    "gplx": 336,
-    "bhyt": 546,
-    "passport_info_page": 158
-  }
+  "classes_by_split": {
+    "train": {
+      "bhyt": 436,
+      "cccd_back": 332,
+      "cccd_front": 314,
+      "gplx": 268,
+      "passport_info_page": 129
+    },
+    "train_negatives": 100,
+    "val": {
+      "bhyt": 55,
+      "cccd_back": 38,
+      "cccd_front": 8,
+      "gplx": 34,
+      "passport_info_page": 13
+    },
+    "val_negatives": 0,
+    "test": {
+      "bhyt": 55,
+      "cccd_back": 43,
+      "cccd_front": 2,
+      "gplx": 34,
+      "passport_info_page": 16
+    },
+    "test_negatives": 0
+  },
+  "train_cccd_front_composited": 260,
+  "train_negative_backgrounds": 100
 }

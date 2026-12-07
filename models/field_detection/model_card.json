@@ -1,0 +1,403 @@
+{
+  "task": "field_detection",
+  "selected_experiment": "field_detection",
+  "model_architecture": "yolov8s.pt",
+  "best_checkpoint_ref": "runs/field_detection/yolov8s_baseline/weights/best.pt",
+  "last_checkpoint_ref": "runs/field_detection/yolov8s_baseline/weights/last.pt",
+  "checkpoint_sha256": "c4c0230288a011382d5d98244bcd2dc882df369e68b3f22e39e99a2af70354fc",
+  "config_path": "configs/training/field_detection.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "training_data/field_detection/data.yaml",
+  "input_preprocessing": {
+    "resize": "640x640 RGB letterbox /255"
+  },
+  "output_schema": "YOLOv8 Boxes across 27 canonical Vietnamese ID & passport field classes",
+  "training_seed": 42,
+  "best_epoch": 87,
+  "model_size_mb": 21.48,
+  "peak_vram_mb": 1824.19,
+  "train_seconds": 2207.57,
+  "val_metrics_summary": {
+    "results_dict": {
+      "metrics/precision(B)": 0.9931,
+      "metrics/recall(B)": 0.9848,
+      "metrics/mAP50(B)": 0.9877,
+      "metrics/mAP50-95(B)": 0.7815,
+      "fitness": 0.7815,
+      "derived_f1(B)": 0.9889
+    },
+    "per_class": {
+      "id": {
+        "precision": 0.9956,
+        "recall": 0.9856,
+        "f1": 0.9906,
+        "ap50": 0.9949,
+        "ap50_95": 0.8084
+      },
+      "name": {
+        "precision": 1.0,
+        "recall": 0.9871,
+        "f1": 0.9935,
+        "ap50": 0.995,
+        "ap50_95": 0.8159
+      },
+      "dob": {
+        "precision": 1.0,
+        "recall": 0.9769,
+        "f1": 0.9883,
+        "ap50": 0.995,
+        "ap50_95": 0.7762
+      },
+      "gender": {
+        "precision": 0.999,
+        "recall": 1.0,
+        "f1": 0.9995,
+        "ap50": 0.995,
+        "ap50_95": 0.6525
+      },
+      "nationality": {
+        "precision": 0.976,
+        "recall": 0.9692,
+        "f1": 0.9726,
+        "ap50": 0.9743,
+        "ap50_95": 0.7499
+      },
+      "origin_place1": {
+        "precision": 0.9914,
+        "recall": 1.0,
+        "f1": 0.9957,
+        "ap50": 0.995,
+        "ap50_95": 0.8673
+      },
+      "origin_place2": {
+        "precision": 1.0,
+        "recall": 0.9923,
+        "f1": 0.9961,
+        "ap50": 0.995,
+        "ap50_95": 0.8011
+      },
+      "current_place1": {
+        "precision": 0.9974,
+        "recall": 1.0,
+        "f1": 0.9987,
+        "ap50": 0.995,
+        "ap50_95": 0.729
+      },
+      "current_place2": {
+        "precision": 1.0,
+        "recall": 0.9715,
+        "f1": 0.9855,
+        "ap50": 0.995,
+        "ap50_95": 0.7363
+      },
+      "address": {
+        "precision": 0.9684,
+        "recall": 0.8,
+        "f1": 0.8762,
+        "ap50": 0.8617,
+        "ap50_95": 0.4732
+      },
+      "issue_date": {
+        "precision": 0.9989,
+        "recall": 1.0,
+        "f1": 0.9995,
+        "ap50": 0.995,
+        "ap50_95": 0.7882
+      },
+      "expire_date": {
+        "precision": 0.9973,
+        "recall": 1.0,
+        "f1": 0.9986,
+        "ap50": 0.995,
+        "ap50_95": 0.786
+      },
+      "issue_place": {
+        "precision": 1.0,
+        "recall": 0.9968,
+        "f1": 0.9984,
+        "ap50": 0.995,
+        "ap50_95": 0.7718
+      },
+      "mrz": {
+        "precision": 0.9912,
+        "recall": 1.0,
+        "f1": 0.9956,
+        "ap50": 0.995,
+        "ap50_95": 0.7352
+      },
+      "id_back": {
+        "precision": 0.9713,
+        "recall": 1.0,
+        "f1": 0.9854,
+        "ap50": 0.995,
+        "ap50_95": 0.842
+      },
+      "personal_identifi": {
+        "precision": 0.9682,
+        "recall": 1.0,
+        "f1": 0.9838,
+        "ap50": 0.995,
+        "ap50_95": 0.8394
+      },
+      "license_level": {
+        "precision": 0.9976,
+        "recall": 1.0,
+        "f1": 0.9988,
+        "ap50": 0.995,
+        "ap50_95": 0.7724
+      },
+      "issue_day": {
+        "precision": 0.994,
+        "recall": 0.9706,
+        "f1": 0.9821,
+        "ap50": 0.975,
+        "ap50_95": 0.8102
+      },
+      "issue_month": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap50": 0.995,
+        "ap50_95": 0.8288
+      },
+      "issue_year": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap50": 0.995,
+        "ap50_95": 0.8695
+      },
+      "initial_hospital": {
+        "precision": 0.9961,
+        "recall": 1.0,
+        "f1": 0.998,
+        "ap50": 0.995,
+        "ap50_95": 0.8381
+      },
+      "cccd_title": {
+        "precision": 1.0,
+        "recall": 0.986,
+        "f1": 0.9929,
+        "ap50": 0.995,
+        "ap50_95": 0.8074
+      },
+      "gplx_title": {
+        "precision": 0.9914,
+        "recall": 1.0,
+        "f1": 0.9957,
+        "ap50": 0.995,
+        "ap50_95": 0.7986
+      },
+      "bhyt_title": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap50": 0.995,
+        "ap50_95": 0.8589
+      }
+    },
+    "latency_ms_per_img": 152.424,
+    "eval_imgs_checked": 120,
+    "failed_count": 0,
+    "failed_samples": []
+  },
+  "test_metrics_summary": {
+    "results_dict": {
+      "metrics/precision(B)": 0.9837,
+      "metrics/recall(B)": 0.9859,
+      "metrics/mAP50(B)": 0.9843,
+      "metrics/mAP50-95(B)": 0.7695,
+      "fitness": 0.7695,
+      "derived_f1(B)": 0.9848
+    },
+    "per_class": {
+      "id": {
+        "precision": 0.9908,
+        "recall": 0.9929,
+        "f1": 0.9918,
+        "ap50": 0.9949,
+        "ap50_95": 0.8013
+      },
+      "name": {
+        "precision": 0.9947,
+        "recall": 0.9929,
+        "f1": 0.9938,
+        "ap50": 0.995,
+        "ap50_95": 0.8094
+      },
+      "dob": {
+        "precision": 0.9928,
+        "recall": 0.9971,
+        "f1": 0.9949,
+        "ap50": 0.995,
+        "ap50_95": 0.762
+      },
+      "gender": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap50": 0.995,
+        "ap50_95": 0.6443
+      },
+      "nationality": {
+        "precision": 0.9882,
+        "recall": 1.0,
+        "f1": 0.9941,
+        "ap50": 0.995,
+        "ap50_95": 0.759
+      },
+      "origin_place1": {
+        "precision": 0.9893,
+        "recall": 1.0,
+        "f1": 0.9946,
+        "ap50": 0.995,
+        "ap50_95": 0.8677
+      },
+      "origin_place2": {
+        "precision": 0.9978,
+        "recall": 1.0,
+        "f1": 0.9989,
+        "ap50": 0.995,
+        "ap50_95": 0.7749
+      },
+      "current_place1": {
+        "precision": 0.994,
+        "recall": 1.0,
+        "f1": 0.997,
+        "ap50": 0.995,
+        "ap50_95": 0.7023
+      },
+      "current_place2": {
+        "precision": 0.9978,
+        "recall": 1.0,
+        "f1": 0.9989,
+        "ap50": 0.995,
+        "ap50_95": 0.7058
+      },
+      "address": {
+        "precision": 0.8624,
+        "recall": 0.7871,
+        "f1": 0.823,
+        "ap50": 0.7963,
+        "ap50_95": 0.3434
+      },
+      "issue_date": {
+        "precision": 0.9974,
+        "recall": 1.0,
+        "f1": 0.9987,
+        "ap50": 0.995,
+        "ap50_95": 0.7637
+      },
+      "expire_date": {
+        "precision": 0.9982,
+        "recall": 1.0,
+        "f1": 0.9991,
+        "ap50": 0.995,
+        "ap50_95": 0.7505
+      },
+      "issue_place": {
+        "precision": 0.9976,
+        "recall": 1.0,
+        "f1": 0.9988,
+        "ap50": 0.995,
+        "ap50_95": 0.7816
+      },
+      "mrz": {
+        "precision": 0.9461,
+        "recall": 0.9565,
+        "f1": 0.9513,
+        "ap50": 0.938,
+        "ap50_95": 0.6652
+      },
+      "id_back": {
+        "precision": 0.9633,
+        "recall": 1.0,
+        "f1": 0.9813,
+        "ap50": 0.995,
+        "ap50_95": 0.8184
+      },
+      "personal_identifi": {
+        "precision": 1.0,
+        "recall": 0.9448,
+        "f1": 0.9716,
+        "ap50": 0.995,
+        "ap50_95": 0.8053
+      },
+      "license_level": {
+        "precision": 0.9499,
+        "recall": 1.0,
+        "f1": 0.9743,
+        "ap50": 0.995,
+        "ap50_95": 0.7896
+      },
+      "issue_day": {
+        "precision": 0.9903,
+        "recall": 1.0,
+        "f1": 0.9951,
+        "ap50": 0.995,
+        "ap50_95": 0.8398
+      },
+      "issue_month": {
+        "precision": 0.9903,
+        "recall": 1.0,
+        "f1": 0.9951,
+        "ap50": 0.995,
+        "ap50_95": 0.8659
+      },
+      "issue_year": {
+        "precision": 0.9896,
+        "recall": 1.0,
+        "f1": 0.9948,
+        "ap50": 0.995,
+        "ap50_95": 0.8827
+      },
+      "initial_hospital": {
+        "precision": 0.9935,
+        "recall": 1.0,
+        "f1": 0.9967,
+        "ap50": 0.995,
+        "ap50_95": 0.8498
+      },
+      "cccd_title": {
+        "precision": 1.0,
+        "recall": 0.9904,
+        "f1": 0.9952,
+        "ap50": 0.995,
+        "ap50_95": 0.8112
+      },
+      "gplx_title": {
+        "precision": 0.9898,
+        "recall": 1.0,
+        "f1": 0.9949,
+        "ap50": 0.995,
+        "ap50_95": 0.8233
+      },
+      "bhyt_title": {
+        "precision": 0.9939,
+        "recall": 1.0,
+        "f1": 0.9969,
+        "ap50": 0.995,
+        "ap50_95": 0.8498
+      }
+    },
+    "latency_ms_per_img": 150.078,
+    "eval_imgs_checked": 120,
+    "failed_count": 1,
+    "failed_samples": [
+      {
+        "image": "cccd_fld_test_cccd_mrz_test_0000.jpg",
+        "reason": "low_iou_or_wrong_class",
+        "best_same_cls_iou": 0.131
+      }
+    ]
+  },
+  "val_stress_metrics": {},
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

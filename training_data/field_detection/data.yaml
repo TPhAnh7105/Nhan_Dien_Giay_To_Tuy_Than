@@ -2,7 +2,7 @@ path: training_data/field_detection
 train: images/train
 val: images/val
 test: images/test
-nc: 27
+nc: 24
 names:
 - id
 - name
@@ -25,9 +25,6 @@ names:
 - issue_month
 - issue_year
 - initial_hospital
-- pob
-- cmnd
-- nameid
 - cccd_title
 - gplx_title
 - bhyt_title

@@ -1,0 +1,420 @@
+{
+  "task": "text_recognition",
+  "selected_experiment": "text_recognition_domain_vn_id",
+  "model_architecture": "VietOCR (vgg_transformer)",
+  "best_checkpoint_ref": "runs/text_recognition/domain_vn_id/best.pth",
+  "last_checkpoint_ref": "",
+  "checkpoint_sha256": "ff2b91ff2d5ca6072c1ae61266cfd3698e055e3958f31e99a4ec0bd32ae4a7fa",
+  "config_path": "configs/training/vietocr_recognition.yaml",
+  "dataset_version": "phase5_freeze_v1",
+  "class_mapping_or_vocab": "vietocr vgg_transformer default vocab",
+  "input_preprocessing": {
+    "height": 32,
+    "min_width": 32,
+    "max_width": 512,
+    "rgb_norm": "/255"
+  },
+  "output_schema": "Decoded UTF-8 NFC text string",
+  "training_seed": 42,
+  "best_epoch": 15,
+  "model_size_mb": 144.76,
+  "peak_vram_mb": 1194.69,
+  "train_seconds": 3395.53,
+  "val_metrics_summary": {
+    "overall": {
+      "samples": 1653,
+      "cer": 0.0285,
+      "wer": 0.0855,
+      "exact_match": 0.8615,
+      "char_accuracy": 0.9715,
+      "loss": 0.7324,
+      "latency_ms_per_img": 24.269
+    },
+    "per_source": {
+      "bhyt_rec": {
+        "samples": 366,
+        "cer": 0.0035,
+        "wer": 0.0199,
+        "exact_match": 0.9617,
+        "char_accuracy": 0.9965
+      },
+      "cccd_rec": {
+        "samples": 356,
+        "cer": 0.0025,
+        "wer": 0.0147,
+        "exact_match": 0.9663,
+        "char_accuracy": 0.9975
+      },
+      "gplx_rec": {
+        "samples": 320,
+        "cer": 0.012,
+        "wer": 0.0529,
+        "exact_match": 0.9187,
+        "char_accuracy": 0.988
+      },
+      "hc_rec_intl": {
+        "samples": 111,
+        "cer": 0.027,
+        "wer": 0.0901,
+        "exact_match": 0.9099,
+        "char_accuracy": 0.973
+      },
+      "vintext_rec": {
+        "samples": 500,
+        "cer": 0.1775,
+        "wer": 0.3439,
+        "exact_match": 0.666,
+        "char_accuracy": 0.8225
+      }
+    },
+    "failed_count": 229,
+    "failed_samples_no_pii": [
+      {
+        "rel_path": "images/val/cccd_rec/cccd_val_0004_current_place1_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 9,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/val/cccd_rec/cccd_val_0012_current_place1_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 12,
+        "pred_len": 12
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1204_069.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1204_070.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1204_081.jpg",
+        "source": "vintext_rec",
+        "ref_len": 3,
+        "pred_len": 3
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1207_005.jpg",
+        "source": "vintext_rec",
+        "ref_len": 5,
+        "pred_len": 5
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1210_009.jpg",
+        "source": "vintext_rec",
+        "ref_len": 5,
+        "pred_len": 5
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1213_016.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1213_034.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 5
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1215_023.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1217_003.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1217_010.jpg",
+        "source": "vintext_rec",
+        "ref_len": 6,
+        "pred_len": 6
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1217_018.jpg",
+        "source": "vintext_rec",
+        "ref_len": 5,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1218_000.jpg",
+        "source": "vintext_rec",
+        "ref_len": 3,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1218_010.jpg",
+        "source": "vintext_rec",
+        "ref_len": 7,
+        "pred_len": 7
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1202_007.jpg",
+        "source": "vintext_rec",
+        "ref_len": 3,
+        "pred_len": 5
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1214_014.jpg",
+        "source": "vintext_rec",
+        "ref_len": 6,
+        "pred_len": 6
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1215_033.jpg",
+        "source": "vintext_rec",
+        "ref_len": 6,
+        "pred_len": 5
+      },
+      {
+        "rel_path": "images/val/gplx_rec/gplx_extra_val_0002_iplace_05.jpg",
+        "source": "gplx_rec",
+        "ref_len": 15,
+        "pred_len": 16
+      },
+      {
+        "rel_path": "images/val/gplx_rec/gplx_val_0026_name_04.jpg",
+        "source": "gplx_rec",
+        "ref_len": 15,
+        "pred_len": 15
+      },
+      {
+        "rel_path": "images/val/gplx_rec/gplx_val_0033_name_07.jpg",
+        "source": "gplx_rec",
+        "ref_len": 17,
+        "pred_len": 17
+      },
+      {
+        "rel_path": "images/val/hc_rec_intl/intl_val_0002_011.jpg",
+        "source": "hc_rec_intl",
+        "ref_len": 9,
+        "pred_len": 9
+      },
+      {
+        "rel_path": "images/val/hc_rec_intl/intl_val_0003_034.jpg",
+        "source": "hc_rec_intl",
+        "ref_len": 8,
+        "pred_len": 9
+      },
+      {
+        "rel_path": "images/val/vintext_rec/im1202_001.jpg",
+        "source": "vintext_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/val/gplx_rec/gplx_val_0001_iplace_04.jpg",
+        "source": "gplx_rec",
+        "ref_len": 7,
+        "pred_len": 6
+      }
+    ]
+  },
+  "test_metrics_summary": {
+    "overall": {
+      "samples": 1056,
+      "cer": 0.0052,
+      "wer": 0.0275,
+      "exact_match": 0.947,
+      "char_accuracy": 0.9948,
+      "loss": 0.6942,
+      "latency_ms_per_img": 37.149
+    },
+    "per_source": {
+      "bhyt_rec": {
+        "samples": 366,
+        "cer": 0.0014,
+        "wer": 0.0078,
+        "exact_match": 0.9836,
+        "char_accuracy": 0.9986
+      },
+      "cccd_rec": {
+        "samples": 356,
+        "cer": 0.006,
+        "wer": 0.0327,
+        "exact_match": 0.927,
+        "char_accuracy": 0.994
+      },
+      "gplx_rec": {
+        "samples": 334,
+        "cer": 0.0097,
+        "wer": 0.0459,
+        "exact_match": 0.9281,
+        "char_accuracy": 0.9903
+      }
+    },
+    "failed_count": 56,
+    "failed_samples_no_pii": [
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0005_name_01.jpg",
+        "source": "cccd_rec",
+        "ref_len": 13,
+        "pred_len": 13
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0023_name_01.jpg",
+        "source": "gplx_rec",
+        "ref_len": 15,
+        "pred_len": 15
+      },
+      {
+        "rel_path": "images/test/bhyt_rec/bhyt_test_0044_name_01.jpg",
+        "source": "bhyt_rec",
+        "ref_len": 14,
+        "pred_len": 14
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0005_iplace_04.jpg",
+        "source": "gplx_rec",
+        "ref_len": 7,
+        "pred_len": 6
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0018_iyear_06.jpg",
+        "source": "gplx_rec",
+        "ref_len": 4,
+        "pred_len": 4
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0038_nationality_01.jpg",
+        "source": "cccd_rec",
+        "ref_len": 8,
+        "pred_len": 8
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0052_current_place1_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 7,
+        "pred_len": 8
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0012_dob_01.jpg",
+        "source": "gplx_rec",
+        "ref_len": 10,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0012_expire_date_07.jpg",
+        "source": "gplx_rec",
+        "ref_len": 10,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0017_expire_date_10.jpg",
+        "source": "gplx_rec",
+        "ref_len": 10,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0025_dob_06.jpg",
+        "source": "gplx_rec",
+        "ref_len": 10,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0000_current_place1_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 15,
+        "pred_len": 15
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0037_current_place1_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 16,
+        "pred_len": 16
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0002_id_05.jpg",
+        "source": "gplx_rec",
+        "ref_len": 12,
+        "pred_len": 13
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0000_current_place2_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 42,
+        "pred_len": 42
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0003_current_place1_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 14,
+        "pred_len": 14
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0009_current_place1_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 10,
+        "pred_len": 10
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0012_current_place1_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 14,
+        "pred_len": 14
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0022_current_place1_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 10,
+        "pred_len": 9
+      },
+      {
+        "rel_path": "images/test/gplx_rec/gplx_test_0019_iday_10.jpg",
+        "source": "gplx_rec",
+        "ref_len": 1,
+        "pred_len": 2
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0038_origin_place2_02.jpg",
+        "source": "cccd_rec",
+        "ref_len": 25,
+        "pred_len": 25
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0039_current_place2_03.jpg",
+        "source": "cccd_rec",
+        "ref_len": 27,
+        "pred_len": 27
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0001_current_place2_07.jpg",
+        "source": "cccd_rec",
+        "ref_len": 38,
+        "pred_len": 38
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0017_origin_place2_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 40,
+        "pred_len": 40
+      },
+      {
+        "rel_path": "images/test/cccd_rec/cccd_test_0027_origin_place2_06.jpg",
+        "source": "cccd_rec",
+        "ref_len": 15,
+        "pred_len": 15
+      }
+    ]
+  },
+  "val_stress_metrics": {},
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  }
+}

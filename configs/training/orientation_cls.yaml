@@ -5,7 +5,7 @@ data: training_data/orientation
 project: runs/orientation
 name: yolov8n_cls_baseline
 epochs: 50
-patience: 15
+patience: 10
 imgsz: 320
 batch: 16
 amp: true

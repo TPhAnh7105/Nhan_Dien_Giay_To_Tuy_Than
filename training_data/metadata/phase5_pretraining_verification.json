@@ -1,0 +1,201 @@
+{
+  "doc_detection_verification": {
+    "splits": {
+      "train": 1572,
+      "val": 148,
+      "test": 150
+    },
+    "classes_by_split": {
+      "train": {
+        "bhyt": 436,
+        "cccd_back": 332,
+        "cccd_front": 314,
+        "gplx": 268,
+        "passport_info_page": 129
+      },
+      "train_negatives": 100,
+      "val": {
+        "bhyt": 55,
+        "cccd_back": 38,
+        "cccd_front": 8,
+        "gplx": 34,
+        "passport_info_page": 13
+      },
+      "val_negatives": 0,
+      "test": {
+        "bhyt": 55,
+        "cccd_back": 43,
+        "cccd_front": 2,
+        "gplx": 34,
+        "passport_info_page": 16
+      },
+      "test_negatives": 0
+    },
+    "train_cccd_front_composited": 260,
+    "train_negative_backgrounds": 100
+  },
+  "orientation_verification": {
+    "aspect_ratio_diagnosis": {
+      "0": {
+        "landscape_W_gt_H": 878
+      },
+      "90": {
+        "portrait_H_gt_W": 403,
+        "landscape_W_gt_H": 475
+      },
+      "180": {
+        "landscape_W_gt_H": 878
+      },
+      "270": {
+        "portrait_H_gt_W": 403,
+        "landscape_W_gt_H": 475
+      }
+    },
+    "diagnosis_note": "In orientation dataset, 0/180 deg cards are predominantly landscape (W>H) while 90/270 deg cards are portrait (H>W), and strong color banners sit at top/bottom/left/right. On clean upright/90-rotated crops with 0 deg jitter, YOLOv8n-cls letterbox scaling trivially hits 100% accuracy in 2 epochs.",
+    "val_stress_samples": 464,
+    "val_stress_path": "training_data/orientation/val_stress"
+  },
+  "field_detection_verification": {
+    "vpassport_count_in_train": 144,
+    "vietocr_probe_counts": {
+      "id_checked": 29,
+      "cmnd_checked": 15,
+      "cmnd_digits_ok": 10,
+      "dob_checked": 15,
+      "dob_mismatch": 15,
+      "gender_checked": 15,
+      "gender_mismatch": 15,
+      "cmnd_mismatch": 5
+    },
+    "sample_ocr_reads": {
+      "id": [
+        "7964708",
+        "17964708",
+        "B8830045"
+      ],
+      "cmnd": [
+        "377421047",
+        "531547117",
+        "03100000099"
+      ],
+      "dob": [
+        "Nữ",
+        "Nam/M",
+        "Nam/M"
+      ],
+      "gender": [
+        "Adjudiàứng",
+        "Accedizvye",
+        "036000000000"
+      ]
+    },
+    "field_classes_by_split": {
+      "train": {
+        "id": 1853,
+        "name": 1716,
+        "dob": 1717,
+        "gender": 1417,
+        "initial_hospital": 436,
+        "issue_date": 658,
+        "issue_place": 738,
+        "expire_date": 1572,
+        "bhyt_title": 436,
+        "mrz": 184,
+        "nationality": 1278,
+        "origin_place2": 1089,
+        "current_place1": 801,
+        "current_place2": 837,
+        "cccd_title": 837,
+        "personal_identifi": 188,
+        "id_back": 188,
+        "origin_place1": 213,
+        "address": 51,
+        "license_level": 304,
+        "issue_year": 268,
+        "issue_month": 268,
+        "issue_day": 268,
+        "gplx_title": 268,
+        "nameid": 144,
+        "cmnd": 144,
+        "pob": 144
+      },
+      "val": {
+        "id": 139,
+        "name": 139,
+        "dob": 139,
+        "initial_hospital": 55,
+        "gender": 101,
+        "issue_date": 68,
+        "issue_place": 93,
+        "expire_date": 139,
+        "bhyt_title": 55,
+        "mrz": 23,
+        "personal_identifi": 9,
+        "id_back": 9,
+        "nationality": 84,
+        "origin_place2": 77,
+        "current_place1": 45,
+        "current_place2": 46,
+        "cccd_title": 46,
+        "origin_place1": 27,
+        "address": 5,
+        "license_level": 38,
+        "issue_month": 34,
+        "issue_year": 34,
+        "issue_day": 34,
+        "gplx_title": 34
+      },
+      "test": {
+        "id": 140,
+        "name": 140,
+        "dob": 139,
+        "initial_hospital": 55,
+        "gender": 101,
+        "issue_date": 69,
+        "issue_place": 94,
+        "expire_date": 140,
+        "bhyt_title": 55,
+        "mrz": 23,
+        "nationality": 84,
+        "origin_place2": 79,
+        "current_place1": 46,
+        "current_place2": 46,
+        "cccd_title": 46,
+        "personal_identifi": 9,
+        "id_back": 9,
+        "origin_place1": 33,
+        "address": 8,
+        "license_level": 39,
+        "issue_day": 34,
+        "issue_month": 34,
+        "issue_year": 34,
+        "gplx_title": 34
+      }
+    }
+  },
+  "ocr_mrz_isolation": {
+    "id_card_train": 4221,
+    "all_train": 29883,
+    "mrz_synthetic_43char_train": 64,
+    "id_card_val": 1153,
+    "all_val": 8323,
+    "mrz_synthetic_43char_val": 8,
+    "id_card_test": 1056,
+    "all_test": 11092,
+    "mrz_synthetic_43char_test": 8
+  },
+  "dataset_freeze": {
+    "version": "phase5_freeze_v1",
+    "artifacts_sha256": {
+      "global_split_manifest": "32524a476cc2481473b2248ef92ea0f4547fed52e1ffd7a469ce71950c06d620",
+      "class_mapping": "15ec66a7600225afdc7ddfe5fb1e44e7c8cab883e250c97cfad1ef8638ec8482",
+      "e2e_ground_truth": "a6b8adb3980bd4a101dc872fdff2dbdfc60e34fbadd5f0d9774de455cbd49020",
+      "doc_det_yaml": "2399f4dd9825e3752e1271dd4978594a7e19cf07444800fd304ae1277f9082c0",
+      "corner_det_yaml": "ffdfc4aab54a604be1b4bf7b5315c93cd42cea6101cd0e64da7d36c19ae70df3",
+      "field_det_yaml": "5c94abff4920ca0f9f69489430c224edd7b317abbc8cce8141a3b6dfc6718184",
+      "kie_labels": "4d1e0f1312b627d8f296fefa66c10c275717412691497dc706963fa55ebe470f"
+    },
+    "evaluation_end_to_end_locked": true,
+    "hardlink_integrity_note": "Source files in datasets/ remain unmodified; all training_data/ image files use read-only OS hardlinks or train-only derived files."
+  }
+}

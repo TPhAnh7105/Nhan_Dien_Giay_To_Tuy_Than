@@ -64,38 +64,79 @@ def compute_pck(
     pred_kpts: np.ndarray,
     gt_kpts: np.ndarray,
     gt_bboxes_xywh: np.ndarray,
+    img_sizes_wh: Sequence[Tuple[int, int]] = (),
     alphas: Tuple[float, ...] = (0.05, 0.10),
 ) -> Dict[str, float]:
-    """Compute PCK@alpha where threshold = alpha * bbox diagonal (in normalized [0,1] or px coords).
-    pred_kpts, gt_kpts: shape (N, 4, 2)
-    gt_bboxes_xywh: shape (N, 4) -> (xc, yc, w, h)
+    """Compute PCK@alpha (normalized by GT bbox diagonal), corner order validity, and perspective warp validity.
+    pred_kpts, gt_kpts: shape (N, 4, 2) in normalized [0,1] coords [TL, TR, BR, BL]
+    gt_bboxes_xywh: shape (N, 4) -> (xc, yc, w, h) in normalized [0,1] coords
     """
+    import cv2
+
     n = len(gt_kpts)
     if n == 0:
-        return {"samples": 0, **{f"pck_{a}": 0.0 for a in alphas}, "mean_norm_err": 0.0}
+        return {
+            "samples": 0,
+            **{f"pck_{a:.2f}": 0.0 for a in alphas},
+            "mean_norm_err": 0.0,
+            "order_valid_rate": 0.0,
+            "perspective_warp_valid_rate": 0.0,
+        }
     diags = np.sqrt(np.maximum(gt_bboxes_xywh[:, 2], 1e-6) ** 2 + np.maximum(gt_bboxes_xywh[:, 3], 1e-6) ** 2)
     dists = np.linalg.norm(pred_kpts - gt_kpts, axis=-1)  # (N, 4)
     norm_dists = dists / diags[:, None]
+
+    order_ok = 0
+    warp_ok = 0
+    for i in range(n):
+        pk = pred_kpts[i]
+        tl, tr, br, bl = pk
+        if tl[0] < tr[0] and bl[0] < br[0] and tl[1] < bl[1] and tr[1] < br[1]:
+            order_ok += 1
+        iw, ih = img_sizes_wh[i] if i < len(img_sizes_wh) else (640, 640)
+        pts_px = (pk * np.array([iw, ih], dtype=np.float64)).astype(np.float32)
+        edges = np.roll(pts_px, -1, axis=0) - pts_px
+        crosses = [edges[j, 0] * edges[(j + 1) % 4, 1] - edges[j, 1] * edges[(j + 1) % 4, 0] for j in range(4)]
+        convex = all(c > 0 for c in crosses) or all(c < 0 for c in crosses)
+        w_t = float(np.linalg.norm(pts_px[1] - pts_px[0]))
+        w_b = float(np.linalg.norm(pts_px[2] - pts_px[3]))
+        h_l = float(np.linalg.norm(pts_px[3] - pts_px[0]))
+        h_r = float(np.linalg.norm(pts_px[2] - pts_px[1]))
+        if convex and min(w_t, w_b, h_l, h_r) >= 8.0:
+            dw, dh = max(w_t, w_b), max(h_l, h_r)
+            dst = np.array([[0, 0], [dw - 1, 0], [dw - 1, dh - 1], [0, dh - 1]], dtype=np.float32)
+            M = cv2.getPerspectiveTransform(pts_px, dst)
+            if abs(float(np.linalg.det(M[:2, :2]))) > 1e-4:
+                warp_ok += 1
+
     out: Dict[str, float] = {
         "samples": int(n),
         "mean_norm_err": round(float(norm_dists.mean()), 4),
+        "order_valid_rate": round(order_ok / n, 4),
+        "perspective_warp_valid_rate": round(warp_ok / n, 4),
     }
     for a in alphas:
         out[f"pck_{a:.2f}"] = round(float((norm_dists <= a).mean()), 4)
     return out
 
 
-def compute_classification_metrics(y_true: List[int], y_pred: List[int], num_classes: int) -> Dict[str, float]:
+def compute_classification_metrics(y_true: List[int], y_pred: List[int], num_classes: int, class_names: Sequence[str] = ()) -> Dict[str, Any]:
     if not y_true:
         return {"samples": 0, "accuracy": 0.0, "precision_macro": 0.0, "recall_macro": 0.0, "f1_macro": 0.0}
     yt = np.asarray(y_true)
     yp = np.asarray(y_pred)
     acc = float((yt == yp).mean())
     precs, recs, f1s = [], [], []
+    per_class: Dict[str, Dict[str, float]] = {}
+    cm = np.zeros((num_classes, num_classes), dtype=int)
+    for t, p in zip(y_true, y_pred):
+        if 0 <= t < num_classes and 0 <= p < num_classes:
+            cm[t, p] += 1
     for c in range(num_classes):
         tp = int(((yt == c) & (yp == c)).sum())
         fp = int(((yt != c) & (yp == c)).sum())
         fn = int(((yt == c) & (yp != c)).sum())
+        cname = class_names[c] if c < len(class_names) else str(c)
         if tp + fp + fn == 0:
             continue
         p = tp / max(1, tp + fp)
@@ -104,12 +145,15 @@ def compute_classification_metrics(y_true: List[int], y_pred: List[int], num_cla
         precs.append(p)
         recs.append(r)
         f1s.append(f1)
+        per_class[cname] = {"support": tp + fn, "precision": round(p, 4), "recall": round(r, 4), "f1": round(f1, 4)}
     return {
         "samples": len(y_true),
         "accuracy": round(acc, 4),
         "precision_macro": round(float(np.mean(precs)) if precs else 0.0, 4),
         "recall_macro": round(float(np.mean(recs)) if recs else 0.0, 4),
         "f1_macro": round(float(np.mean(f1s)) if f1s else 0.0, 4),
+        "per_class": per_class,
+        "confusion_matrix": cm.tolist(),
     }
 
 

@@ -1,0 +1,69 @@
+{
+  "dataset_version": "phase5_freeze_v1",
+  "dependencies": {
+    "torch": "2.13.0+cu126",
+    "ultralytics": "8.4.215",
+    "transformers": "5.17.0",
+    "vietocr": "installed",
+    "cv2": "5.0.0",
+    "PIL": "12.3.0"
+  },
+  "models": {
+    "document_detection": {
+      "model_card": "models/document_detection/model_card.json",
+      "best_checkpoint_ref": "runs/document_detection/yolov8n_baseline/weights/best.pt",
+      "checkpoint_sha256": "0a5b37a402a8648ac4c1545340bf75fe5b20aa339096817d1fc18dc7d648a757",
+      "model_architecture": "yolov8n.pt",
+      "best_epoch": 71,
+      "model_size_mb": 6.2
+    },
+    "document_classification": {
+      "model_card": "models/document_classification/model_card.json",
+      "best_checkpoint_ref": "runs/document_classification/yolov8n_cls_baseline/weights/best.pt",
+      "checkpoint_sha256": "61e3b680a468587f98eb1f69fe46963c3ba2bb289fa43b580db5e73f9db72a6e",
+      "model_architecture": "yolov8n-cls.pt",
+      "best_epoch": 17,
+      "model_size_mb": 2.84
+    },
+    "corner_detection": {
+      "model_card": "models/corner_detection/model_card.json",
+      "best_checkpoint_ref": "runs/corner_detection/yolov8n_pose_baseline/weights/best.pt",
+      "checkpoint_sha256": "57e47a3147efe39d682e8ddfa8bb4ce8ec5e62e66b32234793fe5bd1b75a81fa",
+      "model_architecture": "yolov8n-pose.pt",
+      "best_epoch": 99,
+      "model_size_mb": 6.1
+    },
+    "orientation": {
+      "model_card": "models/orientation/model_card.json",
+      "best_checkpoint_ref": "runs/orientation/yolov8n_cls_baseline/weights/best.pt",
+      "checkpoint_sha256": "293d0e0b401cdf70c9c06db8fc3168d7a4d0e82cd86571e94795305153985294",
+      "model_architecture": "yolov8n-cls.pt",
+      "best_epoch": 12,
+      "model_size_mb": 2.83
+    },
+    "field_detection": {
+      "model_card": "models/field_detection/model_card.json",
+      "best_checkpoint_ref": "runs/field_detection/yolov8s_baseline/weights/best.pt",
+      "checkpoint_sha256": "c4c0230288a011382d5d98244bcd2dc882df369e68b3f22e39e99a2af70354fc",
+      "model_architecture": "yolov8s.pt",
+      "best_epoch": 87,
+      "model_size_mb": 21.48
+    },
+    "text_recognition": {
+      "model_card": "models/text_recognition/model_card.json",
+      "best_checkpoint_ref": "runs/text_recognition/domain_vn_id/best.pth",
+      "checkpoint_sha256": "ff2b91ff2d5ca6072c1ae61266cfd3698e055e3958f31e99a4ec0bd32ae4a7fa",
+      "model_architecture": "VietOCR (vgg_transformer)",
+      "best_epoch": 15,
+      "model_size_mb": 144.76
+    },
+    "kie": {
+      "model_card": "models/kie/model_card.json",
+      "best_checkpoint_ref": "runs/kie/real_plus_synthetic/best_checkpoint",
+      "checkpoint_sha256": "5439dad60ce459f108325923420414a6e7f7cecf0960d3735ab8dee590b480cc",
+      "model_architecture": "PhoBERT (vinai/phobert-base)",
+      "best_epoch": 1,
+      "model_size_mb": 514.78
+    }
+  }
+}

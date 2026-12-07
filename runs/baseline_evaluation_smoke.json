@@ -1,0 +1,209 @@
+{
+  "mode": "smoke",
+  "pipelines": {
+    "document_detection": {
+      "task": "document_detection",
+      "model": "yolov8n.pt",
+      "smoke": true,
+      "epochs": 2,
+      "batch": 8,
+      "imgsz": 640,
+      "amp": true,
+      "train_seconds": 49.84,
+      "checkpoint": "runs/document_detection/yolov8n_baseline_smoke/weights/best.pt",
+      "val_results": {
+        "metrics/precision(B)": 0.6219,
+        "metrics/recall(B)": 0.1818,
+        "metrics/mAP50(B)": 0.0717,
+        "metrics/mAP50-95(B)": 0.0352,
+        "fitness": 0.0352,
+        "derived_f1(B)": 0.2814
+      },
+      "extra_metrics": {
+        "eval_imgs_timed": 80,
+        "latency_ms_per_img": 13.465
+      }
+    },
+    "corner_detection": {
+      "task": "corner_detection",
+      "model": "yolov8n-pose.pt",
+      "smoke": true,
+      "epochs": 2,
+      "batch": 8,
+      "imgsz": 640,
+      "amp": true,
+      "train_seconds": 52.65,
+      "checkpoint": "runs/corner_detection/yolov8n_pose_baseline_smoke/weights/best.pt",
+      "val_results": {
+        "metrics/precision(B)": 0.6153,
+        "metrics/recall(B)": 0.451,
+        "metrics/mAP50(B)": 0.4094,
+        "metrics/mAP50-95(B)": 0.2013,
+        "metrics/precision(P)": 0.6401,
+        "metrics/recall(P)": 0.3952,
+        "metrics/mAP50(P)": 0.3539,
+        "metrics/mAP50-95(P)": 0.1058,
+        "fitness": 0.3071,
+        "derived_f1(B)": 0.5205
+      },
+      "extra_metrics": {
+        "samples": 80,
+        "mean_norm_err": 0.3868,
+        "pck_0.05": 0.0031,
+        "pck_0.10": 0.0719,
+        "latency_ms_per_img": 26.816
+      }
+    },
+    "orientation": {
+      "task": "orientation",
+      "model": "yolov8n-cls.pt",
+      "smoke": true,
+      "epochs": 2,
+      "batch": 16,
+      "imgsz": 320,
+      "amp": true,
+      "train_seconds": 165.8,
+      "checkpoint": "runs/orientation/yolov8n_cls_baseline_smoke/weights/best.pt",
+      "val_results": {
+        "metrics/accuracy_top1": 1.0,
+        "metrics/accuracy_top5": 1.0,
+        "fitness": 1.0
+      },
+      "extra_metrics": {
+        "samples": 160,
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "exact_match": 1.0,
+        "latency_ms_per_img": 8.404
+      }
+    },
+    "field_detection": {
+      "task": "field_detection",
+      "model": "yolov8s.pt",
+      "smoke": true,
+      "epochs": 2,
+      "batch": 4,
+      "imgsz": 640,
+      "amp": true,
+      "train_seconds": 92.2,
+      "checkpoint": "runs/field_detection/yolov8s_baseline_smoke/weights/best.pt",
+      "val_results": {
+        "metrics/precision(B)": 0.3681,
+        "metrics/recall(B)": 0.2306,
+        "metrics/mAP50(B)": 0.2603,
+        "metrics/mAP50-95(B)": 0.1131,
+        "fitness": 0.1131,
+        "derived_f1(B)": 0.2836
+      },
+      "extra_metrics": {
+        "eval_imgs_timed": 80,
+        "latency_ms_per_img": 59.738
+      }
+    },
+    "text_recognition": {
+      "task": "text_recognition",
+      "model": "VietOCR (vgg_transformer)",
+      "smoke": true,
+      "epochs": 2,
+      "train_samples": 256,
+      "val_samples": 128,
+      "pretrained_loaded": true,
+      "train_seconds": 35.39,
+      "checkpoint": "runs/text_recognition/vietocr_baseline_smoke/best.pth",
+      "final_metrics": {
+        "epoch": 2,
+        "train_loss": 0.7828,
+        "samples": 128,
+        "cer": 0.0379,
+        "wer": 0.0847,
+        "exact_match": 0.8906,
+        "val_loss": 0.7791,
+        "latency_ms_per_img": 50.321
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0464,
+          "samples": 128,
+          "cer": 0.0178,
+          "wer": 0.0565,
+          "exact_match": 0.8906,
+          "val_loss": 0.7807,
+          "latency_ms_per_img": 60.253
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7828,
+          "samples": 128,
+          "cer": 0.0379,
+          "wer": 0.0847,
+          "exact_match": 0.8906,
+          "val_loss": 0.7791,
+          "latency_ms_per_img": 50.321
+        }
+      ]
+    },
+    "kie": {
+      "task": "kie",
+      "model": "PhoBERT (vinai/phobert-base)",
+      "smoke": true,
+      "real_only": false,
+      "epochs": 2,
+      "train_samples": 256,
+      "val_samples": 128,
+      "train_seconds": 17.06,
+      "checkpoint": "runs/kie/phobert_baseline_smoke/best_checkpoint",
+      "final_metrics": {
+        "epoch": 2,
+        "train_loss": 1.2476,
+        "samples": 128,
+        "true_entities": 1070,
+        "pred_entities": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": 0.0,
+        "val_loss": 1.1566,
+        "latency_ms_per_sample": 14.819
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 2.177,
+          "samples": 128,
+          "true_entities": 1070,
+          "pred_entities": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_match": 0.0,
+          "val_loss": 1.3839,
+          "latency_ms_per_sample": 15.017
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.2476,
+          "samples": 128,
+          "true_entities": 1070,
+          "pred_entities": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_match": 0.0,
+          "val_loss": 1.1566,
+          "latency_ms_per_sample": 14.819
+        }
+      ]
+    }
+  },
+  "independent_e2e_set": {
+    "samples": 120,
+    "used_for_training_or_tuning": false,
+    "readonly_doc_det_probe_30imgs": {
+      "detection_non_empty_rate": 0.6,
+      "latency_ms_per_img": 17.109
+    }
+  }
+}

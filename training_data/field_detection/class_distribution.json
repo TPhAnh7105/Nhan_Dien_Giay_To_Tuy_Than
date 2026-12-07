@@ -1,36 +1,33 @@
 {
   "splits": {
-    "train": 2090,
+    "train": 1946,
     "val": 171,
     "test": 172
   },
   "classes": {
+    "id": 1853,
+    "name": 1851,
+    "dob": 1852,
+    "gender": 1475,
+    "initial_hospital": 546,
+    "issue_date": 795,
+    "issue_place": 925,
+    "expire_date": 1851,
+    "bhyt_title": 546,
     "mrz": 230,
-    "id": 2132,
-    "name": 1995,
-    "dob": 1995,
-    "gender": 1619,
-    "nationality": 1446,
+    "nationality": 1307,
     "origin_place2": 1245,
     "current_place1": 892,
     "current_place2": 929,
-    "expire_date": 1851,
     "cccd_title": 929,
-    "issue_date": 795,
     "personal_identifi": 206,
     "id_back": 206,
     "origin_place1": 273,
     "address": 64,
-    "issue_place": 925,
     "license_level": 381,
     "issue_year": 336,
     "issue_month": 336,
     "issue_day": 336,
-    "gplx_title": 336,
-    "initial_hospital": 546,
-    "bhyt_title": 546,
-    "nameid": 144,
-    "pob": 144,
-    "cmnd": 144
+    "gplx_title": 336
   }
 }

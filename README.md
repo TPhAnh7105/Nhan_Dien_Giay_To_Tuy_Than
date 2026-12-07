@@ -18,6 +18,7 @@ Tài liệu hợp nhất toàn bộ thông tin dự án, cấu trúc dữ liệu
 10. [Dataset bị từ chối / Khoảng trống còn tồn tại](#10-dataset-bị-từ-chối--khoảng-trống-còn-tồn-tại)
 11. [Nhật ký Dọn dẹp & Lịch sử các đợt xử lý](#11-nhật-ký-dọn-dẹp--lịch-sử-các-đợt-xử-lý)
 12. [Phase 4 – Training Preparation & Model Baseline](#12-phase-4--training-preparation--model-baseline)
+13. [Phase 5 – Full Model Training, Evaluation & Optimization](#13-phase-5--full-model-training-evaluation--optimization)
 
 ---
 
@@ -418,3 +419,115 @@ python -u scripts/training/evaluate_baseline.py --mode smoke
 3. **Chất lượng & Quy mô dữ liệu Hộ chiếu VN (`hc`):** Ảnh hộ chiếu ngoài tự nhiên (`hc_corner_detection`) mới có `22` mẫu tổng hợp (`CC BY-NC-ND 4.0`); trường VN ngoài MRZ chủ yếu từ 1 phôi tổng hợp `khoaliamle` (`144` ảnh, đã khóa vào `train`), đồng thời `80` dòng MRZ tổng hợp dài `43` ký tự thay vì `44`.
 4. **Hội tụ KIE đa giấy tờ (`PhoBERT`):** `bhyt_kie` (`2,000`) và `hc_kie_vn` (`300`) vẫn là dữ liệu tổng hợp; trong smoke test 2 epochs (`32` optimizer steps), `PhoBERT` giảm loss tốt nhưng mới dự đoán `6` thực thể (`F1=0.0`), cần chạy đủ `10` epochs (`~3,150` steps) hoặc chế độ `--real-only` (`cccd + gplx`, `4,000` mẫu) để đo `F1` hội tụ thực tế.
 5. **Giới hạn giấy phép thương mại:** Nếu triển khai thương mại đóng gói, cần loại `vintext` (`AGPL-3.0`), `UniqueData` (`CC BY-NC-ND 4.0`) và `DocCornerDataset` (`Research use only`), ưu tiên dùng bộ `vn_id_real` (`CC BY 4.0`) và nguồn `MIT/Apache-2.0/CC BY 4.0`.
+
+---
+
+## 13. Phase 5 — Full Model Training, Evaluation & Optimization
+
+Phase 5 hoàn tất toàn bộ quá trình kiểm định tiền huấn luyện (Pre-training Verification), huấn luyện đầy đủ **7 mô hình** tuần tự trên GPU cục bộ, so sánh đối chứng với Pretrained / Rule-based / Smoke baselines, phân tích lỗi dự đoán và đóng gói **Model Registry** phục vụ tích hợp hệ thống ở Phase 6.
+
+### 13.1. Môi trường Thực thi & Ràng buộc Phần cứng
+
+- **Hệ điều hành & Runtime:** Windows 11, Python `3.12.10`, PyTorch `2.13.0+cu126`, CUDA `12.6`, Ultralytics `8.4.215`, Transformers `5.17.0`, OpenCV `5.0.0`, PIL `12.3.0`.
+- **Phần cứng:** NVIDIA GeForce **RTX 3050 Laptop GPU (`4.00 GB` VRAM)**, 16 nhân CPU, RAM hệ thống `23.71 GB`, dung lượng trống cuối Phase 5: **`64.71 GB`**.
+- **Chính sách chạy an toàn trên 4 GB VRAM:** Chỉ huấn luyện **1 mô hình tại một thời điểm**, bật `amp=True` / `fp16=True`, giới hạn `workers` (`0–2`), dùng gradient accumulation (`nbs` / `grad_accum_steps`) và cơ chế tự giảm `batch_size` khi OOM + resume checkpoint cho toàn bộ pipeline. Toàn bộ 7 mô hình đạt `nan_inf_detected = false`.
+
+### 13.2. Kiểm định Tiền Huấn luyện & Đóng băng Dataset (`phase5_freeze_v1`)
+
+Toàn bộ bước kiểm định được ghi nhận tại [`training_data/metadata/phase5_pretraining_verification.json`](training_data/metadata/phase5_pretraining_verification.json) và đóng băng SHA-256 tại [`training_data/metadata/dataset_freeze_v1.json`](training_data/metadata/dataset_freeze_v1.json):
+
+1. **Document Detection (Khắc phục mất cân bằng `cccd_front`):**
+   - Ghép **`+260`** thẻ `cccd_front` từ `training_data/document_classification/train` lên nền tự nhiên đa tỷ lệ/phối cảnh kèm bbox chính xác và bổ sung **`100`** ảnh nền âm tính (`0` thẻ) từ `vintext/train` vào riêng tập `train`.
+   - Tập `train` tăng lên **`1,572`** ảnh (`cccd_front` tăng từ `54 -> 314` box; `bhyt: 436`, `cccd_back: 332`, `gplx: 268`, `passport_info_page: 129`, `negatives: 100`), giữ nguyên **`val = 148`** và **`test = 150`**.
+2. **Corner Detection (Xác minh PCK & Phối cảnh):**
+   - Chuẩn hóa hàm `compute_pck` trong [`scripts/training/metrics.py`](scripts/training/metrics.py) tính khoảng cách L2 chuẩn hóa theo **đường chéo bbox** (`PCK@0.05`, `PCK@0.10`, `mean_norm_err`), ghép instance theo best IoU trong [`scripts/training/train_yolo.py`](scripts/training/train_yolo.py), kiểm tra thứ tự `[TL, TR, BR, BL]` (`order_valid_rate`), kiểm tra `cv2.getPerspectiveTransform` (`perspective_warp_valid_rate`) và xuất ảnh trực quan `runs/corner_detection/yolov8n_pose_baseline/val_corners_preview.png`.
+3. **Orientation Classification (Chẩn đoán shortcut 100% & Stress Val):**
+   - Kiểm tra dữ liệu xác nhận `0°/180°` đều là thẻ ngang (`878/878` có `W > H`), còn `90°/270°` gồm `403` portrait (`H > W`) và `475` landscape kèm vị trí dải màu/header cố định nên `YOLOv8n-cls` dễ đạt `100%` trên ảnh crop sạch.
+   - Đã tạo thêm tập **`val_stress`** (`464` ảnh từ `val` đặt lên khung vuông `384x384` nền họa tiết với nghiêng `±8°`, nhiễu/chiếu sáng) để đo độ bền thực tế.
+4. **Field Detection (Làm sạch nhãn OCR tổng hợp `vpassport_*` & Remap `24` lớp):**
+   - Kiểm tra bằng `VietOCR` trên `15` ảnh `khoaliamle` (`vpassport_*` trong `train`) phát hiện **`15/15` lỗi `dob`** (đọc ra `"Nam/M"`, `"Nữ"`) và **`15/15` lỗi `gender`** (đọc ra `"Adjudiàứng"`, `"036000000000"`).
+   - Đã loại bỏ toàn bộ **`144`** mẫu `hc_fld_*vpassport_*` khỏi `training_data/field_detection/train` và bỏ 3 lớp chỉ tồn tại trong bộ này (`pob`, `cmnd`, `nameid`, đều có `0` instance ở `val`/`test`). Tập `field_detection` chính thức khóa ở **`24` lớp**, **`1,946` train / `171` val / `172` test**.
+5. **Text Recognition (Cô lập MRZ tổng hợp `43` ký tự):**
+   - Tách riêng **`80`** dòng MRZ tổng hợp `43` ký tự vào `mrz_synthetic_43char_{train,val,test}_gt.txt` (`64 / 8 / 8`), giữ tập sạch `id_card` (`4,221 / 1,153 / 1,056`) và `all` (`29,883 / 8,323 / 11,092`).
+6. **Dataset Freeze & Tập Đánh giá Độc lập:**
+   - Giữ nguyên [`datasets/evaluation/end_to_end`](datasets/evaluation/end_to_end) (`120` mẫu, SHA-256 `e2e_ground_truth` không đổi) ở chế độ khóa hoàn toàn trong suốt Phase 5 để dành riêng cho đánh giá Phase 6.
+
+### 13.3. Bảng So sánh Tổng hợp Toàn bộ 7 Mô hình (Smoke vs Pretrained/Rule vs Full Training)
+
+Số liệu trích xuất trực tiếp từ [`runs/model_comparison.csv`](runs/model_comparison.csv) và [`runs/full_training_summary.json`](runs/full_training_summary.json):
+
+| # | Tác vụ | Giai đoạn / Thử nghiệm | Kiến trúc | Metric chính | Val Score | Test Score | Latency / mẫu | Peak VRAM | Model Size |
+|---|---|---|---|---|---:|---:|---:|---:|---:|
+| 1 | **Document Detection** | Smoke (2 ep) | `YOLOv8n` | `mAP@50` | `0.0717` | `-` | `13.465 ms` | `-` | `-` |
+| 1 | **Document Detection** | **Full Train (80 ep, best 71)** | `YOLOv8n` | `mAP@50` (`mAP@50-95`) | **`0.9950`** (`0.9754`) | **`0.9713`** (`0.9511`) | `16.706 ms` | `989.08 MB` | `6.20 MB` |
+| 2 | **Document Classification** | **Full Train (best 17/50)** | `YOLOv8n-cls` | `Top1 Acc` (`Macro F1`) | **`1.0000`** (`1.0000`) | **`0.9956`** (`0.9959`) | `19.369 ms` | `377.13 MB` | `2.84 MB` |
+| 3 | **Corner Detection** | Smoke (2 ep) | `YOLOv8n-pose` | `Pose mAP@50` | `0.3539` | `-` | `26.816 ms` | `-` | `-` |
+| 3 | **Corner Detection** | **Full Train (100 ep, best 99)** | `YOLOv8n-pose` | `Pose mAP@50` (`PCK@0.10`) | **`0.9937`** (`0.9412`) | **`0.9939`** (`0.9141`) | `143.714 ms` | `987.82 MB` | `6.10 MB` |
+| 4 | **Orientation Cls** | Smoke (2 ep) | `YOLOv8n-cls` | `Top1 Acc` | `1.0000` | `-` | `8.404 ms` | `-` | `-` |
+| 4 | **Orientation Cls** | **Full Train (best 12/50)** | `YOLOv8n-cls` | `Top1 Acc` (`val_stress`) | **`1.0000`** (`0.9547`) | **`1.0000`** | `12.224 ms` | `414.58 MB` | `2.83 MB` |
+| 5 | **Field Detection** | Smoke (2 ep) | `YOLOv8s` | `mAP@50` | `0.2603` | `-` | `59.738 ms` | `-` | `-` |
+| 5 | **Field Detection** | **Full Train (100 ep, best 87)** | `YOLOv8s` | `mAP@50` (`mAP@50-95`) | **`0.9877`** (`0.7815`) | **`0.9843`** (`0.7695`) | `150.078 ms` | `1,824.19 MB` | `21.48 MB` |
+| 6 | **Text Recognition** | `pretrained` baseline | `VietOCR (vgg_transformer)` | `CER` (thấp hơn tốt hơn) | `0.0493` | **`0.0034`** *(id_card)* | `25.200 ms` | `0 MB` | `-` |
+| 6 | **Text Recognition** | `mixed_non_pseudo` (best 5/15) | `VietOCR (vgg_transformer)` | `CER` | `0.0395` | `0.0194` *(id_card)* | `53.478 ms` | `1,015.15 MB` | `144.76 MB` |
+| 6 | **Text Recognition** | **`domain_vn_id` (best 15/20)** | `VietOCR (vgg_transformer)` | `CER` (`Char Acc`) | **`0.0285`** (`0.9715`) | `0.0052` (`0.9948`) | `37.149 ms` | `1,194.69 MB` | `144.76 MB` |
+| 7 | **KIE / NER** | `rule_regex_baseline` | `Rule + Regex` | `Entity F1` | `0.4587` | `0.4564` | `0.467 ms` | `0 MB` | `0 MB` |
+| 7 | **KIE / NER** | `real_only` (10 ep, best 10) | `PhoBERT` | `Entity F1` (`EM`) | `0.9986` (`0.9845`) | `0.9989` (`0.9875`) | `22.819 ms` | `2,956.88 MB` | `514.78 MB` |
+| 7 | **KIE / NER** | **`real_plus_synthetic` (best ep 6/10)** | `PhoBERT` | `Entity F1` (`EM`) | **`0.9996`** (`0.9935`) | **`0.9992`** (`0.9905`) | `18.989 ms` | `2,963.06 MB` | `514.78 MB` |
+
+*(Ghi chú thời gian huấn luyện và cấu hình thực tế: `Document Detection` hoàn tất epoch 69–80 sau resume trong `459.66s`, tổng kèm 68 epoch đầu `~3,830.30s`; `Document Classification` `665.77s`; `Corner Detection` `4,758.56s`; `Orientation` `486.46s`; `Field Detection` đã chuyển tối ưu `batch=8` và `resume` từ epoch 66 với phần cuối `2,207.57s`; `VietOCR domain_vn_id` fine-tune với `lr=5.0e-5` trong `3,395.53s`; `PhoBERT real_plus_synthetic` chọn checkpoint tốt nhất từ epoch 6/10 và hoàn tất 3 epoch cuối sau resume trong `462.96s`.)*
+
+### 13.4. Chi tiết Kết quả Đánh giá Từng Mô hình
+
+1. **Model 01 — Document Detection (`YOLOv8n`, 5 lớp):**
+   - **Val (`148` ảnh):** `P=0.9960, R=1.0000, F1=0.9980, mAP@50=0.9950, mAP@50-95=0.9754`, latency `13.236 ms`. Tất cả 5 lớp (`cccd_front`, `cccd_back`, `gplx`, `bhyt`, `passport_info_page`) đều đạt `AP50=0.9950`.
+   - **Test (`150` ảnh):** `P=0.9759, R=0.9844, F1=0.9801, mAP@50=0.9713, mAP@50-95=0.9511`. Trong đó `cccd_front` đạt `AP50=0.9950 / AP50-95=0.9950` (cải thiện triệt để vấn đề thiếu mẫu ở Phase 4); `cccd_back`, `gplx`, `bhyt` đạt `AP50=0.9950`; riêng `passport_info_page` đạt `AP50=0.8766` (`P=0.9355, R=0.9375`).
+2. **Model 02 — Document Classification (`YOLOv8n-cls`, 6 lớp):**
+   - **Val (`232` ảnh):** `Accuracy = 1.0000, Macro P/R/F1 = 1.0000`, latency `16.346 ms`.
+   - **Test (`229` ảnh):** `Accuracy = 0.9956, Precision Macro = 0.9946, Recall Macro = 0.9972, F1 Macro = 0.9959`. `5/6` lớp đạt `F1=1.0` (`bhyt: 55`, `cccd_front: 48`, `gplx: 34`, `vn_passport: 2`), `cccd_back` đạt `F1=0.9916` (`59/60`), `intl_passport` đạt `F1=0.9836` (`30/30` recall).
+3. **Model 03 — Corner Detection (`YOLOv8n-pose`, 4 keypoints `[TL, TR, BR, BL]`):**
+   - **Val (`153` ảnh):** `Box mAP@50=0.9729`, `Pose mAP@50=0.9937`, `Pose mAP@50-95=0.9679`, `PCK@0.05=0.8333`, `PCK@0.10=0.9412`, `mean_norm_err=0.0500`, `order_valid_rate=0.9869`, `perspective_warp_valid_rate=0.9869`.
+   - **Test (`99` ảnh):** `Box mAP@50=0.9755`, `Pose mAP@50=0.9939`, `Pose mAP@50-95=0.9647`, `PCK@0.05=0.7551`, `PCK@0.10=0.9141`, `mean_norm_err=0.0527`, `order_valid_rate=0.9899`, `perspective_warp_valid_rate=0.9899`.
+4. **Model 04 — Orientation Classification (`YOLOv8n-cls`, `{0, 90, 180, 270}`):**
+   - **Val (`464` ảnh) & Test (`428` ảnh):** Đều đạt `Accuracy=1.0000, F1 Macro=1.0000`, latency `10.976 ms` (val) / `12.224 ms` (test).
+   - **`val_stress` (`464` ảnh vuông `384x384` nghiêng/nền họa tiết):** Đạt `Accuracy=0.9547, Precision Macro=0.9617, Recall Macro=0.9547, F1 Macro=0.9551`, latency `19.114 ms` (`90°`: `1.0000`, `270°`: `0.9825`, `0°`: `0.9209`, `180°`: `0.9170`).
+5. **Model 05 — Field Detection (`YOLOv8s`, 24 lớp):**
+   - **Val (`171` ảnh):** `P=0.9931, R=0.9848, F1=0.9889, mAP@50=0.9877, mAP@50-95=0.7815`.
+   - **Test (`172` ảnh, `1,491` instances):** `P=0.9837, R=0.9859, F1=0.9848, mAP@50=0.9843, mAP@50-95=0.7695`. **`22/24` lớp đạt `AP50 >= 0.9949`**, hai lớp thấp hơn là `address` (`AP50=0.7963, AP50-95=0.3434`) và `mrz` (`AP50=0.9380, AP50-95=0.6652`).
+6. **Model 06 — Text Recognition (`VietOCR vgg_transformer`, 3 thử nghiệm):**
+   - Sau thử nghiệm thăm dò `lr=3.0e-4` gây dao động sớm ở 2 epoch đầu, đã hạ `lr=5.0e-5` trong [`configs/training/vietocr_recognition.yaml`](configs/training/vietocr_recognition.yaml) để fine-tune ổn định.
+   - **Val Tổng hợp (`1,653` mẫu = `1,153 id_card` + `500 vintext_rec`):**
+     - `pretrained`: `CER=0.0493, WER=0.1221, EM=0.8034` (`cccd: 0.0025`, `bhyt: 0.0076`, `gplx: 0.0091`, nhưng `hc_rec_intl: 0.1349`, `vintext_rec: 0.3004`).
+     - `mixed_non_pseudo`: `CER=0.0395, WER=0.1331, EM=0.7949` (`hc_rec_intl` cải thiện `0.1349 -> 0.0173`, `vintext_rec` `0.3004 -> 0.1942`, nhưng `gplx_rec` giảm `0.0091 -> 0.0273`).
+     - **`domain_vn_id` (Selected):** `CER=0.0285, WER=0.0855, EM=0.8615, Char Acc=0.9715` (`cccd: 0.0025`, `bhyt: 0.0035`, `gplx: 0.0120`, `hc_rec_intl: 0.0270`, `vintext_rec: 0.1775`).
+   - **Test `id_card` (`1,056` mẫu):** `pretrained` đạt `CER=0.0034, EM=0.9669`; `domain_vn_id` đạt `CER=0.0052, WER=0.0275, EM=0.9470, Char Acc=0.9948` (`bhyt: 0.0014 / EM=0.9836`, `cccd: 0.0060 / EM=0.9270`, `gplx: 0.0097 / EM=0.9281`).
+   - **Probe cô lập `mrz_43char` (`80` mẫu):** `CER=0.4253` (`pretrained`) / `0.4651` (`domain_vn_id`), `EM=0.0000` trên tất cả thử nghiệm -> khẳng định phải xử lý MRZ ở Phase 6 bằng nhánh nhận diện ký tự OCR-B / hậu kiểm quy tắc hộ chiếu.
+7. **Model 07 — KIE / NER (`PhoBERT vinai/phobert-base` vs `Rule+Regex`):**
+   - `rule_regex_baseline`: Val (`616`) chỉ đạt `P=0.4869, R=0.4336, F1=0.4587, EM=0.0` (Test `F1=0.4564`), đạt `0.0` trên `five_years_date`, `initial_hospital`, `valid_from` và hay nhầm lẫn ngày tháng / địa chỉ.
+   - `real_only` (`cccd + gplx`): Val (`386`) đạt `F1=0.9986, EM=0.9845`; Test (`400`) đạt `F1=0.9989, EM=0.9875`.
+   - **`real_plus_synthetic` (Selected):** Hỗ trợ đủ cả `cccd`, `gplx`, `bhyt`, `hc`. **Val (`616`)** đạt `P=0.9996, R=0.9996, F1=0.9996, EM=0.9935` (`real_slice: F1=0.9993, EM=0.9896`; `synthetic_slice: F1=1.0, EM=1.0`). **Test (`630`, `5,182` entities)** đạt **`P=0.9988, R=0.9996, F1=0.9992, EM=0.9905`** (`real_slice: F1=0.9987, EM=0.9850`; `synthetic_slice: F1=1.0, EM=1.0`; `bhyt/hc/cccd/gplx F1` lần lượt `1.0000 / 1.0000 / 0.9997 / 0.9978`).
+
+### 13.5. Phân tích Lỗi Dự đoán & Hướng Khắc phục Phase 6
+
+Chi tiết mẫu lỗi (không chứa PII văn bản nhạy cảm) được tổng hợp tại [`runs/error_analysis.json`](runs/error_analysis.json):
+
+- **Nhầm lẫn mặt sau CCCD chứa MRZ (`cccd_back` vs `intl_passport`):** Lỗi duy nhất trên tập test của `document_classification` (`1/229`) và trường hợp lỗi trên test của `field_detection` (`1/120` kiểm tra) đều rơi vào ảnh `cccd_*_mrz_test_0000.jpg` do vùng 3 dòng MRZ tương đồng thị giác với hộ chiếu. Cần ưu tiên kết hợp nhãn từ `document_detection` hoặc ngưỡng confidence hậu kiểm khi gặp dải MRZ TD1.
+- **Lớp `address` & `mrz` trong Field Detection:** `address` chỉ đạt `test AP50=0.7963` (`AP50-95=0.3434`) do đa dạng số dòng trên GPLX/BHYT (`8` bbox ở test), trong khi `mrz` có tỷ lệ khung dẹt dài (`AP50-95=0.6652`). Phase 6 nên nới nhẹ padding theo chiều ngang khi crop vùng `address`/`mrz` trước khi đưa vào OCR.
+- **Góc cực đoan trong Corner Detection (`7/99` mẫu lỗi test):** Các mẫu lỗi `shared_cor_test_corner_doc_*` đều là ảnh phối cảnh gắt hoặc mép thẻ sát biên ảnh; pipeline Phase 6 cần kiểm tra `order_valid` & tỷ lệ diện tích quad sau warp trước khi dùng ảnh chỉnh phẳng.
+- **Orientation `val_stress` (`21/464` lỗi):** `17` mẫu `0°` (chủ yếu BHYT/synthetic) bị đoán nhầm thành `180°` và `4` mẫu `270°` sang `180°` khi loại bỏ hoàn toàn manh mối tỷ lệ khung (`384x384` vuông). Khi tích hợp thực tế có thể kiểm chứng nhanh hướng đọc OCR (số lượng ký tự đọc hợp lệ giữa `0°` và `180°`).
+- **Hạn chế MRZ `43` ký tự trên VietOCR (`0/80`):** Không dùng trực tiếp checkpoint `VietOCR` cho dòng MRZ hộ chiếu/CCCD; tách luồng MRZ riêng bằng Tesseract/PaddleOCR chuẩn ASCII/OCR-B + kiểm tra checksum ICAO 9303 trong Phase 6.
+
+### 13.6. Model Registry, Checkpoint & Dọn dẹp Workspace
+
+- **Model Registry trung tâm:** [`models/model_registry.json`](models/model_registry.json) quản lý trọn bộ **7 model cards** (`models/<task>/model_card.json`) trỏ trực tiếp tới trọng số tốt nhất trong `runs/` kèm mã băm SHA-256 kiểm toàn vẹn (không nhân đôi file trọng số):
+  1. `document_detection` -> `runs/document_detection/yolov8n_baseline/weights/best.pt` (`6.20 MB`)
+  2. `document_classification` -> `runs/document_classification/yolov8n_cls_baseline/weights/best.pt` (`2.84 MB`)
+  3. `corner_detection` -> `runs/corner_detection/yolov8n_pose_baseline/weights/best.pt` (`6.10 MB`)
+  4. `orientation` -> `runs/orientation/yolov8n_cls_baseline/weights/best.pt` (`2.83 MB`)
+  5. `field_detection` -> `runs/field_detection/yolov8s_baseline/weights/best.pt` (`21.48 MB`)
+  6. `text_recognition` -> `runs/text_recognition/domain_vn_id/best.pth` (`144.76 MB`)
+  7. `kie` -> `runs/kie/real_plus_synthetic/best_checkpoint` (`514.78 MB`)
+- **Dọn dẹp tệp tạm an toàn:** Chạy [`scripts/data/cleanup_workspace.py`](scripts/data/cleanup_workspace.py) chế độ `--execute`, xóa an toàn thư mục tái tạo `scripts/training/__pycache__` (`0.02 MB`), giữ nguyên toàn bộ `datasets/`, `datasets/evaluation/end_to_end/`, `runs/` và `models/`. Đĩa trống hiện tại: **`64.71 GB`**.
+
+### 13.7. Trạng thái Sẵn sàng cho Phase 6
+
+Hệ thống đã hoàn tất đầy đủ **7 mô hình chuyên biệt**, đồng bộ `model_registry.json`, đối chứng rõ baseline, và cô lập các điểm yếu thực nghiệm để xử lý ở tầng hậu kiểm & điều phối pipeline. Toàn bộ tập [`datasets/evaluation/end_to_end`](datasets/evaluation/end_to_end) vẫn chưa chạm tới trong huấn luyện/chọn checkpoint và sẵn sàng làm thước đo end-to-end khách quan cho Phase 6.
